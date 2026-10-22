@@ -4,4 +4,6 @@ tag @a remove kandy.zephyr_glided
 tag @a remove kandy.zephyr_src
 scoreboard objectives remove zeph_fall
 scoreboard objectives remove zeph_vy
+scoreboard objectives remove zeph_y
 scoreboard objectives remove zeph_cd
+scoreboard objectives remove zeph_tmp

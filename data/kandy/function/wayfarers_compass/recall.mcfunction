@@ -8,6 +8,7 @@ execute unless entity @s[gamemode=creative] if score #lvl way_tmp matches ..4 ru
 data remove storage kandy:wayfarers_compass r
 data modify storage kandy:wayfarers_compass r set from entity @s respawn
 execute unless data storage kandy:wayfarers_compass r.pos run return run function kandy:wayfarers_compass/fizzle {why:"You have no bed or respawn anchor set"}
+data remove storage kandy:wayfarers_compass t
 execute store result storage kandy:wayfarers_compass t.x int 1 run data get storage kandy:wayfarers_compass r.pos[0]
 execute store result storage kandy:wayfarers_compass t.y int 1 run data get storage kandy:wayfarers_compass r.pos[1]
 execute store result storage kandy:wayfarers_compass t.z int 1 run data get storage kandy:wayfarers_compass r.pos[2]

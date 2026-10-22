@@ -60,6 +60,23 @@ advancement revoke @a only kandy:sin/vanity/hit
 advancement revoke @a only kandy:sin/vanity/hurt
 advancement revoke @a only kandy:sin/vanity/kill
 advancement revoke @a only kandy:sin/unlock/vanity
+advancement revoke @a only kandy:molten_core/retaliate
+advancement revoke @a only kandy:slayers_tally/hit
+advancement revoke @a only kandy:slayers_tally/kill
+advancement revoke @a only kandy:void_talisman/attack
+advancement revoke @a only kandy:void_talisman/hurt
+advancement revoke @a only kandy:anglers_lure/catch
+advancement revoke @a only kandy:harvesters_sheaf/bred
+
+# Clear temporary command storage to prevent stale data blocking macro arguments
+data remove storage kandy:void_talisman pos
+data remove storage kandy:wayfarers_compass t
+data remove storage kandy:wayfarers_compass r
+data remove storage kandy:sheaf p
+data remove storage kandy:sheaf d
+data remove storage kandy:tally k
+data remove storage kandy:tally b
+data remove storage kandy:hud k
 
 # Clean up modifiers left behind by older versions of the pack
 execute as @a run attribute @s minecraft:attack_damage modifier remove minecraft:blood_dmg

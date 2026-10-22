@@ -12,5 +12,6 @@ execute if entity @s[advancements={kandy:slayers_tally/kill={k2=true}}] run scor
 execute if entity @s[advancements={kandy:slayers_tally/kill={k1=true}}] run scoreboard players set #k tly_tmp 1
 advancement revoke @s only kandy:slayers_tally/kill
 execute unless entity @s[tag=kandy.charm.slayers_tally] run return 0
+data remove storage kandy:tally k
 execute store result storage kandy:tally k.k int 1 run scoreboard players get #k tly_tmp
 function kandy:slayers_tally/add with storage kandy:tally k

@@ -4,17 +4,10 @@
       "trigger": "minecraft:entity_hurt_player",
       "conditions": {
         "damage": {
+          "blocked": false,
+          "source_entity": {},
           "type": {
-            "source_entity": {},
             "tags": [
-              {
-                "id": "#minecraft:is_projectile",
-                "expected": false
-              },
-              {
-                "id": "#minecraft:is_explosion",
-                "expected": false
-              },
               {
                 "id": "#minecraft:is_projectile",
                 "expected": false
@@ -24,8 +17,7 @@
                 "expected": false
               }
             ]
-          },
-          "blocked": false
+          }
         }
       }
     }

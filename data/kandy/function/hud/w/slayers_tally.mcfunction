@@ -4,3 +4,4 @@ $execute if score #vis hud_v matches 0 run bossbar set kandy:hud_$(id)_tly_tally
 execute if score #vis hud_v matches 0 run return 0
 execute store result storage kandy:hud k int 1 run scoreboard players get @s tly_kind
 function kandy:hud/b/tly_tally with storage kandy:hud
+data remove storage kandy:hud k
