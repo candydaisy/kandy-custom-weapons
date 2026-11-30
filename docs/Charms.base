@@ -14,17 +14,17 @@ views:
       - file.name
       - category
       - sin
-      - virtue_planned
+      - virtue
       - command
       - files
       - lines
     summaries:
       lines: Sum
   - type: table
-    name: Virtue candidates
+    name: Virtues
     filters:
       and:
-        - virtue_planned != ""
+        - virtue != ""
     order:
       - file.name
-      - virtue_planned
+      - virtue

@@ -1,40 +1,39 @@
 ---
 type: weapon
-category: Relic
+category: Virtue
 sin: ""
-virtue_planned: "Diligence"
+virtue: "Diligence"
 base_item: "trident"
-command: "kandy:tempest/give"
-source_path: "data/kandy/function/tempest"
-files: 24
-lines: 242
-tags: [kandy, weapon, relic]
+command: "kandy:virtue/diligence/weapon/give"
+source_path: "data/kandy/function/virtue/diligence/weapon"
+files: 33
+lines: 350
+tags: [kandy, weapon, virtue]
 ---
 
 # Tempest Pike
 
-`data/kandy/function/tempest/` · **24 functions, 242 lines** · give: `/function kandy:tempest/give`
+`data/kandy/function/virtue/diligence/weapon/` · **33 functions, 350 lines** · give: `/function kandy:virtue/diligence/weapon/give`
 
-**Relic.** Base item: trident.
-
-> [!note] Planned for the Virtues as the **Diligence** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
+**Virtue of Diligence.** Base item: trident.
 
 Design doc: [[Tempest Pike (design)]]
 
 ## What it does
 
-9 attack damage, 1.2 attack speed, +0.5 reach. Charged and thrown hits arc lightning to the 2 nearest creatures within 6 blocks (3 armor-piercing damage + Slowness II for 2s). Jump again midair: Gale Surge, a 6-block dash that hits what you pass for 3 and cancels fall damage (4s cooldown). Sneak + charged melee hit, or any thrown hit: Skyward Wrath strikes the nearest other creature within 12 blocks of the one you hit (or that one, if nobody else is near) for 8 armor-piercing damage within 3 blocks and launches targets (10s cooldown).
+Unceasing Momentum: each second on the move, +1% speed and attack speed (max 15%); a second still loses it. Charged and thrown hits arc to 2 foes for 3. Jump again midair: Gale Surge, a 7-block dash that hits foes for 3 (4s). Sneak-attack or a thrown hit: Skyward Wrath (10s).
+
+## Tiers
+
+T2 after 40 Gale Surges in a fight: 3s cooldown, Momentum up to 20%. T3 after 40 armor pieces mended by the Engine: arcs reach 4, Surges shake off Slowness.
 
 - **Core:** Tempest Core
-- **Core recipe:** Heart of the Sea center, 4 Lightning Rods on the sides, 4 Copper Blocks in the corners
-- **Unlocks when you get:** Lightning Rod or Heart of the Sea
-- **Forge with:** Trident + Nautilus Shell
 
 ## How it is wired
 
-- Detected each tick by [[Item Detection]] (`holders.mcfunction`).
+- Detected each tick by [[Virtue Core]] (`virtue/holders.mcfunction`); the set, atonement and tempering tax are listed there and in [[Quarrel and Atonement]].
 - Recharging skills show on the [[HUD Boss Bars]].
 - Crafted through [[Crafting and Cores]].
 
 ---
-Back to [[Home]] · [[Weapons.base]] · [[Item Detection]]
+Back to [[Home]] · [[Weapons.base]] · [[Virtue Core]]

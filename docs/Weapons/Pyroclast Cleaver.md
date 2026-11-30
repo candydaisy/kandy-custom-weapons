@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Wrath"
-virtue_planned: ""
+virtue: ""
 base_item: "netherite axe"
 command: "kandy:sin/wrath/weapon/give"
 source_path: "data/kandy/function/sin/wrath/weapon"

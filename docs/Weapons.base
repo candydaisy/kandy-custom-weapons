@@ -16,7 +16,7 @@ views:
       - file.name
       - category
       - sin
-      - virtue_planned
+      - virtue
       - base_item
       - command
       - files

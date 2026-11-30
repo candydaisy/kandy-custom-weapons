@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Greed"
-virtue_planned: ""
+virtue: ""
 base_item: "crossbow"
 command: "kandy:sin/greed/weapon/give"
 source_path: "data/kandy/function/sin/greed/weapon"

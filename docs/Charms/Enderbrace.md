@@ -2,7 +2,7 @@
 type: charm
 category: Trinket
 sin: ""
-virtue_planned: ""
+virtue: ""
 base_item: "charm"
 command: "kandy:enderbrace/give"
 source_path: "data/kandy/function/enderbrace"

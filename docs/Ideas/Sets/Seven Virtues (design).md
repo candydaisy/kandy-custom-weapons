@@ -1,7 +1,7 @@
 ---
 type: design
 set: Virtues
-status: In progress
+status: Implemented
 system: "[[Virtue Core]]"
 tags: [kandy, design, virtues]
 ---
@@ -10,7 +10,7 @@ tags: [kandy, design, virtues]
 
 Status: **approved** (all §6 decisions as recommended: Option A, both charm reworks, atonement after the quarrel, hidden sins folded into Humility and Diligence). Built as a mirror sister system to the Seven Deadly Sins ([[Seven Sins (design)]]).
 
-Implemented: **Phase 1, the virtue core** (`virtue/holders, tick, setup, tier, deed, active, uninstall`; atonement tags in `sin/holders`; `sin/tier` skips virtue weapons). The relic and charm folders still run their old code beside it; the atonement tags exist but no sin drawback reads them yet. Next: one virtue at a time (move its folders into `virtue/<virtue>/`, new mechanics, atonement gate and tax, recipes, HUD, menu).
+Implemented: **all seven virtues** (2026-12-01), as Option A. Where vanilla commands could not do a mechanic exactly, the code takes a shortcut, listed in [[Virtue Core]]. Deeds for monastic virtues were dropped (no weapon to store them on).
 
 ---
 

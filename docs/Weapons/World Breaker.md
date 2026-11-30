@@ -1,38 +1,37 @@
 ---
 type: weapon
-category: Relic
+category: Virtue
 sin: ""
-virtue_planned: "Humility"
+virtue: "Humility"
 base_item: "mace"
-command: "kandy:worldbreaker/give"
-source_path: "data/kandy/function/worldbreaker"
-files: 12
-lines: 62
-tags: [kandy, weapon, relic]
+command: "kandy:virtue/humility/weapon/give"
+source_path: "data/kandy/function/virtue/humility/weapon"
+files: 25
+lines: 201
+tags: [kandy, weapon, virtue]
 ---
 
 # World Breaker
 
-`data/kandy/function/worldbreaker/` · **12 functions, 62 lines** · give: `/function kandy:worldbreaker/give`
+`data/kandy/function/virtue/humility/weapon/` · **25 functions, 201 lines** · give: `/function kandy:virtue/humility/weapon/give`
 
-**Relic.** Base item: mace.
-
-> [!note] Planned for the Virtues as the **Humility** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
+**Virtue of Humility.** Base item: mace.
 
 ## What it does
 
-Charged hits drag enemies toward you for 3 seconds. Start sneaking while holding it for Event Horizon: everything within 10 blocks is pulled in for up to 5s while you keep sneaking, and you're heavily slowed (25s cooldown once it ends; letting go of Sneak or switching items ends it early). Sneak-attack while airborne to slam the target down for +6 damage.
+Lowly Stance: +15% damage to foes level with or above you, +2 armor toughness while sneaking. Charged hits drag foes in for 3s and Ground them (no jumping or levitating, so no Dragoon Leap) for 3s. Sneak-attack midair to slam for +6. Hold Sneak 1s: Event Horizon drags everything within 8 blocks (not teammates) down and in for 4s (20s cooldown).
 
-- **Core:** Gravity Core
-- **Core recipe:** Nether Star center, 4 Crying Obsidian on the sides, 4 Obsidian in the corners
-- **Unlocks when you get:** Nether Star
-- **Forge with:** Mace + Anvil
+## Tiers
+
+T2 after 15 foes pulled from the air: 10-block pull, 4s Grounded. T3 after 20 kills on foes with more max health than your health: Resistance III from the set, slams quake 6 damage within 4 blocks.
+
+- **Core:** Humility Core
 
 ## How it is wired
 
-- Detected each tick by [[Item Detection]] (`holders.mcfunction`).
+- Detected each tick by [[Virtue Core]] (`virtue/holders.mcfunction`); the set, atonement and tempering tax are listed there and in [[Quarrel and Atonement]].
 - Recharging skills show on the [[HUD Boss Bars]].
 - Crafted through [[Crafting and Cores]].
 
 ---
-Back to [[Home]] · [[Weapons.base]] · [[Item Detection]]
+Back to [[Home]] · [[Weapons.base]] · [[Virtue Core]]

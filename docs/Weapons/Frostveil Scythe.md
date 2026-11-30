@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Melancholy"
-virtue_planned: ""
+virtue: ""
 base_item: "diamond hoe"
 command: "kandy:sin/melancholy/weapon/give"
 source_path: "data/kandy/function/sin/melancholy/weapon"

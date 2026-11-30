@@ -2,7 +2,7 @@
 type: charm
 category: Sin
 sin: "Vanity"
-virtue_planned: ""
+virtue: ""
 base_item: "charm"
 command: "kandy:sin/vanity/charm/give"
 source_path: "data/kandy/function/sin/vanity/charm"

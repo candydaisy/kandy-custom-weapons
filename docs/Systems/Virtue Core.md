@@ -2,38 +2,39 @@
 type: system
 side: server
 module: virtue/
-lines: 265
+lines: 309
 source_path: "data/kandy/function/virtue"
 tags: [kandy, system]
 ---
 
 # Virtue Core
 
-`virtue/holders, tick, setup, tier, deed, active, uninstall` · **265 lines** · design: [[Seven Virtues (design)]]
+`virtue/holders, tick, setup, tier, deed, active, uninstall` · **309 lines** (core) · whole `virtue/` folder: 217 functions, 2,275 lines · design: [[Seven Virtues (design)]]
 
-> [!warning] Work in progress (uncommitted at the time of writing). Phase 1, the core, is in. No virtue has its own mechanics yet; the relics and trinkets still run their old code beside it.
+The Seven Heavenly Virtues mirror the sins: power with a **discipline** instead of a drawback. The core is a copy of the [[Sin Core]] shape, and each virtue keeps its mechanics in `virtue/<virtue>/weapon/` and `virtue/<virtue>/charm/`.
 
-The Seven Heavenly Virtues mirror the sins: power with a discipline instead of a drawback. The core is a copy of the [[Sin Core]] shape:
+- **setup:** `kandy.cd.<virtue>`, `kandy.cdmax.<virtue>`, `kandy.ccd.<virtue>`, `kandy.ccdmax.<virtue>` for all seven, `kandy.vt` (tier), `kandy.vdeed` (deeds), `kandy.vgift` (ticks left on a buff a virtue gave), then each virtue's own setup.
+- **holders:** tags `kandy.<virtue>.w / .wi / .c / .set`. Runs *before* `sin/tick` so [[Quarrel and Atonement]] can read `.c`. Virtues don't quarrel.
+- **tick:** counts cooldowns and `kandy.vgift` down and runs every virtue's weapon and charm tick.
+- **tier / deed / active:** same as the sin versions, keyed on `realm:"virtue"`. `deed` reuses `sin/set_deeds` and calls `virtue/<v>/weapon/retier`, which calls the generated `stamp` (item data + lore). `active` refuses players tagged `kandy.sealed` (inside a Repelling Singularity); `sin/active` does too.
+- **Disciplines never block a virtue's gift:** abilities that grant Strength, Speed or Absorption set `kandy.vgift`, and the Humble Stone, Catalyst and Rosary let those through.
+- **Migration:** old items keep their `ability`/`charm` keys and count as tier 1; weapons get `stamp {tier:1}` the first time they're held.
 
-- **setup:** `kandy.cd.<virtue>`, `kandy.cdmax.<virtue>`, `kandy.ccd.<virtue>`, `kandy.ccdmax.<virtue>` for all seven, plus `kandy.vt` (tier) and `kandy.vdeed` (deeds).
-- **holders:** tags `kandy.<virtue>.w / .wi / .c / .set`. Runs *before* `sin/tick` so [[Quarrel and Atonement]] can read `.c`. Virtues don't quarrel: any number of virtue charms work together.
-- **tier / deed / active:** same as the sin versions, keyed on `realm:"virtue"` and `virtue:"<name>"`. `deed` reuses `sin/set_deeds`.
+## The seven
 
-## Planned pairs (from `virtue/holders`)
+| Virtue | Weapon (cooldown) | Charm | Set bonus | Tier 2 / tier 3 deeds |
+|---|---|---|---|---|
+| Humility | [[World Breaker]], Event Horizon (20s) | [[Humble Stone]] | Down to Earth | 15 foes pulled from the air / 20 mightier foes felled |
+| Charity | [[Oathbound Warhorn]], Gifts (60s, 45s at T3) | [[Merchant's Sigil]] | Open Hands | 30 teammates blessed / 100 tithes shared |
+| Chastity | [[Eclipse Longbow]], Repelling Singularity (14s) | [[Alchemist Catalyst]] | Sacred Veil | 25 cleanses / 30 full-draw hits without being struck in melee |
+| Kindness | [[Lifebloom Staff]], Mending Pulse (12s) | [[Beastmaster's Whistle]] | Living Garden | 100 hearts healed / 10 lives shielded |
+| Temperance | none (monastic) | [[Ascetic's Rosary]] | St. Anthony's Shield | no tiers |
+| Patience | none (monastic) | [[Stormcaller Coil]] | Unshakable Foundation | no tiers |
+| Diligence | [[Tempest Pike]], Gale Surge (4s, 3s at T2) | [[Tinker's Whetstone]] | The Eternal Engine | 40 Surges in a fight / 40 pieces mended by the Engine |
 
-| Virtue | Weapon | Charm |
-|---|---|---|
-| Humility | [[World Breaker]] | [[Predator's Fang]] (to become "Humble Stone") |
-| Charity | [[Oathbound Warhorn]] | [[Merchant's Sigil]] |
-| Chastity | [[Eclipse Longbow]] | [[Alchemist Catalyst]] |
-| Kindness | [[Lifebloom Staff]] | [[Beastmaster's Whistle]] |
-| Temperance | none (monastic) | Ascetic's Rosary (new) |
-| Patience | none (monastic) | [[Stormcaller Coil]] |
-| Diligence | [[Tempest Pike]] | [[Tinker's Whetstone]] |
+Monastic virtues have no weapon: their set is the charm with an ordinary item (no custom data) or nothing in the main hand.
 
-Monastic virtues have no weapon: their set is the charm with an ordinary item or nothing in the main hand.
-
-Next steps: [[Finish the Virtues]].
+> [!note] Shortcuts taken where vanilla can't do the design exactly (each is a `shortcut:` comment in the code): Grounded doesn't stop Elytra; the Catalyst punishes tainted food rather than refusing it; Sacred Veil softens any first blow, not just projectiles; Shared Wound triggers at 2 hearts, not on the killing blow; Vow of Fasting burns food off with a strong Hunger; Unshakable stops knockback but not ability pulls.
 
 ---
 Back to [[Home]] · [[System Map.canvas]]

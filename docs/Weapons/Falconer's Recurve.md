@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Envy"
-virtue_planned: ""
+virtue: ""
 base_item: "bow"
 command: "kandy:sin/envy/weapon/give"
 source_path: "data/kandy/function/sin/envy/weapon"

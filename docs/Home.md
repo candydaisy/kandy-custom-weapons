@@ -28,7 +28,7 @@ tags: [kandy, home]
 ![[Weapons.base]]
 
 ## Charms
-[[Abyssal Pearl]] · [[Alchemist Catalyst]] · [[Angler's Lure]] · [[Beastmaster's Whistle]] · [[Berserker Token]] · [[Deepdelver Lamp]] · [[Enderbrace]] · [[Hare's Foot]] · [[Harvester's Sheaf]] · [[Hearthstone]] · [[Merchant's Sigil]] · [[Molten Core]] · [[Moonlit Pendant]] · [[Phoenix Plume]] · [[Plunderer's Coin]] · [[Predator's Fang]] · [[Prism Mirror]] · [[Reaper's Knuckle]] · [[Slayer's Tally]] · [[Stormcaller Coil]] · [[Tinker's Whetstone]] · [[Verdant Sprig]] · [[Void Talisman]] · [[Wardlight Lantern]] · [[Watcher's Lens]] · [[Wayfarer's Compass]] · [[Zephyr Charm]]
+[[Abyssal Pearl]] · [[Alchemist Catalyst]] · [[Angler's Lure]] · [[Beastmaster's Whistle]] · [[Berserker Token]] · [[Deepdelver Lamp]] · [[Enderbrace]] · [[Hare's Foot]] · [[Harvester's Sheaf]] · [[Hearthstone]] · [[Merchant's Sigil]] · [[Molten Core]] · [[Moonlit Pendant]] · [[Phoenix Plume]] · [[Plunderer's Coin]] · [[Humble Stone]] · [[Prism Mirror]] · [[Ascetic's Rosary]] · [[Slayer's Tally]] · [[Stormcaller Coil]] · [[Tinker's Whetstone]] · [[Verdant Sprig]] · [[Void Talisman]] · [[Wardlight Lantern]] · [[Watcher's Lens]] · [[Wayfarer's Compass]] · [[Zephyr Charm]]
 
 ![[Charms.base]]
 

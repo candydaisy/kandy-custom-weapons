@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Pride"
-virtue_planned: ""
+virtue: ""
 base_item: "netherite spear"
 command: "kandy:sin/pride/weapon/give"
 source_path: "data/kandy/function/sin/pride/weapon"

@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Sloth"
-virtue_planned: ""
+virtue: ""
 base_item: "shield"
 command: "kandy:sin/sloth/weapon/give"
 source_path: "data/kandy/function/sin/sloth/weapon"

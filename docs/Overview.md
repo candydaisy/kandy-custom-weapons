@@ -7,7 +7,7 @@ tags: [kandy, overview]
 # Overview
 
 ## The main idea
-**Kandy Custom Weapons** is a Minecraft Java data pack (26.1–26.3, pack format 101–121) that adds 14 forged weapons and 27 charms, built around the **Seven Deadly Sins**. Each sin pairs a powerful weapon with a charm; together they give a set bonus, and every sin item carries a real drawback. Sin weapons grow through three tiers by *indulging* their sin. Two more sins (Melancholy, Vanity) are hidden behind rituals. Next on the roadmap: the **Seven Heavenly Virtues**, which reuse the leftover relics and trinkets and can cancel ("atone") a sin's drawback.
+**Kandy Custom Weapons** is a Minecraft Java data pack (26.1–26.3, pack format 101–121) that adds 14 forged weapons and 27 charms, built around the **Seven Deadly Sins**. Each sin pairs a powerful weapon with a charm; together they give a set bonus, and every sin item carries a real drawback. Sin weapons grow through three tiers by *indulging* their sin. Two more sins (Melancholy, Vanity) are hidden behind rituals. Beside them stand the **Seven Heavenly Virtues**: weapons and charms with a discipline instead of a drawback, which never quarrel and can cancel ("atone") a sin's drawback for a tax.
 
 It is pure vanilla commands: `.mcfunction`, advancements as event hooks, predicates, recipes and damage types. No mods, no resource pack required.
 
@@ -25,11 +25,11 @@ See [[Main Flow.canvas]].
 
 | | |
 |---|---|
-| Weapons | 14: 9 sin weapons, 5 relics ([[Weapons.base]]) |
-| Charms | 27: 9 sin charms, 18 trinkets ([[Charms.base]]) |
+| Weapons | 14: 9 sin weapons, 5 virtue weapons ([[Weapons.base]]) |
+| Charms | 27: 9 sin charms, 7 virtue charms, 11 trinkets ([[Charms.base]]) |
 | Sins | 9: 7 + 2 hidden ([[Sins.base]]) |
 | Tiers per sin weapon | 3 |
-| Functions | 685 `.mcfunction` files; `sin/` alone is 299 files / 3,337 lines |
+| Functions | 749 `.mcfunction` files; `sin/` is 299+ files / 3,337+ lines, `virtue/` is 217 files / 2,275 lines |
 | Recipes | 82 (Cores + forges), 37 recipe-unlock advancements |
 | `give_all` | 37 items (hidden sins excluded) |
 | Item checks per tick | 205 `execute as @a if items` lines |
@@ -43,7 +43,7 @@ See [[Main Flow.canvas]].
 
 ## Where it falls short
 - Per-tick cost grows with every item: [[Per-tick item detection cost]], [[HUD hides bars every tick]].
-- Virtues are half built: [[Finish the Virtues]].
+- The virtues are built but untested in-game; several mechanics are vanilla-limited approximations ([[Virtue Core]]).
 - Full list: [[Improvements]].
 
 ---

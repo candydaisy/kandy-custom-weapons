@@ -1,6 +1,6 @@
 ---
 type: design
-item: "[[Reaper's Knuckle]]"
+item: "[[Ascetic's Rosary]]"
 category: Trinket
 sin: ""
 virtue_planned: ""
@@ -72,4 +72,4 @@ Following the Kandy Custom Weapons two-step system:
 - **Downside:** `entity_hurt_player` advancement with `source_entity` in `#minecraft:undead` → `damage @s 1 kandy:reapers_knuckle_chill`.
 
 ---
-Built as [[Reaper's Knuckle]] · Back to [[Ideas Index]] · [[Home]]
+Built as [[Ascetic's Rosary]] · Back to [[Ideas Index]] · [[Home]]

@@ -1,39 +1,37 @@
 ---
 type: charm
-category: Trinket
+category: Virtue
 sin: ""
-virtue_planned: "Diligence"
-base_item: "charm"
-command: "kandy:tinkers_whetstone/give"
-source_path: "data/kandy/function/tinkers_whetstone"
-files: 11
-lines: 73
-tags: [kandy, charm, trinket]
+virtue: "Diligence"
+base_item: "brick"
+command: "kandy:virtue/diligence/charm/give"
+source_path: "data/kandy/function/virtue/diligence/charm"
+files: 12
+lines: 102
+tags: [kandy, charm, virtue]
 ---
 
 # Tinker's Whetstone
 
-`data/kandy/function/tinkers_whetstone/` · **11 functions, 73 lines** · give: `/function kandy:tinkers_whetstone/give`
+`data/kandy/function/virtue/diligence/charm/` · **12 functions, 102 lines** · give: `/function kandy:virtue/diligence/charm/give`
 
-**Trinket.** Base item: charm.
-
-> [!note] Planned for the Virtues as the **Diligence** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
+**Virtue of Diligence.** Base item: brick.
 
 Design doc: [[Tinker's Whetstone (design)]]
 
 ## What it does
 
-Mends your held item by 1 durability every 5s. Sneak still for 2s with a weapon: +1 attack damage for 20s (60s cooldown). Downside: -10% attack speed.
+Mends your held item 1 durability every 5s. Sneak still 2s with a weapon: +1.5 attack damage for 20s (60s). **Discipline:** idle for 1s, -10% attack speed; still for 4s, Mining Fatigue until you move.
 
+- **Core:** Tinker Core
 - **Core recipe (center / sides / corners):** Anvil / Iron Ingots / Flint
-- **Unlocks when you:** Get an Anvil or Grindstone
 - **Forge with:** Brick + Grindstone
 
 ## How it is wired
 
-- Detected each tick by [[Item Detection]] (`holders.mcfunction`).
+- Detected each tick by [[Virtue Core]] (`virtue/holders.mcfunction`); the set, atonement and tempering tax are listed there and in [[Quarrel and Atonement]].
 - Recharging skills show on the [[HUD Boss Bars]].
 - Crafted through [[Crafting and Cores]].
 
 ---
-Back to [[Home]] · [[Charms.base]] · [[Item Detection]]
+Back to [[Home]] · [[Charms.base]] · [[Virtue Core]]

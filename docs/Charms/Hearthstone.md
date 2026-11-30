@@ -2,7 +2,7 @@
 type: charm
 category: Sin
 sin: "Gluttony"
-virtue_planned: ""
+virtue: ""
 base_item: "charm"
 command: "kandy:sin/gluttony/charm/give"
 source_path: "data/kandy/function/sin/gluttony/charm"

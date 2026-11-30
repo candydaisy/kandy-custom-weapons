@@ -1,6 +1,6 @@
 ---
 type: design
-item: "[[Predator's Fang]]"
+item: "[[Humble Stone]]"
 category: Trinket
 sin: ""
 virtue_planned: "Humility"
@@ -76,4 +76,4 @@ Following the Kandy Custom Weapons two-step system:
 - **Bonus damage:** custom damage type in `#minecraft:bypasses_cooldown` so it lands in the same tick as the hit, with the busy-tag guard like Pyroclast.
 
 ---
-Built as [[Predator's Fang]] · Back to [[Ideas Index]] · [[Home]]
+Built as [[Humble Stone]] · Back to [[Ideas Index]] · [[Home]]

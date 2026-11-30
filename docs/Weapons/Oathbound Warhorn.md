@@ -1,40 +1,39 @@
 ---
 type: weapon
-category: Relic
+category: Virtue
 sin: ""
-virtue_planned: "Charity"
+virtue: "Charity"
 base_item: "goat horn"
-command: "kandy:warhorn/give"
-source_path: "data/kandy/function/warhorn"
-files: 9
-lines: 46
-tags: [kandy, weapon, relic]
+command: "kandy:virtue/charity/weapon/give"
+source_path: "data/kandy/function/virtue/charity/weapon"
+files: 14
+lines: 105
+tags: [kandy, weapon, virtue]
 ---
 
 # Oathbound Warhorn
 
-`data/kandy/function/warhorn/` · **9 functions, 46 lines** · give: `/function kandy:warhorn/give`
+`data/kandy/function/virtue/charity/weapon/` · **14 functions, 105 lines** · give: `/function kandy:virtue/charity/weapon/give`
 
-**Relic.** Base item: goat horn.
-
-> [!note] Planned for the Virtues as the **Charity** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
+**Virtue of Charity.** Base item: goat horn.
 
 Design doc: [[Oathbound Warhorn (design)]]
 
 ## What it does
 
-Works from either hand. Blow: War Cry, you and teammates within 16 blocks get Strength III + Speed III for 10s. Sneak + blow: Rally, you and teammates within 16 blocks are cleansed (Weakness, Poison, Slowness, Mining Fatigue, Darkness, leaving pack drawbacks alone) and get Resistance III for 10s; monsters within 6 blocks are shoved back. 90s cooldown, shared. Only helps your team (see Teams). Downside: monsters within 24 blocks get Speed I and you glow for 8s.
+Either hand. Blow: Gift of Might, Strength II + Speed II for 12s to you and teammates within 16. Sneak + blow: Gift of Shelter, cleanse + Resistance II + Regeneration II for 10s. 60s shared cooldown. Benefactor: experience within 16 blocks is worth 50% more and flies to your teammates.
 
-- **Core:** Oath Core
-- **Core recipe:** Bell center, 4 White Banners on the sides, 4 Gold Ingots in the corners
-- **Unlocks when you get:** Getting a Goat Horn or winning a Raid
-- **Forge with:** Goat Horn + Totem of Undying
+## Tiers
+
+T2 after 30 teammates blessed: 16s Might with Absorption I. T3 after 100 tithes shared: 45s cooldown, Shelter adds Fire Resistance and 5s of Wither immunity.
+
+- **Core:** Charity Core
 
 ## How it is wired
 
-- Detected each tick by [[Item Detection]] (`holders.mcfunction`).
+- Detected each tick by [[Virtue Core]] (`virtue/holders.mcfunction`); the set, atonement and tempering tax are listed there and in [[Quarrel and Atonement]].
 - Recharging skills show on the [[HUD Boss Bars]].
 - Crafted through [[Crafting and Cores]].
 
 ---
-Back to [[Home]] · [[Weapons.base]] · [[Item Detection]]
+Back to [[Home]] · [[Weapons.base]] · [[Virtue Core]]

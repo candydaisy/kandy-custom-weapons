@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Vanity"
-virtue_planned: ""
+virtue: ""
 base_item: "golden sword"
 command: "kandy:sin/vanity/weapon/give"
 source_path: "data/kandy/function/sin/vanity/weapon"

@@ -1,39 +1,37 @@
 ---
 type: charm
-category: Trinket
+category: Virtue
 sin: ""
-virtue_planned: "Patience"
-base_item: "charm"
-command: "kandy:stormcaller_coil/give"
-source_path: "data/kandy/function/stormcaller_coil"
-files: 8
-lines: 70
-tags: [kandy, charm, trinket]
+virtue: "Patience"
+base_item: "copper ingot"
+command: "kandy:virtue/patience/charm/give"
+source_path: "data/kandy/function/virtue/patience/charm"
+files: 11
+lines: 99
+tags: [kandy, charm, virtue]
 ---
 
 # Stormcaller Coil
 
-`data/kandy/function/stormcaller_coil/` · **8 functions, 70 lines** · give: `/function kandy:stormcaller_coil/give`
+`data/kandy/function/virtue/patience/charm/` · **11 functions, 99 lines** · give: `/function kandy:virtue/patience/charm/give`
 
-**Trinket.** Base item: charm.
-
-> [!note] Planned for the Virtues as the **Patience** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
+**Virtue of Patience.** Base item: copper ingot.
 
 Design doc: [[Stormcaller Coil (design)]]
 
 ## What it does
 
-Sprinting builds Static; at 100% your next charged hit adds +4 armor-piercing lightning damage and Slowness II for 1s. Speed I in the rain. Downside: in thunderstorms, a 1-in-5 chance every 30s of being struck for 3.
+Walking calmly (not sprinting) builds Static. Struck at 50%+, it arcs into the attacker for up to 6 and throws them back; at 100%, your next strike discharges for +4 and Slowness II. Speed I in the rain. **Discipline:** striking before you're full spends all your Static; two hits within half a second bring Weakness I.
 
+- **Core:** Storm Core
 - **Core recipe (center / sides / corners):** Lightning Rod / Copper Blocks / Redstone
-- **Unlocks when you:** Get a Lightning Rod or be in a thunderstorm
 - **Forge with:** Copper Ingot + Glowstone Dust
 
 ## How it is wired
 
-- Detected each tick by [[Item Detection]] (`holders.mcfunction`).
+- Detected each tick by [[Virtue Core]] (`virtue/holders.mcfunction`); the set, atonement and tempering tax are listed there and in [[Quarrel and Atonement]].
 - Recharging skills show on the [[HUD Boss Bars]].
 - Crafted through [[Crafting and Cores]].
 
 ---
-Back to [[Home]] · [[Charms.base]] · [[Item Detection]]
+Back to [[Home]] · [[Charms.base]] · [[Virtue Core]]

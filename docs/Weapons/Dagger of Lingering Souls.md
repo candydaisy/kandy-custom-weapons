@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Gluttony"
-virtue_planned: ""
+virtue: ""
 base_item: "golden sword"
 command: "kandy:sin/gluttony/weapon/give"
 source_path: "data/kandy/function/sin/gluttony/weapon"

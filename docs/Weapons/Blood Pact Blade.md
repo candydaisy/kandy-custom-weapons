@@ -2,7 +2,7 @@
 type: weapon
 category: Sin
 sin: "Lust"
-virtue_planned: ""
+virtue: ""
 base_item: "netherite sword"
 command: "kandy:sin/lust/weapon/give"
 source_path: "data/kandy/function/sin/lust/weapon"
