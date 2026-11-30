@@ -23,7 +23,7 @@ function kandy:sin/pride/charm/give
 function kandy:virtue/charity/charm/give
 function kandy:sin/envy/charm/give
 function kandy:sin/sloth/charm/give
-function kandy:stormcaller_coil/give
+function kandy:virtue/patience/charm/give
 function kandy:deepdelver_lamp/give
 function kandy:virtue/temperance/charm/give
 function kandy:sin/lust/charm/give

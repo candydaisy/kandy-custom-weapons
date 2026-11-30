@@ -11,82 +11,82 @@
         {
           "text": "S",
           "italic": false,
-          "color": "#f4a261"
+          "color": "#64748b"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#f1985e"
+          "color": "#5e7e9a"
         },
         {
           "text": "o",
           "italic": false,
-          "color": "#ef8e5b"
+          "color": "#5887a8"
         },
         {
           "text": "r",
           "italic": false,
-          "color": "#ec8357"
+          "color": "#5291b7"
         },
         {
           "text": "m",
           "italic": false,
-          "color": "#ea7954"
+          "color": "#4d9bc5"
         },
         {
           "text": "c",
           "italic": false,
-          "color": "#e76f51"
+          "color": "#47a5d4"
         },
         {
           "text": "a",
           "italic": false,
-          "color": "#c88171"
+          "color": "#41aee2"
         },
         {
           "text": "l",
           "italic": false,
-          "color": "#a99391"
+          "color": "#3bb8f1"
         },
         {
           "text": "l",
           "italic": false,
-          "color": "#8aa5b0"
+          "color": "#34b9f5"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#6bb7d0"
+          "color": "#2db2ee"
         },
         {
           "text": "r",
           "italic": false,
-          "color": "#4cc9f0"
+          "color": "#26aae8"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#4ab4f0"
+          "color": "#1fa2e1"
         },
         {
           "text": "C",
           "italic": false,
-          "color": "#489fef"
+          "color": "#189bdb"
         },
         {
           "text": "o",
           "italic": false,
-          "color": "#478bef"
+          "color": "#1093d4"
         },
         {
           "text": "i",
           "italic": false,
-          "color": "#4576ee"
+          "color": "#098cce"
         },
         {
           "text": "l",
           "italic": false,
-          "color": "#4361ee"
+          "color": "#0284c7"
         }
       ],
       "minecraft:rarity": "epic",
@@ -94,30 +94,47 @@
       "minecraft:max_stack_size": 1,
       "minecraft:lore": [
         {
-          "text": "Sprinting builds Static (0-100%). At 100%, your next charged hit discharges:",
+          "text": "Stored Potential: walking calmly (not sprinting) builds Static, 1% per half block.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "+4 armor-piercing lightning damage and Slowness II for 1s.",
+          "text": "Struck at 50%+ Static: it discharges into the attacker (up to 6 lightning damage) and throws them back.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Rain and thunder grant Speed I.",
+          "text": "At 100%, your next strike discharges instead: +4 lightning damage and Slowness II for 1s.",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Rain under open sky: Speed I.",
           "color": "aqua",
           "italic": false
         },
         {
-          "text": "In a thunderstorm, the sky sometimes answers: you get struck for 3.",
+          "text": "Monastic: with an ordinary item or nothing in hand, you can't be knocked back, and a discharge",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "gives you and your team within 16 blocks Absorption II for 10s.",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Inner Restraint: striking before you're full spends all your Static, and hitting too fast brings Weakness I.",
           "color": "red",
+          "italic": false
+        },
+        {
+          "text": "Virtue of Patience",
+          "color": "#38bdf8",
           "italic": false
         }
       ],
-      "minecraft:custom_data": {
-        "charm": "StormcallerCoil",
-        "type": "talisman"
-      }
+      "minecraft:custom_data": "{virtue:\"patience\",realm:\"virtue\",type:\"charm\",tier:1}"
     }
   }
 }

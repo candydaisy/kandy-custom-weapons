@@ -39,3 +39,4 @@ function kandy:virtue/chastity/charm/setup
 function kandy:virtue/kindness/weapon/setup
 function kandy:virtue/kindness/charm/setup
 function kandy:virtue/temperance/charm/setup
+function kandy:virtue/patience/charm/setup

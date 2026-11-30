@@ -5,7 +5,6 @@ tag @a remove kandy.charm.zephyr
 tag @a remove kandy.charm.abyssal_pearl
 tag @a remove kandy.charm.molten_core
 tag @a remove kandy.charm.void_talisman
-tag @a remove kandy.charm.stormcaller_coil
 tag @a remove kandy.charm.deepdelver_lamp
 tag @a remove kandy.charm.wayfarers_compass
 tag @a remove kandy.charm.tinkers_whetstone
@@ -41,8 +40,6 @@ execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"MoltenCore
 execute as @a if items entity @s container.* *[custom_data~{charm:"VoidTalisman"}] run tag @s add kandy.charm.void_talisman
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"VoidTalisman"}] run tag @s add kandy.charm.void_talisman
 
-execute as @a if items entity @s container.* *[custom_data~{charm:"StormcallerCoil"}] run tag @s add kandy.charm.stormcaller_coil
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"StormcallerCoil"}] run tag @s add kandy.charm.stormcaller_coil
 execute as @a if items entity @s container.* *[custom_data~{charm:"DeepdelverLamp"}] run tag @s add kandy.charm.deepdelver_lamp
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"DeepdelverLamp"}] run tag @s add kandy.charm.deepdelver_lamp
 execute as @a if items entity @s container.* *[custom_data~{charm:"WayfarersCompass"}] run tag @s add kandy.charm.wayfarers_compass

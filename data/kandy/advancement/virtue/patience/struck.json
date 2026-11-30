@@ -1,0 +1,21 @@
+{
+  "criteria": {
+    "struck": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "distance": {
+              "absolute": {
+                "max": 16
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kandy:virtue/patience/charm/struck"
+  }
+}

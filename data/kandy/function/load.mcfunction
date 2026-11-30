@@ -8,7 +8,6 @@ function kandy:zephyr/setup
 function kandy:abyssal_pearl/setup
 function kandy:molten_core/setup
 function kandy:void_talisman/setup
-function kandy:stormcaller_coil/setup
 function kandy:deepdelver_lamp/setup
 function kandy:wayfarers_compass/setup
 function kandy:tinkers_whetstone/setup
@@ -39,6 +38,8 @@ advancement revoke @a only kandy:sin/greed/plunder
 advancement revoke @a only kandy:virtue/kindness/hit
 advancement revoke @a only kandy:virtue/kindness/using
 advancement revoke @a only kandy:virtue/temperance/blow
+advancement revoke @a only kandy:virtue/patience/hit
+advancement revoke @a only kandy:virtue/patience/struck
 advancement revoke @a only kandy:sin/pride/hit
 advancement revoke @a only kandy:sin/pride/using
 advancement revoke @a only kandy:sin/envy/hit

@@ -36,7 +36,6 @@ function kandy:zephyr/uninstall
 function kandy:abyssal_pearl/uninstall
 function kandy:molten_core/uninstall
 function kandy:void_talisman/uninstall
-function kandy:stormcaller_coil/uninstall
 function kandy:deepdelver_lamp/uninstall
 function kandy:wayfarers_compass/uninstall
 function kandy:tinkers_whetstone/uninstall

@@ -21,7 +21,7 @@ function kandy:sin/pride/charm/give_core
 function kandy:virtue/charity/charm/give_core
 function kandy:sin/envy/charm/give_core
 function kandy:sin/sloth/charm/give_core
-function kandy:stormcaller_coil/give_core
+function kandy:virtue/patience/charm/give_core
 function kandy:deepdelver_lamp/give_core
 function kandy:virtue/temperance/charm/give_core
 function kandy:sin/lust/charm/give_core
