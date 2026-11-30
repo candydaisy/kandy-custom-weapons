@@ -3,9 +3,11 @@ type: improvement
 area: Docs
 priority: Low
 effort: Small
-status: Todo
+status: Done
 system: "[[Menu and Give Commands]]"
-tags: [kandy, improvement]
+tags:
+  - kandy
+  - improvement
 ---
 
 # README item count is off by one

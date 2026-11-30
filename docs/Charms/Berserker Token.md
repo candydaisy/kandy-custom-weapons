@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Wrath]]. Base item: charm.
 
+Design doc: [[Berserker Token (design)]] (original, before the sin rework)
+
 ## What it does
 
 At 4 hearts or less: 8s Battle Frenzy (Strength I, Speed I, Night Vision); charged hits heal 2 hearts (3s cooldown). Then a 3s Slowness/Weakness crash. Recharges in 60s.

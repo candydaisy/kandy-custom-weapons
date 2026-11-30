@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Greed]]. Base item: charm.
 
+Design doc: [[Plunderer's Coin (design)]] (original, before the sin rework)
+
 ## What it does
 
 Mobs you kill have a 25% chance to drop their loot twice (Looting counts, bosses excluded) and drop 50% more experience. Downside: each mob kill costs 1 hunger point.

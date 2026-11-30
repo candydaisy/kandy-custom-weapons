@@ -19,6 +19,8 @@ tags: [kandy, weapon, relic]
 
 > [!note] Planned for the Virtues as the **Diligence** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Tempest Pike (design)]]
+
 ## What it does
 
 9 attack damage, 1.2 attack speed, +0.5 reach. Charged and thrown hits arc lightning to the 2 nearest creatures within 6 blocks (3 armor-piercing damage + Slowness II for 2s). Jump again midair: Gale Surge, a 6-block dash that hits what you pass for 3 and cancels fall damage (4s cooldown). Sneak + charged melee hit, or any thrown hit: Skyward Wrath strikes the nearest other creature within 12 blocks of the one you hit (or that one, if nobody else is near) for 8 armor-piercing damage within 3 blocks and launches targets (10s cooldown).

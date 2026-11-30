@@ -17,6 +17,8 @@ tags: [kandy, weapon, sin]
 
 **Sin item** of [[Sin of Greed]]. Base item: crossbow.
 
+Design doc: [[Chainwarden Arbalest (design)]] (original, before the sin rework)
+
 ## What it does
 
 Bolts Shackle what they hit (Slowness I 2s). A bolt that hits a creature Tethers it for 4s (10s cooldown, from when the Tether ends); Sneak while Tethered to Reel: light targets fly to you, heavy ones (players, golems, ravagers, wardens, bosses) pull you to them instead, with no fall damage. With no Tether up, Sneak within 3s of your bolt sticking in a block to Grapple to it (up to 30 blocks, 8s cooldown). Downside: -15% movement speed while a Tether is up.

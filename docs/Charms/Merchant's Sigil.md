@@ -19,6 +19,8 @@ tags: [kandy, charm, trinket]
 
 > [!note] Planned for the Virtues as the **Charity** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Merchant's Sigil (design)]]
+
 ## What it does
 
 Hero of the Village I and Luck I while carried; +3 XP per villager trade (5s cooldown). Downside: illagers and raiders within 16 blocks get Speed I.

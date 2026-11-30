@@ -19,6 +19,8 @@ tags: [kandy, charm, trinket]
 
 > [!note] Planned for the Virtues as the **Chastity** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Alchemist Catalyst (design)]]
+
 ## What it does
 
 Cleanses Poison, Wither, Slowness, Weakness, Mining Fatigue, Darkness and Blindness into brief buffs (15s cooldown); leaves Blood Pact / World Breaker drawbacks alone. Beneficial potions (drunk, splash or lingering) last 50% longer (max 8 min). Carrying 3+ brewed potions: +1 max heart.

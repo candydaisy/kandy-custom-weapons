@@ -17,6 +17,8 @@ tags: [kandy, weapon, sin]
 
 **Sin item** of [[Sin of Envy]]. Base item: bow.
 
+Design doc: [[Falconer's Recurve (design)]] (original, before the sin rework)
+
 ## What it does
 
 Keep your crosshair on a creature for 0.75s while drawing to Lock On (it glows; the lock lasts 8s and each homing shot refreshes it). Full-draw arrows fired while locked curve toward the target for 15% less damage. Sneak + full draw: Falcon Volley, 3 extra homing spectral arrows (14s cooldown). Downside: while a lock is up you have Darkness and Slowness II, and locking onto a player makes you glow for 3s.

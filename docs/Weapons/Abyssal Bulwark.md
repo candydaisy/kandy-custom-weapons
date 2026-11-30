@@ -17,6 +17,8 @@ tags: [kandy, weapon, sin]
 
 **Sin item** of [[Sin of Sloth]]. Base item: shield.
 
+Design doc: [[Abyssal Bulwark (design)]] (original, before the sin rework)
+
 ## What it does
 
 Works in either hand: +0.25 knockback resistance, +2 armor toughness, axes disable it for half as long. Blocking stores Abyssal Pressure (max 5, fades after 10s) and gives Resistance I (II at 4+). Tap Sneak just before a blocked melee hit to Parry: the attacker gets Slowness IV + Weakness II for 2s, +3 Pressure (4s cooldown). Sneak + Jump: Tidal Surge cone up to 7 blocks, 4/7/10 damage by charges, plus Slowness II and Mining Fatigue II for 4s (players are also lifted briefly) (8s cooldown). Downside: Heavy: -10% movement speed while held in either hand, and Tidal Surge's recoil gives you Slowness II for 2s.

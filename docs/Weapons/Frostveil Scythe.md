@@ -17,6 +17,8 @@ tags: [kandy, weapon, sin]
 
 **Sin item** of [[Sin of Melancholy]]. Base item: diamond hoe.
 
+Design doc: [[Frostveil Scythe (design)]] (original, before the sin rework)
+
 ## What it does
 
 8 attack damage, 1.0 attack speed, +0.5 reach. Charged hits stack Hypothermia (-10% speed per stack, clears after 6s). At 5 stacks the target is Frozen Solid for 1.5s (then 5s immune). Hitting a frozen target Shatters it for 6 armor-ignoring damage plus 3 to others within 4 blocks. Sneak-attack: Frost Nova, 4 damage + 2 stacks within 5 blocks and briefly freezes still water (8s cooldown). Downside: Its chill slows you 5% while held, and in powder snow you take an extra 1 freeze damage per second.

@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Deepdelver Lamp (design)]]
+
 ## What it does
 
 Night Vision below Y 40 in the dark. Sneak still for 2s: ores within 6 blocks glow for 5s (30s cooldown). Downside: you glow to other players while underground.

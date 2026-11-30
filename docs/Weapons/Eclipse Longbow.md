@@ -19,6 +19,8 @@ tags: [kandy, weapon, relic]
 
 > [!note] Planned for the Virtues as the **Chastity** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Eclipse Longbow (design)]]
+
 ## What it does
 
 Arrows pierce up to 3 targets and deal 15% more; full-draw hits give Glowing 3s + Darkness 1s. A full-draw shot off cooldown becomes a Singularity Arrow: a 2.5s vortex that pulls within 5 blocks (players weakly), ticks 1 damage every 0.5s, then implodes for 6 (12s cooldown). Start sneaking while your arrow flies to Shadow Warp to it, only onto a safe spot (10s cooldown). Downside: Shadow Warp costs 2 HP.

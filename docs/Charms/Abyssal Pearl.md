@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Abyssal Pearl (design)]]
+
 ## What it does
 
 In water: Water Breathing, Dolphin's Grace, Night Vision while submerged, land-speed mining. Double-tap Jump in water for an 8-block dash (5s cooldown).

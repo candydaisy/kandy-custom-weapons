@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Melancholy]]. Base item: charm.
 
+Design doc: [[Moonlit Pendant (design)]] (original, before the sin rework)
+
 ## What it does
 
 At night under open sky: Strength I and Night Vision, plus Speed I on a full moon. Any Overworld night (roof or not): +2 max hearts, which start empty and vanish at dawn. Downside: Slowness I and -10% attack speed in daylight.

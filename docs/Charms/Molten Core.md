@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Molten Core (design)]]
+
 ## What it does
 
 Fire Resistance. In lava: Speed II and slow Regeneration. Melee attackers take 2 fire damage and catch fire (1s cooldown). Nearby fireballs fizzle; flaming arrows are snuffed.

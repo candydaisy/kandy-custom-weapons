@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Wardlight Lantern (design)]]
+
 ## What it does
 
 Hostile mobs can't spawn naturally within 16 blocks of you (spawners, raids and named mobs still work). Undead within 6 blocks take 1 damage every 2s and glow. Downside: Night Vision has no effect on you.

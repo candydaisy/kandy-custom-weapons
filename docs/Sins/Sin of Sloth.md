@@ -30,4 +30,4 @@ Weapon: [[Abyssal Bulwark]] · Charm: [[Verdant Sprig]]
 - Two different sin charms cancel each other: [[Quarrel and Atonement]].
 
 ---
-Back to [[Home]] · [[Sins.base]] · [[Sin Map.canvas]]
+Back to [[Home]] · [[Seven Sins (design)]] · [[Sins.base]] · [[Sin Map.canvas]]

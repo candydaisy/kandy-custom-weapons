@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Harvester's Sheaf (design)]]
+
 ## What it does
 
 Crops within 5 blocks of you grow about twice as fast. Animals you breed have a 25% chance of twins. Downside: -1 attack damage.

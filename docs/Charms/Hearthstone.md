@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Gluttony]]. Base item: charm.
 
+Design doc: [[Hearthstone (design)]] (original, before the sin rework)
+
 ## What it does
 
 Eating any food gives +4 hunger, +8 saturation and Regeneration I for 5s; near a lit campfire, furnace or smoker you get Regeneration I. Downside: hunger drains ~20% faster.

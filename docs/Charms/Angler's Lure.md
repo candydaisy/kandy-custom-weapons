@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Angler's Lure (design)]]
+
 ## What it does
 
 Holding a fishing rod: Luck II. Each catch restores 1 hunger and has a 20% chance of a second catch. Downside: Slowness I while holding a fishing rod.

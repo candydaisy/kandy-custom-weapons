@@ -31,4 +31,4 @@ Weapon: [[Frostveil Scythe]] · Charm: [[Moonlit Pendant]] · *hidden, Sloth's f
 - Recipes are hidden until the unlock: [[Hidden Sin Unlocks]].
 
 ---
-Back to [[Home]] · [[Sins.base]] · [[Sin Map.canvas]]
+Back to [[Home]] · [[Seven Sins (design)]] · [[Sins.base]] · [[Sin Map.canvas]]

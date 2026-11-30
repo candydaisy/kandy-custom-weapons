@@ -19,6 +19,8 @@ tags: [kandy, weapon, relic]
 
 > [!note] Planned for the Virtues as the **Kindness** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Lifebloom Staff (design)]]
+
 ## What it does
 
 Healer: 4 attack damage, 1.2 attack speed. Right-click: Mending Pulse, instantly heals teammates within 6 blocks for 4 HP, plus Regeneration I 4s for those at 10 HP or less (12s cooldown). Keep holding 2s: Sanctuary, a 5-block aura that follows you for 10s, giving you and teammates Regeneration II and monsters Slowness I (30s cooldown). Charged hits on mobs heal your most hurt teammate within 8 blocks by about 1 HP. Only helps your team (see Teams). Downside: your own Pulse is only Regeneration I for 3s.

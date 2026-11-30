@@ -19,6 +19,8 @@ tags: [kandy, charm, trinket]
 
 > [!note] Planned for the Virtues as the **Patience** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Stormcaller Coil (design)]]
+
 ## What it does
 
 Sprinting builds Static; at 100% your next charged hit adds +4 armor-piercing lightning damage and Slowness II for 1s. Speed I in the rain. Downside: in thunderstorms, a 1-in-5 chance every 30s of being struck for 3.

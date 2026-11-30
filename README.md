@@ -15,30 +15,30 @@ Each weapon is made in two steps:
 
 The weapon keeps its enchantments, but forged weapons can't be used in an anvil, so **enchant first, then forge**.
 
-| Core | Recipe (crafting table) | Unlocks when you get | Forge with (smithing table) |
-| --- | --- | --- | --- |
-| **Soul Core** | Sculk Catalyst center, 4 Ghast Tears on the sides, 4 Echo Shards in the corners | Echo Shard | Golden Sword + Block of Gold |
-| **Blood Core** | Wither Skeleton Skull center, 4 Redstone Blocks on the sides, 4 Nether Wart in the corners | Wither Skeleton Skull | Netherite Sword + Golden Apple |
-| **Gravity Core** | Nether Star center, 4 Crying Obsidian on the sides, 4 Obsidian in the corners | Nether Star | Mace + Anvil |
-| **Pyroclast Core** | Respawn Anchor center, 4 Magma Cream on the sides, 4 Blaze Rods in the corners | Lava Bucket in the Nether, or killing a Magma Cube | Netherite Axe + Fire Charge |
-| **Tempest Core** | Heart of the Sea center, 4 Lightning Rods on the sides, 4 Copper Blocks in the corners | Lightning Rod or Heart of the Sea | Trident + Nautilus Shell |
-| **Glacial Core** | Blue Ice center, 4 Packed Ice on the sides, 4 Snow Blocks in the corners | Hidden: the Melancholy ritual (see Sins) | Diamond Hoe + Powder Snow Bucket |
-| **Eclipse Core** | Ender Eye center, 4 Crying Obsidian on the sides, 4 Ender Pearls in the corners | Ender Eye or Dragon's Breath | Bow + Dragon's Breath |
-| **Chronos Core** | Recovery Compass center, 4 Clocks on the sides, 4 Amethyst Shards in the corners | Hidden: the Vanity streak (see Sins) | Golden Sword + Echo Shard |
-| **Abyssal Core** | Sponge center, 4 Dark Prismarine on the sides, 4 Prismarine Crystals in the corners | Killing an Elder Guardian or getting Dark Prismarine | Shield + Heart of the Sea |
-| **Chain Core** | Lodestone center, 4 Iron Chains on the sides, 4 Tripwire Hooks in the corners | Killing a Pillager or getting a Lodestone | Crossbow + Lead |
-| **Falcon Core** | Spyglass center, 4 Arrows on the sides, 4 Feathers in the corners | Killing a Phantom or getting a Spyglass | Bow + Phantom Membrane |
-| **Bloom Core** | Golden Apple center, 4 Glistering Melon Slices on the sides, 4 Flowering Azaleas in the corners | Brewing any potion or getting a Golden Apple | Golden Hoe + Honeycomb |
-| **Oath Core** | Bell center, 4 White Banners on the sides, 4 Gold Ingots in the corners | Getting a Goat Horn or winning a Raid | Goat Horn + Totem of Undying |
-| **Wyrm Core** | Dragon's Breath center, 4 Phantom Membranes on the sides, 4 End Rods in the corners | Getting any Spear or entering the End | Netherite Spear + Shulker Shell |
+| Core               | Recipe (crafting table)                                                                         | Unlocks when you get                                 | Forge with (smithing table)      |
+| ------------------ | ----------------------------------------------------------------------------------------------- | ---------------------------------------------------- | -------------------------------- |
+| **Soul Core**      | Sculk Catalyst center, 4 Ghast Tears on the sides, 4 Echo Shards in the corners                 | Echo Shard                                           | Golden Sword + Block of Gold     |
+| **Blood Core**     | Wither Skeleton Skull center, 4 Redstone Blocks on the sides, 4 Nether Wart in the corners      | Wither Skeleton Skull                                | Netherite Sword + Golden Apple   |
+| **Gravity Core**   | Nether Star center, 4 Crying Obsidian on the sides, 4 Obsidian in the corners                   | Nether Star                                          | Mace + Anvil                     |
+| **Pyroclast Core** | Respawn Anchor center, 4 Magma Cream on the sides, 4 Blaze Rods in the corners                  | Lava Bucket in the Nether, or killing a Magma Cube   | Netherite Axe + Fire Charge      |
+| **Tempest Core**   | Heart of the Sea center, 4 Lightning Rods on the sides, 4 Copper Blocks in the corners          | Lightning Rod or Heart of the Sea                    | Trident + Nautilus Shell         |
+| **Glacial Core**   | Blue Ice center, 4 Packed Ice on the sides, 4 Snow Blocks in the corners                        | Hidden: the Melancholy ritual (see Sins)             | Diamond Hoe + Powder Snow Bucket |
+| **Eclipse Core**   | Ender Eye center, 4 Crying Obsidian on the sides, 4 Ender Pearls in the corners                 | Ender Eye or Dragon's Breath                         | Bow + Dragon's Breath            |
+| **Chronos Core**   | Recovery Compass center, 4 Clocks on the sides, 4 Amethyst Shards in the corners                | Hidden: the Vanity streak (see Sins)                 | Golden Sword + Echo Shard        |
+| **Abyssal Core**   | Sponge center, 4 Dark Prismarine on the sides, 4 Prismarine Crystals in the corners             | Killing an Elder Guardian or getting Dark Prismarine | Shield + Heart of the Sea        |
+| **Chain Core**     | Lodestone center, 4 Iron Chains on the sides, 4 Tripwire Hooks in the corners                   | Killing a Pillager or getting a Lodestone            | Crossbow + Lead                  |
+| **Falcon Core**    | Spyglass center, 4 Arrows on the sides, 4 Feathers in the corners                               | Killing a Phantom or getting a Spyglass              | Bow + Phantom Membrane           |
+| **Bloom Core**     | Golden Apple center, 4 Glistering Melon Slices on the sides, 4 Flowering Azaleas in the corners | Brewing any potion or getting a Golden Apple         | Golden Hoe + Honeycomb           |
+| **Oath Core**      | Bell center, 4 White Banners on the sides, 4 Gold Ingots in the corners                         | Getting a Goat Horn or winning a Raid                | Goat Horn + Totem of Undying     |
+| **Wyrm Core**      | Dragon's Breath center, 4 Phantom Membranes on the sides, 4 End Rods in the corners             | Getting any Spear or entering the End                | Netherite Spear + Shulker Shell  |
 
-Operators can also skip crafting: `/function kandy:menu` opens a clickable chat menu that hands out every weapon, charm and core, or use `/function kandy:<weapon>/give` and `/function kandy:<weapon>/give_core` directly (sin items live under `kandy:sin/<sin>/weapon/` and `kandy:sin/<sin>/charm/`, see Sins). `/function kandy:give_all` gives every weapon and charm at once (36 items), and `/function kandy:give_all_cores` gives every core.
+Operators can also skip crafting: `/function kandy:menu` opens a clickable chat menu that hands out every weapon, charm and core, or use `/function kandy:<weapon>/give` and `/function kandy:<weapon>/give_core` directly (sin items live under `kandy:sin/<sin>/weapon/` and `kandy:sin/<sin>/charm/`, see Sins). `/function kandy:give_all` gives every weapon and charm at once (37 items), and `/function kandy:give_all_cores` gives every core.
 
 Weapon abilities only trigger on fully charged hits that aren't blocked by a shield, so spam-clicking won't apply them.
 
 ## Sins
 
-The pack is built around the Seven Deadly Sins (design: `docs/Ideas/seven_sins.md`). Each sin pairs a weapon (held) with a charm (carried); having both gives a set bonus. All nine are in (the seven, plus the hidden Melancholy and Vanity):
+The pack is built around the Seven Deadly Sins (design: `docs/Ideas/Sets/Seven Sins (design).md`). Each sin pairs a weapon (held) with a charm (carried); having both gives a set bonus. All nine are in (the seven, plus the hidden Melancholy and Vanity):
 
 **Tiers:** every sin weapon starts at tier 1 and rises to tier 2 and 3 through its sin's deeds (listed under each sin below). Progress is stored on the weapon itself and shows on your action bar; it counts with the weapon in your main hand. Charms have no tiers. Operators can give any tier with `/function kandy:sin/<sin>/weapon/give_tier {tier:3}`.
 

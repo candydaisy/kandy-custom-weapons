@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Enderbrace (design)]]
+
 ## What it does
 
 Double-tap Sneak: blink up to 10 blocks where you look, never into blocks (12s cooldown). Downside: 2 damage every 2s in water or rain.

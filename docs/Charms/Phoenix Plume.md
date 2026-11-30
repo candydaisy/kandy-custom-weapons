@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Pride]]. Base item: charm.
 
+Design doc: [[Phoenix Plume (design)]] (original, before the sin rework)
+
 ## What it does
 
 At 2 hearts or less: Rebirth - Regeneration III 4s, Absorption II 8s, Fire Resistance 8s and a 4-damage ring of fire (5 min cooldown). Downside: -2 max hearts for 60s afterwards.

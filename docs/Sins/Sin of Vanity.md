@@ -31,4 +31,4 @@ Weapon: [[Chronos Stiletto]] · Charm: [[Prism Mirror]] · *hidden, Pride's forg
 - Recipes are hidden until the unlock: [[Hidden Sin Unlocks]].
 
 ---
-Back to [[Home]] · [[Sins.base]] · [[Sin Map.canvas]]
+Back to [[Home]] · [[Seven Sins (design)]] · [[Sins.base]] · [[Sin Map.canvas]]

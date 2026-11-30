@@ -9,7 +9,7 @@ tags: [kandy, system]
 
 # Virtue Core
 
-`virtue/holders, tick, setup, tier, deed, active, uninstall` · **265 lines** · design: [[seven_virtues]]
+`virtue/holders, tick, setup, tier, deed, active, uninstall` · **265 lines** · design: [[Seven Virtues (design)]]
 
 > [!warning] Work in progress (uncommitted at the time of writing). Phase 1, the core, is in. No virtue has its own mechanics yet; the relics and trinkets still run their old code beside it.
 

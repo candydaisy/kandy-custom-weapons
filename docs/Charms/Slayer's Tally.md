@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Slayer's Tally (design)]]
+
 ## What it does
 
 Each hostile kill notches its kind (zombies, skeletons, spiders, creepers, endermen, blazes, piglins, illagers, slimes, other): +2% damage against that kind, up to +30%. Never against players. Downside: dying wipes the tally.

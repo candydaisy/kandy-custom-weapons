@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Reaper's Knuckle (design)]]
+
 ## What it does
 
 Each kill adds 1 max heart (max 4, 45s) and heals it; a player kill gives all 4. Downside: undead deal +1 damage to you.

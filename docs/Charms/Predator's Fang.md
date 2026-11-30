@@ -19,6 +19,8 @@ tags: [kandy, charm, trinket]
 
 > [!note] Planned for the Virtues as the **Humility** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Predator's Fang (design)]]
+
 ## What it does
 
 Charged hits on targets below 30% health deal +3 damage; kills that way give Speed I for 3s. Downside: -2 max health.

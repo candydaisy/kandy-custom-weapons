@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Sloth]]. Base item: charm.
 
+Design doc: [[Verdant Sprig (design)]] (original, before the sin rework)
+
 ## What it does
 
 Idle: after 2s standing still, Resistance I and 1 HP every 3s (every 2s on grass, moss or leaves under open sky). Sneaking on natural ground gives +50% knockback resistance. Downside: Inertia, after 5s still your first 2s of moving are Slowness II.

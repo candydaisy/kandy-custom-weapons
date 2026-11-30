@@ -17,6 +17,8 @@ tags: [kandy, weapon, sin]
 
 **Sin item** of [[Sin of Vanity]]. Base item: golden sword.
 
+Design doc: [[Chronos Stiletto (design)]] (original, before the sin rework)
+
 ## What it does
 
 6 attack damage, 1.8 attack speed, +5% speed while held. Charged hits stack a Paradox (max 3) that strikes for 1.5 per stack 3s later, ignoring armor. Right-click: 6s Temporal Anchor; sneak + right-click to rewind there, recover some health and cleanse debuffs (20s cooldown). Critical hits freeze mobs in time for 2s, or heavily slow players for 1s (10s per target). Downside: A rewind leaves you with Weakness I for 3s.

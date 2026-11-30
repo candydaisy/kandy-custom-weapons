@@ -17,6 +17,8 @@ tags: [kandy, charm, trinket]
 
 **Trinket.** Base item: charm.
 
+Design doc: [[Wayfarer's Compass (design)]]
+
 ## What it does
 
 Sneak still for 3s to recall to your bed or respawn anchor (same dimension, 10 min cooldown). Downside: each recall costs 5 levels.

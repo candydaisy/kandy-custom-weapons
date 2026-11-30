@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Vanity]]. Base item: charm.
 
+Design doc: [[Prism Mirror (design)]] (original, before the sin rework)
+
 ## What it does
 
 Projectiles that hit you reflect 30% of their damage at the shooter; every 15s one projectile hit is healed straight back. Downside: melee hits deal +1 damage to you.

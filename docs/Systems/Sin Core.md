@@ -36,7 +36,7 @@ Every sin weapon's active ability goes through here: it fails if `kandy.cd.<sin>
 
 Tiers and deed progress: [[Tiers and Deeds]]. Hidden sins: [[Hidden Sin Unlocks]].
 
-Related: [[Sins.base]] · [[Sin Map.canvas]] · [[Virtue Core]]
+Design: [[Seven Sins (design)]] · Related: [[Sins.base]] · [[Sin Map.canvas]] · [[Virtue Core]]
 
 ---
 Back to [[Home]] · [[System Map.canvas]]

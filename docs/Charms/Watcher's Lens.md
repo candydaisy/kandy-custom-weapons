@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Envy]]. Base item: charm.
 
+Design doc: [[Watcher's Lens (design)]] (original, before the sin rework)
+
 ## What it does
 
 Mobs targeting you within 16 blocks glow. Scope a creature for 1s to Mark it for 10s: Glowing, Weakness I, and +2 damage from your hits (20s cooldown). Downside: marking makes you glow for 3s.

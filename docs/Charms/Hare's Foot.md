@@ -17,6 +17,8 @@ tags: [kandy, charm, sin]
 
 **Sin item** of [[Sin of Lust]]. Base item: charm.
 
+Design doc: [[Hare's Foot (design)]] (original, before the sin rework)
+
 ## What it does
 
 Jump Boost I and +10% speed; a sprint-jump gives a 1.5s Speed II burst (4s cooldown). Downside: -2 armor.

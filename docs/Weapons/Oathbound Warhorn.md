@@ -19,6 +19,8 @@ tags: [kandy, weapon, relic]
 
 > [!note] Planned for the Virtues as the **Charity** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Oathbound Warhorn (design)]]
+
 ## What it does
 
 Works from either hand. Blow: War Cry, you and teammates within 16 blocks get Strength III + Speed III for 10s. Sneak + blow: Rally, you and teammates within 16 blocks are cleansed (Weakness, Poison, Slowness, Mining Fatigue, Darkness, leaving pack drawbacks alone) and get Resistance III for 10s; monsters within 6 blocks are shoved back. 90s cooldown, shared. Only helps your team (see Teams). Downside: monsters within 24 blocks get Speed I and you glow for 8s.

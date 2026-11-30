@@ -19,6 +19,8 @@ tags: [kandy, charm, trinket]
 
 > [!note] Planned for the Virtues as the **Diligence** item (`virtue/holders.mcfunction` already detects it). See [[Virtue Core]].
 
+Design doc: [[Tinker's Whetstone (design)]]
+
 ## What it does
 
 Mends your held item by 1 durability every 5s. Sneak still for 2s with a weapon: +1 attack damage for 20s (60s cooldown). Downside: -10% attack speed.
