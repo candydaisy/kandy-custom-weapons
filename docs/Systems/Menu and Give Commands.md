@@ -9,17 +9,17 @@ tags: [kandy, system]
 
 # Menu and Give Commands
 
-`menu.mcfunction` (58 lines) · `give_all.mcfunction` (41) · `give_all_cores.mcfunction` (39)
+`menu.mcfunction` (65 lines) · `give_all.mcfunction` (41) · `give_all_cores.mcfunction` (39)
 
 Operator shortcuts that skip crafting.
 
-- `/function kandy:menu`: a clickable chat menu, grouped as **Sins** (each sin's weapon + charm), **Hidden Sins**, **Relics**, **Trinkets**. Each entry has a hover tooltip (stats, downside, recipe) and `[Weapon]` / `[Charm]` / `[Core]` buttons. [[Load and Tick]] prints a link to it on load.
-- `/function kandy:give_all`: every weapon and charm except the hidden sins: **37 items** (5 relics, 7 sin weapons, 7 sin charms, 18 trinkets).
+- `/function kandy:menu`: a clickable chat menu, grouped as **Sins** (each sin's weapon + charm), **Hidden Sins**, **Virtues** (each virtue's weapon + charm; Temperance and Patience are charm-only), **Trinkets**. Each entry has a hover tooltip (stats, downside, recipe) and `[Weapon]` / `[Charm]` / `[Core]` buttons. [[Load and Tick]] prints a link to it on load.
+- `/function kandy:give_all`: every weapon and charm except the hidden sins: **37 items** (7 sin weapons, 7 sin charms, 5 virtue weapons, 7 virtue charms, 11 trinkets).
 - `/function kandy:give_all_cores`: every Core.
-- Per item: `/function kandy:<item>/give` and `/give_core`. Sin items live under `kandy:sin/<sin>/weapon/` and `kandy:sin/<sin>/charm/`.
-- Sin tiers: `/function kandy:sin/<sin>/weapon/give_tier {tier:3}`.
+- Per item: `give` and `give_core` under `kandy:sin/<sin>/weapon|charm/`, `kandy:virtue/<virtue>/weapon|charm/`, or `kandy:<trinket>/`.
+- Tiers: `/function kandy:sin/<sin>/weapon/give_tier {tier:3}` and `/function kandy:virtue/<virtue>/weapon/give_tier {tier:3}`.
 
-> [!note] README says `give_all` gives 36 items; the code gives 37. See [[README item count is off by one]].
+> [!note] The README now says 37 items, matching the code ([[README item count is off by one]] is done).
 
 ---
 Back to [[Home]]

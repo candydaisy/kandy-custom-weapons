@@ -9,24 +9,24 @@ tags: [kandy, system]
 
 # Load and Tick
 
-`load.mcfunction` (85 lines) · `tick.mcfunction` (37 lines) · hooked via `data/minecraft/tags/function/load.json` and `tick.json`
+`load.mcfunction` (86 lines) · `tick.mcfunction` (25 lines) · hooked via `data/minecraft/tags/function/load.json` and `tick.json`
 
 The two entry points. Everything else runs because one of these calls it.
 
 **Load** (on `/reload` or world start):
 1. Prints "Kandy Loaded!!" with a clickable **[Open menu]** ([[Menu and Give Commands]]).
-2. Calls every `setup` function: [[HUD Boss Bars]], [[Teams]], then each relic, [[Sin Core]], [[Virtue Core]], then each trinket. Setups create scoreboards.
+2. Calls every `setup` function: [[HUD Boss Bars]], [[Teams]], [[Sin Core]], [[Virtue Core]] (which runs each virtue's setups), then each trinket. Setups create scoreboards.
 3. Revokes every hit/hurt/kill advancement. An advancement stays granted if its reward function failed, which would silently disable that weapon ([[Advancement Triggers]]).
 4. Clears temporary command storage (`kandy:void_talisman pos`, `kandy:hud k`, ...) so stale data can't block macro arguments.
-5. Removes attribute modifiers left by older pack versions (`blood_dmg`, `momentum`).
+5. Removes attribute modifiers left by older pack versions (`blood_dmg`, `momentum`, Predator's Fang's `fang_gaunt`, Reaper's Knuckle's `reapers_soul`).
 
 **Tick** (every game tick, 20/s), in this order:
-1. `kandy:holders`: [[Item Detection]] for relics and trinkets.
-2. `team/tick`: [[Teams]] trigger handling.
-3. World Breaker `pull`, `skill`, `visual`.
+1. `kandy:holders`: [[Item Detection]] for trinkets.
+2. `util/assign_pid`: every player gets a stable id (`ecl_pid`) that vortexes, tethers and marks use.
+3. `team/tick`: [[Teams]] trigger handling.
 4. `virtue/holders` **before** `sin/tick`, so the sins can see virtue charms for atonement ([[Quarrel and Atonement]]).
-5. `sin/tick` ([[Sin Core]]), `virtue/tick` ([[Virtue Core]]).
-6. Each relic's tick, then each trinket's tick.
+5. `sin/tick` ([[Sin Core]]), then `virtue/tick` ([[Virtue Core]]), which runs every virtue weapon and charm tick.
+6. Each trinket's tick.
 7. `hud/tick` last, so boss bars show this tick's cooldowns.
 
 > [!warning] Order matters. Moving `hud/tick` up shows cooldowns one tick late; moving `virtue/holders` after `sin/tick` breaks atonement.
