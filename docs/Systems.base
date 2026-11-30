@@ -1,0 +1,14 @@
+filters:
+  and:
+    - 'type == "system"'
+views:
+  - type: table
+    name: Systems
+    order:
+      - file.name
+      - module
+      - source_path
+      - lines
+    sort:
+      - property: lines
+        direction: DESC

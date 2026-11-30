@@ -38,7 +38,7 @@ Weapon abilities only trigger on fully charged hits that aren't blocked by a shi
 
 ## Sins
 
-The pack is built around the Seven Deadly Sins (design: `Ideas/seven_sins.md`). Each sin pairs a weapon (held) with a charm (carried); having both gives a set bonus. All nine are in (the seven, plus the hidden Melancholy and Vanity):
+The pack is built around the Seven Deadly Sins (design: `docs/Ideas/seven_sins.md`). Each sin pairs a weapon (held) with a charm (carried); having both gives a set bonus. All nine are in (the seven, plus the hidden Melancholy and Vanity):
 
 **Tiers:** every sin weapon starts at tier 1 and rises to tier 2 and 3 through its sin's deeds (listed under each sin below). Progress is stored on the weapon itself and shows on your action bar; it counts with the weapon in your main hand. Charms have no tiers. Operators can give any tier with `/function kandy:sin/<sin>/weapon/give_tier {tier:3}`.
 

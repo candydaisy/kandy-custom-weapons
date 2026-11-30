@@ -1,5 +1,14 @@
 # Once per tick: who holds (.w, main hand), carries (.wi, anywhere) each sin weapon, carries (.c) its charm, and has both (.set)
 # Items forged before the sins revamp still count through their old ability/charm keys (as tier 1)
+tag @a remove kandy.atonement.pride
+tag @a remove kandy.atonement.vanity
+tag @a remove kandy.atonement.greed
+tag @a remove kandy.atonement.lust
+tag @a remove kandy.atonement.envy
+tag @a remove kandy.atonement.gluttony
+tag @a remove kandy.atonement.wrath
+tag @a remove kandy.atonement.sloth
+tag @a remove kandy.atonement.melancholy
 tag @a remove kandy.wrath.w
 tag @a remove kandy.wrath.wi
 tag @a remove kandy.wrath.c
@@ -173,6 +182,17 @@ tag @a[tag=kandy.quarrel] remove kandy.gluttony.c
 tag @a[tag=kandy.quarrel] remove kandy.sloth.c
 tag @a[tag=kandy.quarrel] remove kandy.melancholy.c
 tag @a[tag=kandy.quarrel] remove kandy.vanity.c
+
+# Atonement: a working sin charm carried with its opposing virtue charm cancels that sin's drawback (a quarrelling player has none)
+tag @a[tag=kandy.pride.c,tag=kandy.humility.c] add kandy.atonement.pride
+tag @a[tag=kandy.vanity.c,tag=kandy.humility.c] add kandy.atonement.vanity
+tag @a[tag=kandy.greed.c,tag=kandy.charity.c] add kandy.atonement.greed
+tag @a[tag=kandy.lust.c,tag=kandy.chastity.c] add kandy.atonement.lust
+tag @a[tag=kandy.envy.c,tag=kandy.kindness.c] add kandy.atonement.envy
+tag @a[tag=kandy.gluttony.c,tag=kandy.temperance.c] add kandy.atonement.gluttony
+tag @a[tag=kandy.wrath.c,tag=kandy.patience.c] add kandy.atonement.wrath
+tag @a[tag=kandy.sloth.c,tag=kandy.diligence.c] add kandy.atonement.sloth
+tag @a[tag=kandy.melancholy.c,tag=kandy.diligence.c] add kandy.atonement.melancholy
 
 tag @a[tag=kandy.wrath.w,tag=kandy.wrath.c] add kandy.wrath.set
 tag @a[tag=kandy.pride.w,tag=kandy.pride.c] add kandy.pride.set

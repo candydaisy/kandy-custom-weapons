@@ -1,0 +1,45 @@
+{
+  "hand_animation_on_swap": true,
+  "oversized_in_gui": false,
+  "swap_animation_scale": 1.0,
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:using_item",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "kandy:item/bulwark_blocking"
+    },
+    "on_false": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:damage",
+      "scale": 1.0,
+      "entries": [
+        {
+          "threshold": 0.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "kandy:item/bulwark_pristine"
+          }
+        },
+        {
+          "threshold": 0.6,
+          "model": {
+            "type": "minecraft:model",
+            "model": "kandy:item/bulwark_damaged"
+          }
+        },
+        {
+          "threshold": 0.9,
+          "model": {
+            "type": "minecraft:model",
+            "model": "kandy:item/bulwark_broken"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "kandy:item/bulwark_pristine"
+      }
+    }
+  }
+}

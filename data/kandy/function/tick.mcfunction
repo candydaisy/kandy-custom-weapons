@@ -6,7 +6,9 @@ function kandy:worldbreaker/pull
 function kandy:worldbreaker/skill
 function kandy:worldbreaker/visual
 
+function kandy:virtue/holders
 function kandy:sin/tick
+function kandy:virtue/tick
 
 function kandy:tempest/tick
 function kandy:eclipse/tick

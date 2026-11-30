@@ -1,0 +1,30 @@
+filters:
+  and:
+    - 'type == "charm"'
+properties:
+  note.category:
+    displayName: Category
+views:
+  - type: table
+    name: All charms
+    groupBy:
+      property: note.category
+      direction: ASC
+    order:
+      - file.name
+      - category
+      - sin
+      - virtue_planned
+      - command
+      - files
+      - lines
+    summaries:
+      lines: Sum
+  - type: table
+    name: Virtue candidates
+    filters:
+      and:
+        - 'virtue_planned != ""'
+    order:
+      - file.name
+      - virtue_planned

@@ -1,0 +1,25 @@
+filters:
+  and:
+    - 'type == "weapon"'
+properties:
+  note.category:
+    displayName: Category
+  note.base_item:
+    displayName: Base item
+views:
+  - type: table
+    name: All weapons
+    groupBy:
+      property: note.category
+      direction: ASC
+    order:
+      - file.name
+      - category
+      - sin
+      - virtue_planned
+      - base_item
+      - command
+      - files
+      - lines
+    summaries:
+      lines: Sum

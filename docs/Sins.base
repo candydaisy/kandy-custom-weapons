@@ -1,0 +1,20 @@
+filters:
+  and:
+    - 'type == "sin"'
+views:
+  - type: table
+    name: Sins
+    order:
+      - file.name
+      - weapon
+      - charm
+      - hidden
+      - lines
+    summaries:
+      lines: Sum
+  - type: cards
+    name: Cards
+    order:
+      - file.name
+      - weapon
+      - charm

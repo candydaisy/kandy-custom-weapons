@@ -1,0 +1,36 @@
+---
+type: weapon
+category: Sin
+sin: "Greed"
+virtue_planned: ""
+base_item: "crossbow"
+command: "kandy:sin/greed/weapon/give"
+source_path: "data/kandy/function/sin/greed/weapon"
+files: 28
+lines: 233
+tags: [kandy, weapon, sin]
+---
+
+# Chainwarden Arbalest
+
+`data/kandy/function/sin/greed/weapon/` · **28 functions, 233 lines** · give: `/function kandy:sin/greed/weapon/give`
+
+**Sin item** of [[Sin of Greed]]. Base item: crossbow.
+
+## What it does
+
+Bolts Shackle what they hit (Slowness I 2s). A bolt that hits a creature Tethers it for 4s (10s cooldown, from when the Tether ends); Sneak while Tethered to Reel: light targets fly to you, heavy ones (players, golems, ravagers, wardens, bosses) pull you to them instead, with no fall damage. With no Tether up, Sneak within 3s of your bolt sticking in a block to Grapple to it (up to 30 blocks, 8s cooldown). Downside: -15% movement speed while a Tether is up.
+
+- **Core:** Chain Core
+- **Core recipe:** Lodestone center, 4 Iron Chains on the sides, 4 Tripwire Hooks in the corners
+- **Unlocks when you get:** Killing a Pillager or getting a Lodestone
+- **Forge with:** Crossbow + Lead
+
+## How it is wired
+
+- Detected each tick by [[Sin Core]] (`sin/holders`).
+- Recharging skills show on the [[HUD Boss Bars]].
+- Crafted through [[Crafting and Cores]].
+
+---
+Back to [[Home]] · [[Weapons.base]] · [[Sin Core]]

@@ -33,6 +33,7 @@ scoreboard objectives remove pyro_oh
 
 advancement revoke @a only kandy:hit/worldbreaker
 function kandy:sin/uninstall
+function kandy:virtue/uninstall
 
 function kandy:tempest/uninstall
 scoreboard objectives remove frost_chill

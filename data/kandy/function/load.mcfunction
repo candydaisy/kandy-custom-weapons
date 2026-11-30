@@ -3,6 +3,7 @@ function kandy:hud/setup
 function kandy:team/setup
 function kandy:worldbreaker/setup
 function kandy:sin/setup
+function kandy:virtue/setup
 function kandy:tempest/setup
 function kandy:eclipse/setup
 function kandy:lifebloom/setup

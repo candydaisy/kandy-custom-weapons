@@ -17,6 +17,15 @@ function kandy:sin/melancholy/charm/uninstall
 function kandy:sin/vanity/weapon/uninstall
 function kandy:sin/vanity/charm/uninstall
 tag @a remove kandy.quarrel
+tag @a remove kandy.atonement.pride
+tag @a remove kandy.atonement.vanity
+tag @a remove kandy.atonement.greed
+tag @a remove kandy.atonement.lust
+tag @a remove kandy.atonement.envy
+tag @a remove kandy.atonement.gluttony
+tag @a remove kandy.atonement.wrath
+tag @a remove kandy.atonement.sloth
+tag @a remove kandy.atonement.melancholy
 scoreboard objectives remove kandy.cd.wrath
 scoreboard objectives remove kandy.cdmax.wrath
 scoreboard objectives remove kandy.cd.pride

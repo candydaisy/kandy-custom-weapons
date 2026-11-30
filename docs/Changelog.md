@@ -1,0 +1,9 @@
+---
+type: moc
+tags: [kandy, changelog]
+---
+
+# Changelog
+
+- 2026-12-01: Vault created: 14 system notes, 9 sins, 14 weapons, 27 charms, 7 improvements, 3 canvases, 5 bases → [[Home]]
+- 2026-12-01: Moved the design docs from `Ideas/` into the vault (`docs/Ideas/`); README and unused/README paths updated → [[Ideas/README|Ideas README]]
