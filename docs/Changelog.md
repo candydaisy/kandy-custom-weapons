@@ -7,3 +7,4 @@ tags: [kandy, changelog]
 
 - 2026-12-01: Vault created: 14 system notes, 9 sins, 14 weapons, 27 charms, 7 improvements, 3 canvases, 5 bases → [[Home]]
 - 2026-12-01: Moved the design docs from `Ideas/` into the vault (`docs/Ideas/`); README and unused/README paths updated → [[Ideas/README|Ideas README]]
+- 2026-12-01: Canvas file paths now start with `docs/` (the repo root is the opened vault); every edge has fromSide/toSide; graph colors moved to the root vault → [[System Map.canvas]]
