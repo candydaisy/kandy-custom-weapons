@@ -14,6 +14,11 @@ scoreboard players add @a kandy.ccd.patience 0
 scoreboard players add @a kandy.cd.diligence 0
 scoreboard players add @a kandy.ccd.diligence 0
 
+scoreboard players remove @a[scores={kandy.vgift=1..}] kandy.vgift 1
+
+function kandy:virtue/humility/weapon/tick
+function kandy:virtue/humility/charm/tick
+
 scoreboard players remove @a[scores={kandy.cd.humility=1..}] kandy.cd.humility 1
 scoreboard players remove @a[scores={kandy.ccd.humility=1..}] kandy.ccd.humility 1
 scoreboard players remove @a[scores={kandy.cd.charity=1..}] kandy.cd.charity 1

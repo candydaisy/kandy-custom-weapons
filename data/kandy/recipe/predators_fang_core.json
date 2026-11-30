@@ -16,15 +16,15 @@
     "id": "minecraft:chicken_spawn_egg",
     "count": 1,
     "components": {
-      "minecraft:item_model": "minecraft:goat_horn",
+      "minecraft:item_model": "minecraft:clay_ball",
       "minecraft:custom_name": {
-        "text": "Fang Core",
-        "color": "#b5179e",
+        "text": "Humble Core",
+        "color": "#d7ccc8",
         "italic": false
       },
       "minecraft:lore": [
         {
-          "text": "Smithing Table: Core + Flint + Rotten Flesh",
+          "text": "Smithing Table: Core + Flint + Clay Ball",
           "color": "gray",
           "italic": false
         }

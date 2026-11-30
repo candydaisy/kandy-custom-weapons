@@ -1,6 +1,4 @@
 # Work out once per tick who holds (main hand) or carries (anywhere) each weapon
-tag @a remove kandy.main.worldbreaker
-tag @a remove kandy.inv.worldbreaker
 tag @a remove kandy.main.tempest
 tag @a remove kandy.inv.tempest
 tag @a remove kandy.main.eclipse
@@ -20,7 +18,6 @@ tag @a remove kandy.charm.stormcaller_coil
 tag @a remove kandy.charm.deepdelver_lamp
 tag @a remove kandy.charm.reapers_knuckle
 tag @a remove kandy.charm.wayfarers_compass
-tag @a remove kandy.charm.predators_fang
 tag @a remove kandy.charm.tinkers_whetstone
 tag @a remove kandy.charm.enderbrace
 tag @a remove kandy.charm.anglers_lure
@@ -31,9 +28,6 @@ tag @a remove kandy.charm.wardlight_lantern
 tag @a remove kandy.immune
 
 
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Gravity"}] run tag @s add kandy.main.worldbreaker
-execute as @a if items entity @s container.* *[custom_data~{ability:"Gravity"}] run tag @s add kandy.inv.worldbreaker
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Gravity"}] run tag @s add kandy.inv.worldbreaker
 
 execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Tempest"}] run tag @s add kandy.main.tempest
 execute as @a if items entity @s container.* *[custom_data~{ability:"Tempest"}] run tag @s add kandy.inv.tempest
@@ -82,8 +76,6 @@ execute as @a if items entity @s container.* *[custom_data~{charm:"ReapersKnuckl
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"ReapersKnuckle"}] run tag @s add kandy.charm.reapers_knuckle
 execute as @a if items entity @s container.* *[custom_data~{charm:"WayfarersCompass"}] run tag @s add kandy.charm.wayfarers_compass
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"WayfarersCompass"}] run tag @s add kandy.charm.wayfarers_compass
-execute as @a if items entity @s container.* *[custom_data~{charm:"PredatorsFang"}] run tag @s add kandy.charm.predators_fang
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"PredatorsFang"}] run tag @s add kandy.charm.predators_fang
 execute as @a if items entity @s container.* *[custom_data~{charm:"TinkersWhetstone"}] run tag @s add kandy.charm.tinkers_whetstone
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"TinkersWhetstone"}] run tag @s add kandy.charm.tinkers_whetstone
 execute as @a if items entity @s container.* *[custom_data~{charm:"Enderbrace"}] run tag @s add kandy.charm.enderbrace

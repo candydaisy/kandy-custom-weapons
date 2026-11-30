@@ -54,6 +54,9 @@ scoreboard objectives remove kandy.cd.diligence
 scoreboard objectives remove kandy.cdmax.diligence
 scoreboard objectives remove kandy.ccd.diligence
 scoreboard objectives remove kandy.ccdmax.diligence
+function kandy:virtue/humility/weapon/uninstall
+function kandy:virtue/humility/charm/uninstall
+scoreboard objectives remove kandy.vgift
 scoreboard objectives remove kandy.vt
 scoreboard objectives remove kandy.vdeed
 data remove storage kandy:virtue up

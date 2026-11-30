@@ -1,7 +1,6 @@
 tellraw @a [{"text":"Kandy Loaded!! "},{"text":"[Open menu]","color":"light_purple","click_event":{"action":"run_command","command":"/function kandy:menu"},"hover_event":{"action":"show_text","value":"Weapons and cores, one click away"}}]
 function kandy:hud/setup
 function kandy:team/setup
-function kandy:worldbreaker/setup
 function kandy:sin/setup
 function kandy:virtue/setup
 function kandy:tempest/setup
@@ -18,7 +17,6 @@ function kandy:stormcaller_coil/setup
 function kandy:deepdelver_lamp/setup
 function kandy:reapers_knuckle/setup
 function kandy:wayfarers_compass/setup
-function kandy:predators_fang/setup
 function kandy:tinkers_whetstone/setup
 function kandy:enderbrace/setup
 function kandy:anglers_lure/setup
@@ -32,7 +30,8 @@ advancement revoke @a only kandy:sin/lust/hit
 advancement revoke @a only kandy:sin/lust/hurt
 advancement revoke @a only kandy:sin/lust/using
 advancement revoke @a only kandy:sin/lust/kill
-advancement revoke @a only kandy:hit/worldbreaker
+advancement revoke @a only kandy:virtue/humility/hit
+advancement revoke @a only kandy:virtue/humility/charm_hit
 advancement revoke @a only kandy:sin/wrath/hit
 advancement revoke @a only kandy:sin/wrath/hurt
 advancement revoke @a only kandy:sin/wrath/kill
@@ -81,5 +80,7 @@ data remove storage kandy:hud k
 
 # Clean up modifiers left behind by older versions of the pack
 execute as @a run attribute @s minecraft:attack_damage modifier remove minecraft:blood_dmg
+# Predator's Fang's -2 max health, gone now that it is the Humble Stone
+execute as @a run attribute @s minecraft:max_health modifier remove kandy:fang_gaunt
 execute as @a run attribute @s minecraft:attack_speed modifier remove minecraft:momentum
 execute as @a run attribute @s minecraft:entity_interaction_range modifier remove minecraft:momentum

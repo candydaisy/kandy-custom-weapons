@@ -1,7 +1,7 @@
 # Give yourself every Kandy core (for testing the smithing recipes) (hidden sins excluded)
 function kandy:sin/gluttony/weapon/give_core
 function kandy:sin/lust/weapon/give_core
-function kandy:worldbreaker/give_core
+function kandy:virtue/humility/weapon/give_core
 function kandy:sin/wrath/weapon/give_core
 function kandy:tempest/give_core
 function kandy:eclipse/give_core
@@ -27,7 +27,7 @@ function kandy:reapers_knuckle/give_core
 function kandy:sin/lust/charm/give_core
 function kandy:sin/gluttony/charm/give_core
 function kandy:wayfarers_compass/give_core
-function kandy:predators_fang/give_core
+function kandy:virtue/humility/charm/give_core
 function kandy:tinkers_whetstone/give_core
 function kandy:enderbrace/give_core
 function kandy:anglers_lure/give_core

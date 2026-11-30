@@ -1,0 +1,61 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "predicates": {
+                  "minecraft:custom_data": "{ability:\"Gravity\"}"
+                }
+              }
+            }
+          }
+        },
+        "damage": {
+          "dealt": {
+            "min": 5.1
+          },
+          "blocked": false
+        }
+      }
+    },
+    "hit_v": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "predicates": {
+                  "minecraft:custom_data": "{virtue:\"humility\",type:\"weapon\"}"
+                }
+              }
+            }
+          }
+        },
+        "damage": {
+          "dealt": {
+            "min": 5.1
+          },
+          "blocked": false
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kandy:virtue/humility/weapon/hit"
+  },
+  "requirements": [
+    [
+      "hit",
+      "hit_v"
+    ]
+  ]
+}

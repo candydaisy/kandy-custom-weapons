@@ -2,9 +2,6 @@ function kandy:holders
 function kandy:team/tick
 
 
-function kandy:worldbreaker/pull
-function kandy:worldbreaker/skill
-function kandy:worldbreaker/visual
 
 function kandy:virtue/holders
 function kandy:sin/tick
@@ -25,7 +22,6 @@ function kandy:stormcaller_coil/tick
 function kandy:deepdelver_lamp/tick
 function kandy:reapers_knuckle/tick
 function kandy:wayfarers_compass/tick
-function kandy:predators_fang/tick
 function kandy:tinkers_whetstone/tick
 function kandy:enderbrace/tick
 function kandy:anglers_lure/tick

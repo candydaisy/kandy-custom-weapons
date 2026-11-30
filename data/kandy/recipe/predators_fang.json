@@ -2,86 +2,71 @@
   "type": "minecraft:smithing_transform",
   "template": "minecraft:chicken_spawn_egg",
   "base": "minecraft:flint",
-  "addition": "minecraft:rotten_flesh",
+  "addition": "minecraft:clay_ball",
   "result": {
     "id": "minecraft:flint",
     "count": 1,
     "components": {
       "minecraft:custom_name": [
         {
-          "text": "P",
+          "text": "H",
           "italic": false,
-          "color": "#f8edeb"
+          "color": "#8d6e63"
         },
         {
-          "text": "r",
+          "text": "u",
           "italic": false,
-          "color": "#f4dbda"
+          "color": "#9a7f75"
+        },
+        {
+          "text": "m",
+          "italic": false,
+          "color": "#a89088"
+        },
+        {
+          "text": "b",
+          "italic": false,
+          "color": "#b5a19a"
+        },
+        {
+          "text": "l",
+          "italic": false,
+          "color": "#c3b2ac"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#f0c9c9"
-        },
-        {
-          "text": "d",
-          "italic": false,
-          "color": "#ecb6b8"
-        },
-        {
-          "text": "a",
-          "italic": false,
-          "color": "#e8a4a6"
-        },
-        {
-          "text": "t",
-          "italic": false,
-          "color": "#e28f9b"
-        },
-        {
-          "text": "o",
-          "italic": false,
-          "color": "#d7739c"
-        },
-        {
-          "text": "r",
-          "italic": false,
-          "color": "#cd589c"
-        },
-        {
-          "text": "'",
-          "italic": false,
-          "color": "#c33c9d"
-        },
-        {
-          "text": "s",
-          "italic": false,
-          "color": "#b8209e"
+          "color": "#d0c3bf"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#ab15a2"
+          "color": "#dbd1cd"
         },
         {
-          "text": "F",
+          "text": "S",
           "italic": false,
-          "color": "#9d12a7"
+          "color": "#e2dad7"
         },
         {
-          "text": "a",
+          "text": "t",
           "italic": false,
-          "color": "#8f0fac"
+          "color": "#e9e3e1"
+        },
+        {
+          "text": "o",
+          "italic": false,
+          "color": "#f0eceb"
         },
         {
           "text": "n",
           "italic": false,
-          "color": "#800cb2"
+          "color": "#f8f6f5"
         },
         {
-          "text": "g",
+          "text": "e",
           "italic": false,
-          "color": "#7209b7"
+          "color": "#ffffff"
         }
       ],
       "minecraft:rarity": "rare",
@@ -89,25 +74,22 @@
       "minecraft:max_stack_size": 1,
       "minecraft:lore": [
         {
-          "text": "Charged hits on targets below 30% health deal +3 damage.",
+          "text": "Humbler of Giants: +20% damage to foes with more health than you.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Killing a target this way grants Speed I for 3s.",
-          "color": "gray",
-          "italic": false
-        },
-        {
-          "text": "Always hungry for more: -2 max health.",
+          "text": "Self-Effacement: no Strength or Speed from potions or sins (virtue gifts still reach you).",
           "color": "red",
+          "italic": false
+        },
+        {
+          "text": "Virtue of Humility",
+          "color": "#d7ccc8",
           "italic": false
         }
       ],
-      "minecraft:custom_data": {
-        "charm": "PredatorsFang",
-        "type": "talisman"
-      }
+      "minecraft:custom_data": "{virtue:\"humility\",realm:\"virtue\",type:\"charm\",tier:1}"
     }
   }
 }

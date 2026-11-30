@@ -5,7 +5,7 @@
       "conditions": {
         "damage": {
           "dealt": {
-            "min": 6.0
+            "min": 1.0
           },
           "blocked": false,
           "type": {
@@ -25,6 +25,6 @@
     }
   },
   "rewards": {
-    "function": "kandy:predators_fang/hit"
+    "function": "kandy:virtue/humility/charm/hit"
   }
 }

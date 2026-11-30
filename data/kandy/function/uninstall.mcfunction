@@ -16,12 +16,6 @@ scoreboard objectives remove soul_pid
 scoreboard objectives remove blood_hit
 scoreboard objectives remove blood_bleed
 scoreboard objectives remove hp
-scoreboard objectives remove grav_pull
-scoreboard objectives remove grav_hit
-scoreboard objectives remove grav_vtx
-scoreboard objectives remove grav_cd
-scoreboard objectives remove grav_snk
-scoreboard objectives remove grav_prev
 scoreboard objectives remove sneak
 scoreboard objectives remove pyro_heat
 scoreboard objectives remove pyro_idle
@@ -33,7 +27,6 @@ scoreboard objectives remove pyro_oh
 scoreboard objectives remove pyro_last
 scoreboard objectives remove pyro_cmb
 
-advancement revoke @a only kandy:hit/worldbreaker
 function kandy:sin/uninstall
 function kandy:virtue/uninstall
 
@@ -52,7 +45,6 @@ function kandy:stormcaller_coil/uninstall
 function kandy:deepdelver_lamp/uninstall
 function kandy:reapers_knuckle/uninstall
 function kandy:wayfarers_compass/uninstall
-function kandy:predators_fang/uninstall
 function kandy:tinkers_whetstone/uninstall
 function kandy:enderbrace/uninstall
 function kandy:anglers_lure/uninstall

@@ -2,7 +2,7 @@
 # Weapons
 function kandy:sin/gluttony/weapon/give
 function kandy:sin/lust/weapon/give
-function kandy:worldbreaker/give
+function kandy:virtue/humility/weapon/give
 function kandy:sin/wrath/weapon/give
 function kandy:tempest/give
 function kandy:eclipse/give
@@ -29,7 +29,7 @@ function kandy:reapers_knuckle/give
 function kandy:sin/lust/charm/give
 function kandy:sin/gluttony/charm/give
 function kandy:wayfarers_compass/give
-function kandy:predators_fang/give
+function kandy:virtue/humility/charm/give
 function kandy:tinkers_whetstone/give
 function kandy:enderbrace/give
 function kandy:anglers_lure/give

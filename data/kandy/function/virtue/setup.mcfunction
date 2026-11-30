@@ -28,3 +28,7 @@ scoreboard objectives add kandy.ccd.diligence dummy "Diligence Charm Cooldown"
 scoreboard objectives add kandy.ccdmax.diligence dummy "Diligence Charm Cooldown Length"
 scoreboard objectives add kandy.vt dummy "Virtue Weapon Tier"
 scoreboard objectives add kandy.vdeed dummy "Virtue Deeds"
+# Ticks left on Strength/Speed/Absorption a virtue gave, which disciplines (Humble Stone, Ascetic's Rosary) let through
+scoreboard objectives add kandy.vgift dummy "Virtue Gift"
+function kandy:virtue/humility/weapon/setup
+function kandy:virtue/humility/charm/setup
