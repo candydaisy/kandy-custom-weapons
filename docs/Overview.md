@@ -43,7 +43,6 @@ See [[Main Flow.canvas]].
 
 ## Where it falls short
 - Per-tick cost grows with every item: [[Per-tick item detection cost]], [[HUD hides bars every tick]].
-- One real bug in shared code: [[Greed Pilfer reads the wrong weapon's tier]].
 - Virtues are half built: [[Finish the Virtues]].
 - Full list: [[Improvements]].
 

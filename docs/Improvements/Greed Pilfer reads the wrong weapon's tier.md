@@ -3,7 +3,7 @@ type: improvement
 area: Bug
 priority: Medium
 effort: Small
-status: Todo
+status: Done
 system: "[[Sin of Greed]]"
 tags: [kandy, improvement]
 ---
@@ -24,3 +24,6 @@ Related: [[Tiers and Deeds]] · [[Chainwarden Arbalest]]
 
 ---
 Back to [[Improvements]]
+
+## Fixed (2026-12-01)
+`hit.mcfunction` now reads the arbalest's own tier (offhand, then main hand wins) instead of calling `sin/tier`. That also fixes the Tether length (6s from tier 2) and the tier 3 chain in `active`, which reuse the same score. Kill and Reel deeds were never affected: they require the arbalest in the main hand.

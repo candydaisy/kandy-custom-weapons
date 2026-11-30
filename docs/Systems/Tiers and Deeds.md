@@ -38,7 +38,7 @@ Sets `kandy.wt` to the tier of the sin weapon in the main hand, else the offhand
 
 Operators: `/function kandy:sin/<sin>/weapon/give_tier {tier:3}`.
 
-> [!warning] `sin/tier` reads *any* sin weapon in the main hand. See [[Greed Pilfer reads the wrong weapon's tier]].
+> [!warning] `sin/tier` reads *any* sin weapon in the main hand, so a caller whose weapon may be in the offhand must read its own tier. Greed's bolt hit does this since [[Greed Pilfer reads the wrong weapon's tier]]; Sloth keeps its own `bulw_t`.
 
 ---
 Back to [[Home]] · [[Sin Core]]
