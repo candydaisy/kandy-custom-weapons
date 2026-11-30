@@ -1,4 +1,6 @@
 function kandy:holders
+# Every player gets a stable id (ecl_pid) so a vortex, tether or mark remembers who made it
+execute as @a unless score @s ecl_pid matches 1.. run function kandy:util/assign_pid
 function kandy:team/tick
 
 
@@ -8,14 +10,12 @@ function kandy:sin/tick
 function kandy:virtue/tick
 
 function kandy:tempest/tick
-function kandy:eclipse/tick
 function kandy:lifebloom/tick
 
 function kandy:zephyr/tick
 function kandy:abyssal_pearl/tick
 function kandy:molten_core/tick
 function kandy:void_talisman/tick
-function kandy:alchemist/tick
 function kandy:stormcaller_coil/tick
 function kandy:deepdelver_lamp/tick
 function kandy:reapers_knuckle/tick

@@ -4,7 +4,7 @@ function kandy:sin/lust/weapon/give_core
 function kandy:virtue/humility/weapon/give_core
 function kandy:sin/wrath/weapon/give_core
 function kandy:tempest/give_core
-function kandy:eclipse/give_core
+function kandy:virtue/chastity/weapon/give_core
 function kandy:sin/sloth/weapon/give_core
 function kandy:sin/greed/weapon/give_core
 function kandy:sin/envy/weapon/give_core
@@ -16,7 +16,7 @@ function kandy:sin/wrath/charm/give_core
 function kandy:abyssal_pearl/give_core
 function kandy:molten_core/give_core
 function kandy:void_talisman/give_core
-function kandy:alchemist/give_core
+function kandy:virtue/chastity/charm/give_core
 function kandy:sin/pride/charm/give_core
 function kandy:virtue/charity/charm/give_core
 function kandy:sin/envy/charm/give_core

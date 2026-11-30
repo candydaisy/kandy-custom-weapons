@@ -32,13 +32,11 @@ function kandy:virtue/uninstall
 
 function kandy:tempest/uninstall
 scoreboard objectives remove frost_chill
-function kandy:eclipse/uninstall
 function kandy:lifebloom/uninstall
 function kandy:zephyr/uninstall
 function kandy:abyssal_pearl/uninstall
 function kandy:molten_core/uninstall
 function kandy:void_talisman/uninstall
-function kandy:alchemist/uninstall
 function kandy:stormcaller_coil/uninstall
 function kandy:deepdelver_lamp/uninstall
 function kandy:reapers_knuckle/uninstall

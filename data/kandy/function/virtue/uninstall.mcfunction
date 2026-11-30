@@ -58,6 +58,8 @@ function kandy:virtue/humility/weapon/uninstall
 function kandy:virtue/humility/charm/uninstall
 function kandy:virtue/charity/weapon/uninstall
 function kandy:virtue/charity/charm/uninstall
+function kandy:virtue/chastity/weapon/uninstall
+function kandy:virtue/chastity/charm/uninstall
 scoreboard objectives remove kandy.vgift
 scoreboard objectives remove kandy.vt
 scoreboard objectives remove kandy.vdeed
