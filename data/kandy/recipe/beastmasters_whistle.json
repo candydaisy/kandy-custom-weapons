@@ -11,107 +11,107 @@
         {
           "text": "B",
           "italic": false,
-          "color": "#d8f3dc"
+          "color": "#ffd6e8"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#c9ecd3"
+          "color": "#f4d6e3"
         },
         {
           "text": "a",
           "italic": false,
-          "color": "#bae6c9"
+          "color": "#ead6dd"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#abdfc0"
+          "color": "#dfd6d8"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#9cd8b6"
+          "color": "#d5d6d2"
         },
         {
           "text": "m",
           "italic": false,
-          "color": "#8dd1ad"
+          "color": "#cad6cd"
         },
         {
           "text": "a",
           "italic": false,
-          "color": "#7ecaa3"
+          "color": "#bfd5c8"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#76c299"
+          "color": "#b5d5c2"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#7eb58c"
+          "color": "#aad5bd"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#85a87f"
+          "color": "#a0d5b7"
         },
         {
           "text": "r",
           "italic": false,
-          "color": "#8c9c72"
+          "color": "#95d5b2"
         },
         {
           "text": "'",
           "italic": false,
-          "color": "#938f66"
+          "color": "#8bcaa8"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#9a8259"
+          "color": "#80c09e"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#a2754c"
+          "color": "#76b594"
         },
         {
           "text": "W",
           "italic": false,
-          "color": "#9c6b41"
+          "color": "#6baa8a"
         },
         {
           "text": "h",
           "italic": false,
-          "color": "#916136"
+          "color": "#61a080"
         },
         {
           "text": "i",
           "italic": false,
-          "color": "#86572c"
+          "color": "#579577"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#7a4e21"
+          "color": "#4c8a6d"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#6f4416"
+          "color": "#427f63"
         },
         {
           "text": "l",
           "italic": false,
-          "color": "#633b0c"
+          "color": "#377559"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#583101"
+          "color": "#2d6a4f"
         }
       ],
       "minecraft:rarity": "rare",
@@ -119,7 +119,7 @@
       "minecraft:max_stack_size": 1,
       "minecraft:lore": [
         {
-          "text": "Your tamed wolves within 24 blocks: Resistance I, and +3 damage against mobs.",
+          "text": "Pack Devotion: your pets within 24 blocks get Resistance II; wolves deal +3 damage to mobs.",
           "color": "gray",
           "italic": false
         },
@@ -134,15 +134,17 @@
           "italic": false
         },
         {
-          "text": "Bonded: when one of your pets dies, Weakness I for 30s.",
+          "text": "Shared Wound: when a teammate or pet within 16 blocks falls to 2 hearts, you take 2 hearts and they're healed by 2 (30s).",
           "color": "red",
+          "italic": false
+        },
+        {
+          "text": "Virtue of Kindness",
+          "color": "#95d5b2",
           "italic": false
         }
       ],
-      "minecraft:custom_data": {
-        "charm": "BeastmastersWhistle",
-        "type": "talisman"
-      }
+      "minecraft:custom_data": "{virtue:\"kindness\",realm:\"virtue\",type:\"charm\",tier:1}"
     }
   }
 }

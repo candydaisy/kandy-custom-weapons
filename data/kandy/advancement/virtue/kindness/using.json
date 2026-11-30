@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "using": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:golden_hoe",
+          "predicates": {
+            "minecraft:custom_data": "{ability:\"Lifebloom\"}"
+          }
+        }
+      }
+    },
+    "using_v": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:golden_hoe",
+          "predicates": {
+            "minecraft:custom_data": "{virtue:\"kindness\",type:\"weapon\"}"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kandy:virtue/kindness/weapon/using"
+  },
+  "requirements": [
+    [
+      "using",
+      "using_v"
+    ]
+  ]
+}

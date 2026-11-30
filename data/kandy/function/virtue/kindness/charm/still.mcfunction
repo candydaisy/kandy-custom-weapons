@@ -9,4 +9,4 @@ execute if score #ok bst_tmp matches 0 run scoreboard players set @s bst_still 0
 execute if score #ok bst_tmp matches 1 run scoreboard players add @s bst_still 1
 scoreboard players operation @s bst_x = #x bst_tmp
 scoreboard players operation @s bst_z = #z bst_tmp
-execute if score @s bst_still matches 20.. run function kandy:beastmasters_whistle/recall
+execute if score @s bst_still matches 20.. run function kandy:virtue/kindness/charm/recall

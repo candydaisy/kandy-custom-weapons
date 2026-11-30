@@ -4,7 +4,6 @@ function kandy:team/setup
 function kandy:sin/setup
 function kandy:virtue/setup
 function kandy:tempest/setup
-function kandy:lifebloom/setup
 function kandy:zephyr/setup
 function kandy:abyssal_pearl/setup
 function kandy:molten_core/setup
@@ -18,7 +17,6 @@ function kandy:enderbrace/setup
 function kandy:anglers_lure/setup
 function kandy:harvesters_sheaf/setup
 function kandy:slayers_tally/setup
-function kandy:beastmasters_whistle/setup
 function kandy:wardlight_lantern/setup
 
 # A hit advancement stays granted if its reward function failed to run, which disables that weapon
@@ -39,7 +37,8 @@ advancement revoke @a only kandy:virtue/chastity/melee
 advancement revoke @a only kandy:sin/greed/hit
 advancement revoke @a only kandy:sin/greed/kill
 advancement revoke @a only kandy:sin/greed/plunder
-advancement revoke @a only kandy:hit/lifebloom
+advancement revoke @a only kandy:virtue/kindness/hit
+advancement revoke @a only kandy:virtue/kindness/using
 advancement revoke @a only kandy:sin/pride/hit
 advancement revoke @a only kandy:sin/pride/using
 advancement revoke @a only kandy:sin/envy/hit

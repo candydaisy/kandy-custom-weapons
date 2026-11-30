@@ -36,3 +36,5 @@ function kandy:virtue/charity/weapon/setup
 function kandy:virtue/charity/charm/setup
 function kandy:virtue/chastity/weapon/setup
 function kandy:virtue/chastity/charm/setup
+function kandy:virtue/kindness/weapon/setup
+function kandy:virtue/kindness/charm/setup

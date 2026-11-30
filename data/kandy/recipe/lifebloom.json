@@ -16,67 +16,67 @@
         {
           "text": "i",
           "italic": false,
-          "color": "#ffcee2"
+          "color": "#f0d6e0"
         },
         {
           "text": "f",
           "italic": false,
-          "color": "#ffc5dc"
+          "color": "#e1d6d9"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#ffbdd6"
+          "color": "#d2d6d1"
         },
         {
           "text": "b",
           "italic": false,
-          "color": "#ffb5d0"
+          "color": "#c2d5c9"
         },
         {
           "text": "l",
           "italic": false,
-          "color": "#f7b2ca"
+          "color": "#b3d5c1"
         },
         {
           "text": "o",
           "italic": false,
-          "color": "#e1bac5"
+          "color": "#a4d5ba"
         },
         {
           "text": "o",
           "italic": false,
-          "color": "#cac2bf"
+          "color": "#95d5b2"
         },
         {
           "text": "m",
           "italic": false,
-          "color": "#b3cab9"
+          "color": "#86c6a4"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#9dd2b4"
+          "color": "#77b696"
         },
         {
           "text": "S",
           "italic": false,
-          "color": "#86c6a4"
+          "color": "#68a788"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#70af8f"
+          "color": "#5a9879"
         },
         {
           "text": "a",
           "italic": false,
-          "color": "#5a9879"
+          "color": "#4b896b"
         },
         {
           "text": "f",
           "italic": false,
-          "color": "#438164"
+          "color": "#3c795d"
         },
         {
           "text": "f",
@@ -86,18 +86,23 @@
       ],
       "minecraft:lore": [
         {
-          "text": "Right-click: Mending Pulse instantly heals your team within 6 blocks for 2 hearts (12s).",
+          "text": "Healer's Oath: charged hits on mobs heal your most hurt teammate within 16 blocks.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Hold right-click 2s: Sanctuary, a 10s healing aura that follows you and slows mobs (30s).",
+          "text": "Right-click: Mending Pulse heals your team within 8 blocks for about 2 hearts (12s).",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Hold right-click 2s: Sanctuary, a 10s healing aura that follows you and slows monsters (30s).",
           "color": "gold",
           "italic": false
         },
         {
-          "text": "Charged hits on mobs heal your most hurt teammate nearby.",
-          "color": "gray",
+          "text": "Your own share of a Pulse is only a gentle Regeneration.",
+          "color": "red",
           "italic": false
         },
         {
@@ -106,8 +111,13 @@
           "italic": false
         },
         {
-          "text": "A healer's oath: weak strikes, and your own healing is halved.",
-          "color": "red",
+          "text": "Virtue of Kindness · Tier 1",
+          "color": "#95d5b2",
+          "italic": false
+        },
+        {
+          "text": "Practice it: hearts healed, then teammates and pets saved, deepen the virtue.",
+          "color": "dark_gray",
           "italic": false
         }
       ],
@@ -142,9 +152,7 @@
         "can_sprint": false,
         "speed_multiplier": 0.2
       },
-      "minecraft:custom_data": {
-        "ability": "Lifebloom"
-      }
+      "minecraft:custom_data": "{virtue:\"kindness\",realm:\"virtue\",type:\"weapon\",tier:1,deeds:0}"
     }
   }
 }

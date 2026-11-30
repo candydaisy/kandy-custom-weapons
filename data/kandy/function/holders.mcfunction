@@ -1,8 +1,6 @@
 # Work out once per tick who holds (main hand) or carries (anywhere) each weapon
 tag @a remove kandy.main.tempest
 tag @a remove kandy.inv.tempest
-tag @a remove kandy.main.lifebloom
-tag @a remove kandy.inv.lifebloom
 tag @a remove kandy.charm.zephyr
 tag @a remove kandy.charm.abyssal_pearl
 tag @a remove kandy.charm.molten_core
@@ -16,7 +14,6 @@ tag @a remove kandy.charm.enderbrace
 tag @a remove kandy.charm.anglers_lure
 tag @a remove kandy.charm.harvesters_sheaf
 tag @a remove kandy.charm.slayers_tally
-tag @a remove kandy.charm.beastmasters_whistle
 tag @a remove kandy.charm.wardlight_lantern
 tag @a remove kandy.immune
 
@@ -32,9 +29,6 @@ execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Tempest"
 
 
 
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.main.lifebloom
-execute as @a if items entity @s container.* *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.inv.lifebloom
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.inv.lifebloom
 
 
 
@@ -66,8 +60,6 @@ execute as @a if items entity @s container.* *[custom_data~{charm:"HarvestersShe
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"HarvestersSheaf"}] run tag @s add kandy.charm.harvesters_sheaf
 execute as @a if items entity @s container.* *[custom_data~{charm:"SlayersTally"}] run tag @s add kandy.charm.slayers_tally
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"SlayersTally"}] run tag @s add kandy.charm.slayers_tally
-execute as @a if items entity @s container.* *[custom_data~{charm:"BeastmastersWhistle"}] run tag @s add kandy.charm.beastmasters_whistle
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"BeastmastersWhistle"}] run tag @s add kandy.charm.beastmasters_whistle
 execute as @a if items entity @s container.* *[custom_data~{charm:"WardlightLantern"}] run tag @s add kandy.charm.wardlight_lantern
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"WardlightLantern"}] run tag @s add kandy.charm.wardlight_lantern
 

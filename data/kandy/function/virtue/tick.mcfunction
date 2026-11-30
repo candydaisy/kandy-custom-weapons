@@ -22,6 +22,8 @@ function kandy:virtue/charity/weapon/tick
 function kandy:virtue/charity/charm/tick
 function kandy:virtue/chastity/weapon/tick
 function kandy:virtue/chastity/charm/tick
+function kandy:virtue/kindness/weapon/tick
+function kandy:virtue/kindness/charm/tick
 
 scoreboard players remove @a[scores={kandy.cd.humility=1..}] kandy.cd.humility 1
 scoreboard players remove @a[scores={kandy.ccd.humility=1..}] kandy.ccd.humility 1

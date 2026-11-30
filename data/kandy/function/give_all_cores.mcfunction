@@ -8,7 +8,7 @@ function kandy:virtue/chastity/weapon/give_core
 function kandy:sin/sloth/weapon/give_core
 function kandy:sin/greed/weapon/give_core
 function kandy:sin/envy/weapon/give_core
-function kandy:lifebloom/give_core
+function kandy:virtue/kindness/weapon/give_core
 function kandy:virtue/charity/weapon/give_core
 function kandy:sin/pride/weapon/give_core
 function kandy:zephyr/give_core
@@ -34,6 +34,6 @@ function kandy:anglers_lure/give_core
 function kandy:harvesters_sheaf/give_core
 function kandy:sin/greed/charm/give_core
 function kandy:slayers_tally/give_core
-function kandy:beastmasters_whistle/give_core
+function kandy:virtue/kindness/charm/give_core
 function kandy:wardlight_lantern/give_core
 tellraw @s {"text":"Kandy: gave every core.","color":"light_purple"}

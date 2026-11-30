@@ -9,7 +9,7 @@ function kandy:virtue/chastity/weapon/give
 function kandy:sin/sloth/weapon/give
 function kandy:sin/greed/weapon/give
 function kandy:sin/envy/weapon/give
-function kandy:lifebloom/give
+function kandy:virtue/kindness/weapon/give
 function kandy:virtue/charity/weapon/give
 function kandy:sin/pride/weapon/give
 # Charms
@@ -36,6 +36,6 @@ function kandy:anglers_lure/give
 function kandy:harvesters_sheaf/give
 function kandy:sin/greed/charm/give
 function kandy:slayers_tally/give
-function kandy:beastmasters_whistle/give
+function kandy:virtue/kindness/charm/give
 function kandy:wardlight_lantern/give
 tellraw @s {"text":"Kandy: gave every weapon and charm.","color":"light_purple"}

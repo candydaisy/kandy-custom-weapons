@@ -10,7 +10,6 @@ function kandy:sin/tick
 function kandy:virtue/tick
 
 function kandy:tempest/tick
-function kandy:lifebloom/tick
 
 function kandy:zephyr/tick
 function kandy:abyssal_pearl/tick
@@ -25,7 +24,6 @@ function kandy:enderbrace/tick
 function kandy:anglers_lure/tick
 function kandy:harvesters_sheaf/tick
 function kandy:slayers_tally/tick
-function kandy:beastmasters_whistle/tick
 function kandy:wardlight_lantern/tick
 
 function kandy:hud/tick

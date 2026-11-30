@@ -32,7 +32,6 @@ function kandy:virtue/uninstall
 
 function kandy:tempest/uninstall
 scoreboard objectives remove frost_chill
-function kandy:lifebloom/uninstall
 function kandy:zephyr/uninstall
 function kandy:abyssal_pearl/uninstall
 function kandy:molten_core/uninstall
@@ -46,7 +45,6 @@ function kandy:enderbrace/uninstall
 function kandy:anglers_lure/uninstall
 function kandy:harvesters_sheaf/uninstall
 function kandy:slayers_tally/uninstall
-function kandy:beastmasters_whistle/uninstall
 function kandy:wardlight_lantern/uninstall
 
 tellraw @a "Kandy uninstalled. Now run /datapack disable on this pack."
