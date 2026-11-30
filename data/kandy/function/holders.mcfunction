@@ -1,13 +1,10 @@
 # Work out once per tick who holds (main hand) or carries (anywhere) each weapon
-tag @a remove kandy.main.tempest
-tag @a remove kandy.inv.tempest
 tag @a remove kandy.charm.zephyr
 tag @a remove kandy.charm.abyssal_pearl
 tag @a remove kandy.charm.molten_core
 tag @a remove kandy.charm.void_talisman
 tag @a remove kandy.charm.deepdelver_lamp
 tag @a remove kandy.charm.wayfarers_compass
-tag @a remove kandy.charm.tinkers_whetstone
 tag @a remove kandy.charm.enderbrace
 tag @a remove kandy.charm.anglers_lure
 tag @a remove kandy.charm.harvesters_sheaf
@@ -17,9 +14,6 @@ tag @a remove kandy.immune
 
 
 
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Tempest"}] run tag @s add kandy.main.tempest
-execute as @a if items entity @s container.* *[custom_data~{ability:"Tempest"}] run tag @s add kandy.inv.tempest
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Tempest"}] run tag @s add kandy.inv.tempest
 
 
 
@@ -44,8 +38,6 @@ execute as @a if items entity @s container.* *[custom_data~{charm:"DeepdelverLam
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"DeepdelverLamp"}] run tag @s add kandy.charm.deepdelver_lamp
 execute as @a if items entity @s container.* *[custom_data~{charm:"WayfarersCompass"}] run tag @s add kandy.charm.wayfarers_compass
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"WayfarersCompass"}] run tag @s add kandy.charm.wayfarers_compass
-execute as @a if items entity @s container.* *[custom_data~{charm:"TinkersWhetstone"}] run tag @s add kandy.charm.tinkers_whetstone
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"TinkersWhetstone"}] run tag @s add kandy.charm.tinkers_whetstone
 execute as @a if items entity @s container.* *[custom_data~{charm:"Enderbrace"}] run tag @s add kandy.charm.enderbrace
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"Enderbrace"}] run tag @s add kandy.charm.enderbrace
 execute as @a if items entity @s container.* *[custom_data~{charm:"AnglersLure"}] run tag @s add kandy.charm.anglers_lure

@@ -3,14 +3,12 @@ function kandy:hud/setup
 function kandy:team/setup
 function kandy:sin/setup
 function kandy:virtue/setup
-function kandy:tempest/setup
 function kandy:zephyr/setup
 function kandy:abyssal_pearl/setup
 function kandy:molten_core/setup
 function kandy:void_talisman/setup
 function kandy:deepdelver_lamp/setup
 function kandy:wayfarers_compass/setup
-function kandy:tinkers_whetstone/setup
 function kandy:enderbrace/setup
 function kandy:anglers_lure/setup
 function kandy:harvesters_sheaf/setup
@@ -28,7 +26,8 @@ advancement revoke @a only kandy:virtue/charity/trade
 advancement revoke @a only kandy:sin/wrath/hit
 advancement revoke @a only kandy:sin/wrath/hurt
 advancement revoke @a only kandy:sin/wrath/kill
-advancement revoke @a only kandy:hit/tempest
+advancement revoke @a only kandy:virtue/diligence/hit
+advancement revoke @a only kandy:virtue/diligence/throw_hit
 advancement revoke @a only kandy:virtue/chastity/hit
 advancement revoke @a only kandy:virtue/chastity/hurt
 advancement revoke @a only kandy:virtue/chastity/melee

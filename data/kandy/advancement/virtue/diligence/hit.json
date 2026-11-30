@@ -1,0 +1,85 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "predicates": {
+                  "minecraft:custom_data": "{ability:\"Tempest\"}"
+                }
+              }
+            }
+          }
+        },
+        "damage": {
+          "dealt": {
+            "min": 7.6
+          },
+          "blocked": false,
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": false
+              },
+              {
+                "id": "#minecraft:is_explosion",
+                "expected": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "hit_v": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "predicates": {
+                  "minecraft:custom_data": "{virtue:\"diligence\",type:\"weapon\"}"
+                }
+              }
+            }
+          }
+        },
+        "damage": {
+          "dealt": {
+            "min": 7.6
+          },
+          "blocked": false,
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": false
+              },
+              {
+                "id": "#minecraft:is_explosion",
+                "expected": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kandy:virtue/diligence/weapon/hit"
+  },
+  "requirements": [
+    [
+      "hit",
+      "hit_v"
+    ]
+  ]
+}

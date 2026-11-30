@@ -30,7 +30,6 @@ scoreboard objectives remove pyro_cmb
 function kandy:sin/uninstall
 function kandy:virtue/uninstall
 
-function kandy:tempest/uninstall
 scoreboard objectives remove frost_chill
 function kandy:zephyr/uninstall
 function kandy:abyssal_pearl/uninstall
@@ -38,7 +37,6 @@ function kandy:molten_core/uninstall
 function kandy:void_talisman/uninstall
 function kandy:deepdelver_lamp/uninstall
 function kandy:wayfarers_compass/uninstall
-function kandy:tinkers_whetstone/uninstall
 function kandy:enderbrace/uninstall
 function kandy:anglers_lure/uninstall
 function kandy:harvesters_sheaf/uninstall

@@ -4,7 +4,7 @@ function kandy:sin/gluttony/weapon/give
 function kandy:sin/lust/weapon/give
 function kandy:virtue/humility/weapon/give
 function kandy:sin/wrath/weapon/give
-function kandy:tempest/give
+function kandy:virtue/diligence/weapon/give
 function kandy:virtue/chastity/weapon/give
 function kandy:sin/sloth/weapon/give
 function kandy:sin/greed/weapon/give
@@ -30,7 +30,7 @@ function kandy:sin/lust/charm/give
 function kandy:sin/gluttony/charm/give
 function kandy:wayfarers_compass/give
 function kandy:virtue/humility/charm/give
-function kandy:tinkers_whetstone/give
+function kandy:virtue/diligence/charm/give
 function kandy:enderbrace/give
 function kandy:anglers_lure/give
 function kandy:harvesters_sheaf/give

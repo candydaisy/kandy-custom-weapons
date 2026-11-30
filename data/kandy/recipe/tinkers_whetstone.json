@@ -11,92 +11,92 @@
         {
           "text": "T",
           "italic": false,
-          "color": "#e9ecef"
+          "color": "#b87333"
         },
         {
           "text": "i",
           "italic": false,
-          "color": "#dee2e6"
+          "color": "#b57942"
         },
         {
           "text": "n",
           "italic": false,
-          "color": "#d4d9dd"
+          "color": "#b17e50"
         },
         {
           "text": "k",
           "italic": false,
-          "color": "#c9cfd5"
+          "color": "#ae845f"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#bfc5cc"
+          "color": "#ab8a6d"
         },
         {
           "text": "r",
           "italic": false,
-          "color": "#b4bbc3"
+          "color": "#a88f7c"
         },
         {
           "text": "'",
           "italic": false,
-          "color": "#b0b1b7"
+          "color": "#a4958b"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#bba5a4"
+          "color": "#a19b99"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#c59891"
+          "color": "#9ea0a8"
         },
         {
           "text": "W",
           "italic": false,
-          "color": "#cf8c7d"
+          "color": "#a0a7b3"
         },
         {
           "text": "h",
           "italic": false,
-          "color": "#d97f6a"
+          "color": "#a9afba"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#e47357"
+          "color": "#b1b7c1"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#de6248"
+          "color": "#babfc8"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#d14f3c"
+          "color": "#c3c7cf"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#c43c2f"
+          "color": "#cbcfd6"
         },
         {
           "text": "o",
           "italic": false,
-          "color": "#b72822"
+          "color": "#d4d7dd"
         },
         {
           "text": "n",
           "italic": false,
-          "color": "#aa1515"
+          "color": "#dcdfe4"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#9d0208"
+          "color": "#e5e7eb"
         }
       ],
       "minecraft:rarity": "uncommon",
@@ -109,20 +109,22 @@
           "italic": false
         },
         {
-          "text": "Sneak still for 2s to sharpen: +1 attack damage for 20s (60s cooldown).",
+          "text": "Sneak still for 2s to sharpen: +1.5 attack damage for 20s (60s cooldown).",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Constant tinkering: -10% attack speed.",
+          "text": "Workman's Burden: standing idle costs 10% attack speed, and after 4s still, Mining Fatigue until you move.",
           "color": "red",
+          "italic": false
+        },
+        {
+          "text": "Virtue of Diligence",
+          "color": "#9ca3af",
           "italic": false
         }
       ],
-      "minecraft:custom_data": {
-        "charm": "TinkersWhetstone",
-        "type": "talisman"
-      }
+      "minecraft:custom_data": "{virtue:\"diligence\",realm:\"virtue\",type:\"charm\",tier:1}"
     }
   }
 }

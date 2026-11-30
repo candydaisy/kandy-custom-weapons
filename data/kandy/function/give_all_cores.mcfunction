@@ -3,7 +3,7 @@ function kandy:sin/gluttony/weapon/give_core
 function kandy:sin/lust/weapon/give_core
 function kandy:virtue/humility/weapon/give_core
 function kandy:sin/wrath/weapon/give_core
-function kandy:tempest/give_core
+function kandy:virtue/diligence/weapon/give_core
 function kandy:virtue/chastity/weapon/give_core
 function kandy:sin/sloth/weapon/give_core
 function kandy:sin/greed/weapon/give_core
@@ -28,7 +28,7 @@ function kandy:sin/lust/charm/give_core
 function kandy:sin/gluttony/charm/give_core
 function kandy:wayfarers_compass/give_core
 function kandy:virtue/humility/charm/give_core
-function kandy:tinkers_whetstone/give_core
+function kandy:virtue/diligence/charm/give_core
 function kandy:enderbrace/give_core
 function kandy:anglers_lure/give_core
 function kandy:harvesters_sheaf/give_core

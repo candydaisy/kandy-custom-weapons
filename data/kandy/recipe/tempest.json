@@ -11,78 +11,93 @@
         {
           "text": "T",
           "italic": false,
-          "color": "#00e5ff"
+          "color": "#b87333"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#0fd8ff"
+          "color": "#b37c4a"
         },
         {
           "text": "m",
           "italic": false,
-          "color": "#1fcbff"
+          "color": "#ae8460"
         },
         {
           "text": "p",
           "italic": false,
-          "color": "#2ebfff"
+          "color": "#a98d77"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#3ab0ff"
+          "color": "#a4968d"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#419dff"
+          "color": "#9f9fa4"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#498aff"
+          "color": "#a3a9b4"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#5077ff"
+          "color": "#b0b6bf"
         },
         {
           "text": "P",
           "italic": false,
-          "color": "#4e60ef"
+          "color": "#bdc2ca"
         },
         {
           "text": "i",
           "italic": false,
-          "color": "#4847d7"
+          "color": "#caced5"
         },
         {
           "text": "k",
           "italic": false,
-          "color": "#412dbf"
+          "color": "#d8dbe0"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#3b14a7"
+          "color": "#e5e7eb"
         }
       ],
       "minecraft:lore": [
         {
-          "text": "Charged and thrown hits arc lightning to 2 nearby enemies.",
+          "text": "Unceasing Momentum: each second on the move, +1% speed and attack speed (max +15%); a second still and it's gone.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Jump again midair: Gale Surge dashes where you look (4s).",
+          "text": "Charged and thrown hits arc lightning to 2 nearby foes for 3 damage.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Sneak + Attack: Skyward Wrath strikes the nearest other foe (10s).",
+          "text": "Jump again midair: Gale Surge dashes 7 blocks where you look (4s).",
+          "color": "gold",
+          "italic": false
+        },
+        {
+          "text": "Sneak + Attack or a thrown hit: Skyward Wrath strikes the nearest other foe (10s).",
           "color": "aqua",
+          "italic": false
+        },
+        {
+          "text": "Virtue of Diligence · Tier 1",
+          "color": "#9ca3af",
+          "italic": false
+        },
+        {
+          "text": "Practice it: Gale Surges in a fight, then gear mended on the move, deepen the virtue.",
+          "color": "dark_gray",
           "italic": false
         }
       ],
@@ -90,9 +105,7 @@
       "minecraft:enchantment_glint_override": true,
       "minecraft:unbreakable": {},
       "minecraft:repair_cost": 1000,
-      "minecraft:custom_data": {
-        "ability": "Tempest"
-      },
+      "minecraft:custom_data": "{virtue:\"diligence\",realm:\"virtue\",type:\"weapon\",tier:1,deeds:0}",
       "minecraft:attribute_modifiers": [
         {
           "type": "minecraft:attack_damage",

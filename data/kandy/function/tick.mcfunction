@@ -9,7 +9,6 @@ function kandy:virtue/holders
 function kandy:sin/tick
 function kandy:virtue/tick
 
-function kandy:tempest/tick
 
 function kandy:zephyr/tick
 function kandy:abyssal_pearl/tick
@@ -17,7 +16,6 @@ function kandy:molten_core/tick
 function kandy:void_talisman/tick
 function kandy:deepdelver_lamp/tick
 function kandy:wayfarers_compass/tick
-function kandy:tinkers_whetstone/tick
 function kandy:enderbrace/tick
 function kandy:anglers_lure/tick
 function kandy:harvesters_sheaf/tick
