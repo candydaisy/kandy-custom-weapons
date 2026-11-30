@@ -12,7 +12,7 @@ execute as @a[tag=kandy.hth_warm,tag=kandy.gluttony.c] unless predicate kandy:he
 execute if score #m hth_tmp matches 0 as @a[tag=kandy.hth_warm,tag=kandy.gluttony.c] at @s run particle minecraft:small_flame ~ ~0.1 ~ 0.3 0.05 0.3 0.01 3
 
 # Downside: a warm belly empties fast (a short Hunger IV pulse every 20s, about 20% faster hunger loss)
-execute if score #t hth_tmp matches 0 run effect give @a[tag=kandy.gluttony.c] minecraft:hunger 1 3 true
+execute if score #t hth_tmp matches 0 run effect give @a[tag=kandy.gluttony.c,tag=!kandy.atonement.gluttony] minecraft:hunger 1 3 true
 
 # Feast hearts fade after 45s; dying drops them all
 scoreboard players remove @a[scores={glut_t=1..}] glut_t 1

@@ -12,7 +12,11 @@ scoreboard players set @s kandy.cd.gluttony 300
 scoreboard players set @s kandy.cdmax.gluttony 300
 # Saturation is instant, so its duration is ticks of +1 hunger each
 execute store result storage kandy:soul feed.n int 1 run scoreboard players get #eaten soul_tmp
-function kandy:sin/gluttony/weapon/feed with storage kandy:soul feed
+execute unless entity @s[tag=kandy.atonement.gluttony] run function kandy:sin/gluttony/weapon/feed with storage kandy:soul feed
+# Temperance's tax: Devour feeds your teammates within 8 blocks instead of you
+execute if entity @s[tag=kandy.atonement.gluttony] run function kandy:team/tag_allies {r:8}
+execute as @a[tag=kandy.ally] run function kandy:sin/gluttony/weapon/feed with storage kandy:soul feed
+tag @a remove kandy.ally
 # Feast: also Saturation I for 2s
 execute if entity @s[tag=kandy.gluttony.set] run effect give @s minecraft:saturation 2 0 true
 # Tier 3: about 1 HP per echo (Regeneration III heals 1 HP every 12 ticks)

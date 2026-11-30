@@ -1,6 +1,7 @@
 # Moonlight: night under open sky (the Nether and End have no sky, so nothing happens there)
 execute as @a[tag=kandy.melancholy.c] if predicate kandy:moonlit_pendant_sky if predicate kandy:moonlit_pendant_night run tag @s add kandy.moon_lit
-effect give @a[tag=kandy.moon_lit] minecraft:strength 2 0 true
+# Diligence's tax: no night Strength
+effect give @a[tag=kandy.moon_lit,tag=!kandy.atonement.melancholy] minecraft:strength 2 0 true
 effect give @a[tag=kandy.moon_lit] minecraft:night_vision 12 0 true
 execute as @a[tag=kandy.moon_lit] if predicate kandy:moonlit_pendant_full_moon run effect give @s minecraft:speed 2 0 true
 

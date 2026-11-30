@@ -12,6 +12,7 @@ scoreboard objectives remove bulw_t
 scoreboard objectives remove bulw_root
 execute as @a run attribute @s minecraft:movement_speed modifier remove kandy:bulwark_heavier
 tag @a remove kandy.bulw_heavy
+execute as @a[tag=kandy.bulw_light] run function kandy:sin/sloth/weapon/unlight
 execute as @e[tag=kandy.bulw_rooted] run function kandy:sin/sloth/weapon/unroot
 scoreboard objectives remove bulw_snk
 scoreboard objectives remove bulw_jmp

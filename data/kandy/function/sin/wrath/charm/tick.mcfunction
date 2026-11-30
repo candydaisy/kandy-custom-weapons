@@ -12,7 +12,7 @@ recipe give @a[scores={bers_hp=..4}] kandy:berserker_core
 execute as @a[tag=kandy.wrath.c,scores={kandy.ccd.wrath=0,bers_hp=..8},gamemode=!spectator] at @s run function kandy:sin/wrath/charm/frenzy
 
 # Frenzy runs out: Adrenaline Crash
-execute as @a[scores={bers_fr=1}] at @s run function kandy:sin/wrath/charm/crash
+execute as @a[scores={bers_fr=1},tag=!kandy.atonement.wrath] at @s run function kandy:sin/wrath/charm/crash
 scoreboard players remove @a[scores={bers_fr=1..}] bers_fr 1
 scoreboard players remove @a[scores={bers_ls=1..}] bers_ls 1
 

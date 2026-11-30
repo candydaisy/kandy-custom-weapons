@@ -1,4 +1,6 @@
 # Run as a player whose Dive hit nothing: Pride comes before a fall
+# Atoned by Humility: no fall
+execute if entity @s[tag=kandy.atonement.pride] run return 0
 execute store result score #fall dg_tmp run data get entity @s Pos[1] 10
 scoreboard players operation #fall dg_tmp -= @s dg_y
 scoreboard players operation #fall dg_tmp /= #-10 dg_tmp

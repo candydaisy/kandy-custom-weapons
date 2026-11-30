@@ -3,6 +3,8 @@ advancement revoke @s only kandy:sin/gluttony/feast
 execute unless entity @s[tag=kandy.gluttony.set] run return 0
 scoreboard players add @s glut_s 1
 scoreboard players set @s[scores={glut_s=5..}] glut_s 4
+# Temperance's tax: one Feast heart at most
+scoreboard players set @s[tag=kandy.atonement.gluttony,scores={glut_s=2..}] glut_s 1
 scoreboard players set @s glut_t 900
 attribute @s minecraft:max_health modifier remove kandy:gluttony_feast
 execute if score @s glut_s matches 1 run attribute @s minecraft:max_health modifier add kandy:gluttony_feast 2 add_value

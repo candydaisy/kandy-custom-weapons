@@ -21,6 +21,8 @@ function kandy:sin/melancholy/weapon/visual
 # Chill: holding the scythe in powder snow deals an extra 1 freeze damage every second
 execute as @a[tag=kandy.melancholy.w] at @s if block ~ ~ ~ minecraft:powder_snow run tag @s add kandy.frost_insnow
 execute as @a[tag=kandy.melancholy.w] at @s if block ~ ~1 ~ minecraft:powder_snow run tag @s add kandy.frost_insnow
+# Atoned by Diligence: no Chill
+tag @a[tag=kandy.atonement.melancholy] remove kandy.frost_insnow
 scoreboard players add @a[tag=kandy.frost_insnow] frost_chill 1
 scoreboard players set @a[tag=!kandy.frost_insnow] frost_chill 0
 execute as @a[scores={frost_chill=20..}] run damage @s 1 minecraft:freeze

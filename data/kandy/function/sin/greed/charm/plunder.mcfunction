@@ -9,6 +9,10 @@ execute if entity @p[tag=kandy.plc_greedy,tag=kandy.greed.set] if entity @s[tag=
 execute unless score #r plc_tmp matches 1 run return 0
 # A dying creature can only be targeted by UUID
 function kandy:sin/greed/charm/uuid
-execute as @p[tag=kandy.plc_greedy] run function kandy:sin/greed/charm/loot with storage kandy:plunder u
+execute as @p[tag=kandy.plc_greedy,tag=!kandy.atonement.greed] run function kandy:sin/greed/charm/loot with storage kandy:plunder u
+# Charity's tax: the second roll lands at your poorest teammate's feet (alone, there is none)
+execute as @p[tag=kandy.plc_greedy,tag=kandy.atonement.greed] at @s run function kandy:team/poorest
+execute as @p[tag=kandy.plc_greedy,tag=kandy.atonement.greed] at @p[tag=kandy.poorest] run function kandy:sin/greed/charm/loot with storage kandy:plunder u
+tag @a remove kandy.poorest
 particle minecraft:wax_on ~ ~0.6 ~ 0.4 0.4 0.4 0 12
 playsound minecraft:entity.item.pickup player @a[distance=..16] ~ ~ ~ 0.8 0.7

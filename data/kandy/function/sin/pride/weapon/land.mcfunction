@@ -15,7 +15,7 @@ scoreboard players operation #kills dg_tmp *= #-1 dg_tmp
 scoreboard players operation #kills dg_tmp += #hit dg_tmp
 execute if score @s dg_tier matches 3 run effect give @e[tag=kandy.dg_struck] minecraft:slowness 3 0
 execute as @e[tag=kandy.dg_struck,type=!player] at @s facing entity @p[tag=kandy.dg_lander] feet rotated ~ 0 if block ^ ^ ^-1.5 #kandy:passable if block ^ ^1 ^-1.5 #kandy:passable run tp @s ^ ^ ^-1.5
-effect give @s minecraft:slowness 2 2 true
+execute unless entity @s[tag=kandy.atonement.pride] run effect give @s minecraft:slowness 2 2 true
 execute at @s run particle minecraft:explosion ~ ~0.3 ~ 1 0.1 1 0 4
 execute at @s run particle minecraft:dragon_breath ~ ~0.3 ~ 2 0.1 2 0.02 40
 execute at @s run playsound minecraft:entity.generic.explode player @a[distance=..24] ~ ~ ~ 0.8 1.4

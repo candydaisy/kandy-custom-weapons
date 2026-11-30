@@ -30,6 +30,8 @@ scoreboard objectives remove pyro_cd
 scoreboard objectives remove pyro_melt
 scoreboard objectives remove pyro_tmp
 scoreboard objectives remove pyro_oh
+scoreboard objectives remove pyro_last
+scoreboard objectives remove pyro_cmb
 
 advancement revoke @a only kandy:hit/worldbreaker
 function kandy:sin/uninstall

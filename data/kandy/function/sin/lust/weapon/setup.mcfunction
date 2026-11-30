@@ -6,3 +6,4 @@ scoreboard objectives add sprint minecraft.custom:minecraft.sprint_one_cm "Desir
 scoreboard objectives add lust_use dummy
 scoreboard objectives add lust_held dummy
 scoreboard objectives add lust_tmp dummy
+scoreboard objectives add lust_prev dummy

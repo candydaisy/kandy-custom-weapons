@@ -4,6 +4,8 @@ execute unless score @s sprint matches 500.. run return run function kandy:sin/l
 tag @s add kandy.lust_self
 scoreboard players set #steps lust_tmp 12
 execute if score @s kandy.wt matches 2.. run scoreboard players set #steps lust_tmp 16
+# Chastity's tax: Embrace reaches 3 blocks at most
+execute if entity @s[tag=kandy.atonement.lust] run scoreboard players set #steps lust_tmp 6
 execute anchored eyes positioned ^ ^ ^ run function kandy:sin/lust/weapon/seek
 execute unless entity @e[tag=kandy.lust_target] run tag @s remove kandy.lust_self
 execute unless entity @e[tag=kandy.lust_target] run return run function kandy:sin/lust/weapon/fizzle

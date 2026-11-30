@@ -3,8 +3,11 @@ execute as @a[tag=kandy.sloth.w] if items entity @s weapon.mainhand *[custom_dat
 execute as @a[tag=kandy.sloth.w] if items entity @s weapon.offhand *[custom_data~{ability:"Abyssal"}] unless items entity @s weapon.offhand *[custom_data~{sin:"sloth"}] run item modify entity @s weapon.offhand {type:"minecraft:set_custom_data",tag:'{sin:"sloth",type:"weapon",tier:1,deeds:0}'}
 # The held shield's tier (bulw_t), and Heavy deepening to -15% at tier 3
 execute as @a[tag=kandy.sloth.w] run function kandy:sin/sloth/weapon/tier
-execute as @a[tag=kandy.sloth.w,scores={bulw_t=3},tag=!kandy.bulw_heavy] run function kandy:sin/sloth/weapon/heavy
-execute as @a[tag=kandy.bulw_heavy] unless entity @s[tag=kandy.sloth.w,scores={bulw_t=3}] run function kandy:sin/sloth/weapon/unheavy
+execute as @a[tag=kandy.sloth.w,scores={bulw_t=3},tag=!kandy.bulw_heavy,tag=!kandy.atonement.sloth] run function kandy:sin/sloth/weapon/heavy
+execute as @a[tag=kandy.bulw_heavy] unless entity @s[tag=kandy.sloth.w,scores={bulw_t=3},tag=!kandy.atonement.sloth] run function kandy:sin/sloth/weapon/unheavy
+# Atoned by Diligence: no Heavy (a modifier that cancels the shield's own -10%)
+execute as @a[tag=kandy.sloth.w,tag=kandy.atonement.sloth,tag=!kandy.bulw_light] run function kandy:sin/sloth/weapon/light
+execute as @a[tag=kandy.bulw_light] unless entity @s[tag=kandy.sloth.w,tag=kandy.atonement.sloth] run function kandy:sin/sloth/weapon/unlight
 
 scoreboard players add @a[tag=kandy.sloth.w] bulw_chg 0
 scoreboard players add @a[tag=kandy.sloth.w] bulw_pcd 0

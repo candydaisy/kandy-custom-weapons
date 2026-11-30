@@ -9,6 +9,8 @@ tag @a remove kandy.lust_bleed
 execute as @a[tag=kandy.lust.w] run function kandy:sin/tier
 tag @a[tag=kandy.lust.w,scores={hp=..4}] add kandy.lust_bleed
 tag @a[tag=kandy.lust.w,scores={hp=..6,kandy.wt=3}] add kandy.lust_bleed
+# Atoned by Chastity: no Obsession
+tag @a[tag=kandy.atonement.lust] remove kandy.lust_bleed
 scoreboard players add @a[tag=kandy.lust_bleed] blood_bleed 1
 scoreboard players set @a[tag=!kandy.lust_bleed] blood_bleed 0
 execute as @a[scores={blood_bleed=20..}] run damage @s 1 minecraft:generic

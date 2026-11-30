@@ -16,3 +16,5 @@ scoreboard players operation #i plc_tmp /= #64 plc_tmp
 scoreboard players operation @s plc_gw = #i plc_tmp
 execute unless entity @s[tag=kandy.greed.t3] if score @s plc_gw matches 6.. run scoreboard players set @s plc_gw 5
 execute if score @s plc_gw matches 8.. run scoreboard players set @s plc_gw 7
+# Atoned by Charity: no Gilded Weight
+scoreboard players set @s[tag=kandy.atonement.greed] plc_gw 0

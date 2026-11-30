@@ -18,4 +18,5 @@ execute if score #dmg prm_tmp matches 4.. on attacker unless entity @s[tag=kandy
 tag @s remove kandy.prm_self
 
 # Glancing Facet: when primed, the hit is healed straight back
-execute if score @s prm_cd matches 0 run function kandy:sin/vanity/charm/glance
+# Humility's tax: no heal
+execute if score @s prm_cd matches 0 unless entity @s[tag=kandy.atonement.vanity] run function kandy:sin/vanity/charm/glance

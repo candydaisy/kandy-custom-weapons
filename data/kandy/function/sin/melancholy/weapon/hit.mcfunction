@@ -14,6 +14,8 @@ execute if entity @s[tag=kandy.melancholy.set] if predicate kandy:moonlit_pendan
 # Solitude: +1 damage (+2 at tier 3) when no other player is within 16 blocks
 tag @s add kandy.frost_alone
 execute at @s if entity @a[distance=0.01..16,gamemode=!spectator] run tag @s remove kandy.frost_alone
+# Diligence's tax: never alone in spirit, so no Solitude damage
+execute if entity @s[tag=kandy.atonement.melancholy] run tag @s remove kandy.frost_alone
 execute if entity @s[tag=kandy.frost_alone] if score #wt frost_tmp matches ..2 as @e[tag=kandy.victim] run damage @s 1 kandy:melancholy_solitude by @p[tag=kandy.frost_wielder]
 execute if entity @s[tag=kandy.frost_alone] if score #wt frost_tmp matches 3.. as @e[tag=kandy.victim] run damage @s 2 kandy:melancholy_solitude by @p[tag=kandy.frost_wielder]
 

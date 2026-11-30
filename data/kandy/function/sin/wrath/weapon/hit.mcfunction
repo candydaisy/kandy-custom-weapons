@@ -28,7 +28,11 @@ tag @e[tag=kandy.pyro_blast] remove kandy.pyro_blast
 tag @e[tag=kandy.victim] remove kandy.victim
 
 # +10% heat per hit, Overdrive at 100%
-execute if score @s pyro_od matches 0 run scoreboard players add @s pyro_heat 10
+execute if score @s pyro_last matches 100.. run scoreboard players set @s pyro_cmb 0
+scoreboard players set @s pyro_last 0
+# Patience's tax: heat builds at half rate
+execute if score @s pyro_od matches 0 unless entity @s[tag=kandy.atonement.wrath] run scoreboard players add @s pyro_heat 10
+execute if score @s pyro_od matches 0 if entity @s[tag=kandy.atonement.wrath] run scoreboard players add @s pyro_heat 5
 execute if score @s pyro_od matches 0 if score @s pyro_heat matches 100.. run function kandy:sin/wrath/weapon/overdrive
 
 # Magma Fissure: sneaking jump-attack

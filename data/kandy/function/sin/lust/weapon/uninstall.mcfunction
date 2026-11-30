@@ -6,3 +6,4 @@ tag @a remove kandy.lust_bleed
 scoreboard objectives remove lust_use
 scoreboard objectives remove lust_held
 scoreboard objectives remove lust_tmp
+scoreboard objectives remove lust_prev

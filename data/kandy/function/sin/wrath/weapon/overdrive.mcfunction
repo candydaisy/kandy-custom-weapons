@@ -1,4 +1,6 @@
 # Run as a player holding the cleaver: 6s of Overdrive, 8s from tier 2. Tier 3 is remembered for the Overheat at the end
+# Patience's tax: no Overdrive before 15s of steady fighting
+execute if entity @s[tag=kandy.atonement.wrath] unless score @s pyro_cmb matches 300.. run return 0
 function kandy:sin/tier
 scoreboard players set @s pyro_heat 100
 scoreboard players set @s pyro_od 120

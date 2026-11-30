@@ -12,7 +12,7 @@ scoreboard players remove #py dg_tmp 20
 execute as @e[tag=kandy.victim] store result score @s dg_tmp run data get entity @s Pos[1] 10
 execute if score @s kandy.wt matches ..2 store result storage kandy:sin above.amt float 0.00015 run attribute @s minecraft:attack_damage get 1000
 execute if score @s kandy.wt matches 3 store result storage kandy:sin above.amt float 0.00025 run attribute @s minecraft:attack_damage get 1000
-execute as @e[tag=kandy.victim] if score @s dg_tmp <= #py dg_tmp at @s run function kandy:sin/pride/weapon/above with storage kandy:sin above
+execute unless entity @s[tag=kandy.atonement.pride] as @e[tag=kandy.victim] if score @s dg_tmp <= #py dg_tmp at @s run function kandy:sin/pride/weapon/above with storage kandy:sin above
 scoreboard players operation #id dg_tmp = @s ecl_pid
 execute if score @s dg_use matches 1.. as @e[tag=kandy.victim] run function kandy:sin/pride/weapon/skewer
 execute unless score @s dg_use matches 1.. as @e[tag=kandy.victim] at @s run function kandy:sin/pride/weapon/puncture
