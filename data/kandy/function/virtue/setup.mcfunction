@@ -32,3 +32,5 @@ scoreboard objectives add kandy.vdeed dummy "Virtue Deeds"
 scoreboard objectives add kandy.vgift dummy "Virtue Gift"
 function kandy:virtue/humility/weapon/setup
 function kandy:virtue/humility/charm/setup
+function kandy:virtue/charity/weapon/setup
+function kandy:virtue/charity/charm/setup

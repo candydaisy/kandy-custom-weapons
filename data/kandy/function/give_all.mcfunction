@@ -10,7 +10,7 @@ function kandy:sin/sloth/weapon/give
 function kandy:sin/greed/weapon/give
 function kandy:sin/envy/weapon/give
 function kandy:lifebloom/give
-function kandy:warhorn/give
+function kandy:virtue/charity/weapon/give
 function kandy:sin/pride/weapon/give
 # Charms
 function kandy:zephyr/give
@@ -20,7 +20,7 @@ function kandy:molten_core/give
 function kandy:void_talisman/give
 function kandy:alchemist/give
 function kandy:sin/pride/charm/give
-function kandy:merchant_sigil/give
+function kandy:virtue/charity/charm/give
 function kandy:sin/envy/charm/give
 function kandy:sin/sloth/charm/give
 function kandy:stormcaller_coil/give

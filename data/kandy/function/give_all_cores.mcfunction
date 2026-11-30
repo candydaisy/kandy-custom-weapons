@@ -9,7 +9,7 @@ function kandy:sin/sloth/weapon/give_core
 function kandy:sin/greed/weapon/give_core
 function kandy:sin/envy/weapon/give_core
 function kandy:lifebloom/give_core
-function kandy:warhorn/give_core
+function kandy:virtue/charity/weapon/give_core
 function kandy:sin/pride/weapon/give_core
 function kandy:zephyr/give_core
 function kandy:sin/wrath/charm/give_core
@@ -18,7 +18,7 @@ function kandy:molten_core/give_core
 function kandy:void_talisman/give_core
 function kandy:alchemist/give_core
 function kandy:sin/pride/charm/give_core
-function kandy:merchant_sigil/give_core
+function kandy:virtue/charity/charm/give_core
 function kandy:sin/envy/charm/give_core
 function kandy:sin/sloth/charm/give_core
 function kandy:stormcaller_coil/give_core

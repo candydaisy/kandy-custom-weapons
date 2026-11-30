@@ -5,15 +5,11 @@ tag @a remove kandy.main.eclipse
 tag @a remove kandy.inv.eclipse
 tag @a remove kandy.main.lifebloom
 tag @a remove kandy.inv.lifebloom
-tag @a remove kandy.main.warhorn
-tag @a remove kandy.inv.warhorn
-tag @a remove kandy.hold.warhorn
 tag @a remove kandy.charm.zephyr
 tag @a remove kandy.charm.abyssal_pearl
 tag @a remove kandy.charm.molten_core
 tag @a remove kandy.charm.void_talisman
 tag @a remove kandy.charm.alchemist
-tag @a remove kandy.charm.merchant_sigil
 tag @a remove kandy.charm.stormcaller_coil
 tag @a remove kandy.charm.deepdelver_lamp
 tag @a remove kandy.charm.reapers_knuckle
@@ -46,13 +42,7 @@ execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Lifeblo
 execute as @a if items entity @s container.* *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.inv.lifebloom
 execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.inv.lifebloom
 
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.main.warhorn
-execute as @a if items entity @s container.* *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.inv.warhorn
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.inv.warhorn
 
-# The Warhorn is blown from either hand
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.hold.warhorn
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.hold.warhorn
 
 # Charms work from anywhere in the inventory, offhand included
 execute as @a if items entity @s container.* *[custom_data~{charm:"Zephyr"}] run tag @s add kandy.charm.zephyr
@@ -66,8 +56,6 @@ execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"VoidTalism
 execute as @a if items entity @s container.* *[custom_data~{charm:"AlchemistCatalyst"}] run tag @s add kandy.charm.alchemist
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"AlchemistCatalyst"}] run tag @s add kandy.charm.alchemist
 
-execute as @a if items entity @s container.* *[custom_data~{charm:"MerchantSigil"}] run tag @s add kandy.charm.merchant_sigil
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"MerchantSigil"}] run tag @s add kandy.charm.merchant_sigil
 execute as @a if items entity @s container.* *[custom_data~{charm:"StormcallerCoil"}] run tag @s add kandy.charm.stormcaller_coil
 execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"StormcallerCoil"}] run tag @s add kandy.charm.stormcaller_coil
 execute as @a if items entity @s container.* *[custom_data~{charm:"DeepdelverLamp"}] run tag @s add kandy.charm.deepdelver_lamp

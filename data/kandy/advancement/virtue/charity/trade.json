@@ -5,6 +5,6 @@
     }
   },
   "rewards": {
-    "function": "kandy:merchant_sigil/haggle"
+    "function": "kandy:virtue/charity/charm/haggle"
   }
 }

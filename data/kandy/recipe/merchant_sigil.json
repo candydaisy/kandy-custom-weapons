@@ -11,108 +11,110 @@
         {
           "text": "M",
           "italic": false,
-          "color": "#b8f2c4"
+          "color": "#f59e0b"
         },
         {
           "text": "e",
           "italic": false,
-          "color": "#9ceab3"
+          "color": "#f6a514"
         },
         {
           "text": "r",
           "italic": false,
-          "color": "#81e3a3"
+          "color": "#f7ac1d"
         },
         {
           "text": "c",
           "italic": false,
-          "color": "#65db92"
+          "color": "#f8b325"
         },
         {
           "text": "h",
           "italic": false,
-          "color": "#4ad482"
+          "color": "#f9ba2e"
         },
         {
           "text": "a",
           "italic": false,
-          "color": "#2ecc71"
+          "color": "#fac137"
         },
         {
           "text": "n",
           "italic": false,
-          "color": "#4fc65d"
+          "color": "#fbc840"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#70bf49"
+          "color": "#fccf49"
         },
         {
           "text": "'",
           "italic": false,
-          "color": "#92b935"
+          "color": "#fcd658"
         },
         {
           "text": "s",
           "italic": false,
-          "color": "#b3b221"
+          "color": "#fddb6d"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#d4ac0d"
+          "color": "#fde082"
         },
         {
           "text": "S",
           "italic": false,
-          "color": "#c8a30c"
+          "color": "#fde697"
         },
         {
           "text": "i",
           "italic": false,
-          "color": "#bd990c"
+          "color": "#feebac"
         },
         {
           "text": "g",
           "italic": false,
-          "color": "#b1900b"
+          "color": "#fef0c1"
         },
         {
           "text": "i",
           "italic": false,
-          "color": "#a6860b"
+          "color": "#fff6d6"
         },
         {
           "text": "l",
           "italic": false,
-          "color": "#9a7d0a"
+          "color": "#fffbeb"
         }
       ],
       "minecraft:lore": [
         {
-          "text": "Carried: Hero of the Village I (better trades) and Luck I.",
+          "text": "Guild Tithe: Hero of the Village I and Luck II while carried.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Villagers you trade with throw in a little extra XP.",
+          "text": "Each trade throws in an emerald for you and a little XP for teammates within 16 blocks.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Illagers can smell the coin: they move faster near you.",
+          "text": "The Tithe: a quarter of the XP, emeralds and gold you pick up goes to teammates within 16 blocks; alone, a fifth is offered up and lost.",
           "color": "red",
+          "italic": false
+        },
+        {
+          "text": "Virtue of Charity",
+          "color": "#fcd34d",
           "italic": false
         }
       ],
       "minecraft:rarity": "rare",
       "minecraft:enchantment_glint_override": true,
       "minecraft:max_stack_size": 1,
-      "minecraft:custom_data": {
-        "charm": "MerchantSigil",
-        "type": "talisman"
-      }
+      "minecraft:custom_data": "{virtue:\"charity\",realm:\"virtue\",type:\"charm\",tier:1}"
     }
   }
 }

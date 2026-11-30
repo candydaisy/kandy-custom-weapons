@@ -6,13 +6,11 @@ function kandy:virtue/setup
 function kandy:tempest/setup
 function kandy:eclipse/setup
 function kandy:lifebloom/setup
-function kandy:warhorn/setup
 function kandy:zephyr/setup
 function kandy:abyssal_pearl/setup
 function kandy:molten_core/setup
 function kandy:void_talisman/setup
 function kandy:alchemist/setup
-function kandy:merchant_sigil/setup
 function kandy:stormcaller_coil/setup
 function kandy:deepdelver_lamp/setup
 function kandy:reapers_knuckle/setup
@@ -32,6 +30,7 @@ advancement revoke @a only kandy:sin/lust/using
 advancement revoke @a only kandy:sin/lust/kill
 advancement revoke @a only kandy:virtue/humility/hit
 advancement revoke @a only kandy:virtue/humility/charm_hit
+advancement revoke @a only kandy:virtue/charity/trade
 advancement revoke @a only kandy:sin/wrath/hit
 advancement revoke @a only kandy:sin/wrath/hurt
 advancement revoke @a only kandy:sin/wrath/kill

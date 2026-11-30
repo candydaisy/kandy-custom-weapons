@@ -11,102 +11,107 @@
         {
           "text": "O",
           "italic": false,
-          "color": "#f8f1e5"
+          "color": "#f59e0b"
         },
         {
           "text": "a",
           "italic": false,
-          "color": "#f5e9ce"
+          "color": "#f6a513"
         },
         {
           "text": "t",
           "italic": false,
-          "color": "#f2e0b7"
+          "color": "#f7ab1c"
         },
         {
           "text": "h",
           "italic": false,
-          "color": "#f0d8a0"
+          "color": "#f8b224"
         },
         {
           "text": "b",
           "italic": false,
-          "color": "#edcf89"
+          "color": "#f8b82c"
         },
         {
           "text": "o",
           "italic": false,
-          "color": "#eac772"
+          "color": "#f9bf34"
         },
         {
           "text": "u",
           "italic": false,
-          "color": "#e9b967"
+          "color": "#fac63c"
         },
         {
           "text": "n",
           "italic": false,
-          "color": "#e8a962"
+          "color": "#fbcc45"
         },
         {
           "text": "d",
           "italic": false,
-          "color": "#e89a5e"
+          "color": "#fcd34d"
         },
         {
           "text": " ",
           "italic": false,
-          "color": "#e88a59"
+          "color": "#fcd861"
         },
         {
           "text": "W",
           "italic": false,
-          "color": "#e77a54"
+          "color": "#fddd74"
         },
         {
           "text": "a",
           "italic": false,
-          "color": "#e26a4e"
+          "color": "#fde288"
         },
         {
           "text": "r",
           "italic": false,
-          "color": "#d45c46"
+          "color": "#fee79c"
         },
         {
           "text": "h",
           "italic": false,
-          "color": "#c64d3e"
+          "color": "#feecb0"
         },
         {
           "text": "o",
           "italic": false,
-          "color": "#b83f36"
+          "color": "#fef1c4"
         },
         {
           "text": "r",
           "italic": false,
-          "color": "#a9302e"
+          "color": "#fff6d7"
         },
         {
           "text": "n",
           "italic": false,
-          "color": "#9b2226"
+          "color": "#fffbeb"
         }
       ],
       "minecraft:lore": [
         {
-          "text": "Blow: War Cry. You and your team within 16 blocks get Strength III and Speed III for 10s.",
+          "text": "Blow: Gift of Might. You and your team within 16 blocks get Strength II and Speed II for 12s.",
           "color": "gray",
           "italic": false
         },
         {
-          "text": "Sneak + blow: Rally. You and your team are cleansed and get Resistance III for 10s.",
+          "text": "Sneak + blow: Gift of Shelter. You and your team are cleansed and get Resistance II and Regeneration II for 10s.",
           "color": "gold",
           "italic": false
         },
         {
-          "text": "90s cooldown, shared by both calls. Works from either hand.",
+          "text": "60s cooldown, shared by both calls. Works from either hand.",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Benefactor: experience dropped within 16 blocks is worth 50% more, and flies to your teammates.",
           "color": "gray",
           "italic": false
         },
@@ -116,8 +121,13 @@
           "italic": false
         },
         {
-          "text": "The horn carries: monsters within 24 blocks speed up and you glow for 8s.",
-          "color": "red",
+          "text": "Virtue of Charity · Tier 1",
+          "color": "#fcd34d",
+          "italic": false
+        },
+        {
+          "text": "Practice it: teammates blessed, then tithes paid, deepen the virtue.",
+          "color": "dark_gray",
           "italic": false
         }
       ],
@@ -127,12 +137,10 @@
       "minecraft:repair_cost": 1000,
       "minecraft:instrument": "minecraft:call_goat_horn",
       "minecraft:use_cooldown": {
-        "seconds": 90.0,
+        "seconds": 2.0,
         "cooldown_group": "kandy:warhorn"
       },
-      "minecraft:custom_data": {
-        "ability": "Warhorn"
-      }
+      "minecraft:custom_data": "{virtue:\"charity\",realm:\"virtue\",type:\"weapon\",tier:1,deeds:0}"
     }
   }
 }
