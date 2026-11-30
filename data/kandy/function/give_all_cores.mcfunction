@@ -23,7 +23,7 @@ function kandy:sin/envy/charm/give_core
 function kandy:sin/sloth/charm/give_core
 function kandy:stormcaller_coil/give_core
 function kandy:deepdelver_lamp/give_core
-function kandy:reapers_knuckle/give_core
+function kandy:virtue/temperance/charm/give_core
 function kandy:sin/lust/charm/give_core
 function kandy:sin/gluttony/charm/give_core
 function kandy:wayfarers_compass/give_core

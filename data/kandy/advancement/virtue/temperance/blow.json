@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "blow": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "taken": {
+            "min": 8.0
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "kandy:virtue/temperance/charm/blow"
+  }
+}

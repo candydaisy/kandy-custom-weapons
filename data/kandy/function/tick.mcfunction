@@ -17,7 +17,6 @@ function kandy:molten_core/tick
 function kandy:void_talisman/tick
 function kandy:stormcaller_coil/tick
 function kandy:deepdelver_lamp/tick
-function kandy:reapers_knuckle/tick
 function kandy:wayfarers_compass/tick
 function kandy:tinkers_whetstone/tick
 function kandy:enderbrace/tick

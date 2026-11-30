@@ -38,7 +38,6 @@ function kandy:molten_core/uninstall
 function kandy:void_talisman/uninstall
 function kandy:stormcaller_coil/uninstall
 function kandy:deepdelver_lamp/uninstall
-function kandy:reapers_knuckle/uninstall
 function kandy:wayfarers_compass/uninstall
 function kandy:tinkers_whetstone/uninstall
 function kandy:enderbrace/uninstall

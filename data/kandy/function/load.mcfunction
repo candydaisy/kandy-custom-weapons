@@ -10,7 +10,6 @@ function kandy:molten_core/setup
 function kandy:void_talisman/setup
 function kandy:stormcaller_coil/setup
 function kandy:deepdelver_lamp/setup
-function kandy:reapers_knuckle/setup
 function kandy:wayfarers_compass/setup
 function kandy:tinkers_whetstone/setup
 function kandy:enderbrace/setup
@@ -39,6 +38,7 @@ advancement revoke @a only kandy:sin/greed/kill
 advancement revoke @a only kandy:sin/greed/plunder
 advancement revoke @a only kandy:virtue/kindness/hit
 advancement revoke @a only kandy:virtue/kindness/using
+advancement revoke @a only kandy:virtue/temperance/blow
 advancement revoke @a only kandy:sin/pride/hit
 advancement revoke @a only kandy:sin/pride/using
 advancement revoke @a only kandy:sin/envy/hit
@@ -80,5 +80,7 @@ data remove storage kandy:hud k
 execute as @a run attribute @s minecraft:attack_damage modifier remove minecraft:blood_dmg
 # Predator's Fang's -2 max health, gone now that it is the Humble Stone
 execute as @a run attribute @s minecraft:max_health modifier remove kandy:fang_gaunt
+# Reaper's Knuckle souls, gone now that it is the Ascetic's Rosary
+execute as @a run attribute @s minecraft:max_health modifier remove kandy:reapers_soul
 execute as @a run attribute @s minecraft:attack_speed modifier remove minecraft:momentum
 execute as @a run attribute @s minecraft:entity_interaction_range modifier remove minecraft:momentum
