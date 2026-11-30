@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "sin"'
+    - type == "sin"
 views:
   - type: table
     name: Sins

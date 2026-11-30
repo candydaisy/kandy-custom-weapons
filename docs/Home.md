@@ -3,7 +3,6 @@ type: moc
 updated: 2026-12-01
 tags: [kandy, home]
 ---
-
 # Kandy Custom Weapons
 
 > [!info] How to use this vault

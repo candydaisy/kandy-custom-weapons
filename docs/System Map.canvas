@@ -1,325 +1,41 @@
 {
-	"nodes": [
-		{
-			"id": "1b22c9839475ace1",
-			"type": "group",
-			"label": "Engine",
-			"x": -40,
-			"y": -260,
-			"width": 340,
-			"height": 960,
-			"color": "5"
-		},
-		{
-			"id": "47e197b19cff7747",
-			"type": "group",
-			"label": "Sin and Virtue core",
-			"x": 380,
-			"y": -260,
-			"width": 760,
-			"height": 960,
-			"color": "1"
-		},
-		{
-			"id": "1fee92bfdc2c288a",
-			"type": "group",
-			"label": "Player-facing",
-			"x": 1220,
-			"y": -60,
-			"width": 340,
-			"height": 700,
-			"color": "4"
-		},
-		{
-			"id": "1191304b76e97333",
-			"type": "file",
-			"file": "docs/Systems/Load and Tick.md",
-			"x": 0,
-			"y": 0,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "757a34699ac84ab0",
-			"type": "file",
-			"file": "docs/Systems/Item Detection.md",
-			"x": 420,
-			"y": -180,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "36211e311901986d",
-			"type": "file",
-			"file": "docs/Systems/Sin Core.md",
-			"x": 420,
-			"y": 180,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "39e7b8fc1ffccfdc",
-			"type": "file",
-			"file": "docs/Systems/Tiers and Deeds.md",
-			"x": 840,
-			"y": 100,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "e532d09cca9ed094",
-			"type": "file",
-			"file": "docs/Systems/Quarrel and Atonement.md",
-			"x": 840,
-			"y": 280,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "0b73942c3a3883cb",
-			"type": "file",
-			"file": "docs/Systems/Hidden Sin Unlocks.md",
-			"x": 840,
-			"y": 460,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "1c14099b19758ced",
-			"type": "file",
-			"file": "docs/Systems/Virtue Core.md",
-			"x": 420,
-			"y": 0,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "88441623ceeb9eea",
-			"type": "file",
-			"file": "docs/Systems/HUD Boss Bars.md",
-			"x": 1260,
-			"y": 0,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "0e8db432dd2edcf4",
-			"type": "file",
-			"file": "docs/Systems/Teams.md",
-			"x": 420,
-			"y": 360,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "bb729613895284e4",
-			"type": "file",
-			"file": "docs/Systems/Hit Detection.md",
-			"x": 0,
-			"y": 540,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "b797cbeb52df7621",
-			"type": "file",
-			"file": "docs/Systems/Crafting and Cores.md",
-			"x": 1260,
-			"y": 300,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "845d43f97aa30ca2",
-			"type": "file",
-			"file": "docs/Systems/Menu and Give Commands.md",
-			"x": 1260,
-			"y": 480,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "f415d2ca0d2f05ee",
-			"type": "file",
-			"file": "docs/Systems/Advancement Triggers.md",
-			"x": 0,
-			"y": 360,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "4891b73d6ca0842c",
-			"type": "file",
-			"file": "docs/Systems/Uninstall.md",
-			"x": 0,
-			"y": -200,
-			"width": 260,
-			"height": 120
-		},
-		{
-			"id": "947643384425f87e",
-			"type": "text",
-			"text": "**Per-item folders**\n41 weapons and charms, each with its own `tick`, `setup`, `give`, `uninstall`.\n[[Weapons.base]] \u00b7 [[Charms.base]]",
-			"x": 840,
-			"y": -180,
-			"width": 300,
-			"height": 140,
-			"color": "4"
-		}
+	"nodes":[
+		{"id":"47e197b19cff7747","type":"group","x":720,"y":-580,"width":1360,"height":2180,"color":"1","label":"Sin and Virtue core"},
+		{"id":"1fee92bfdc2c288a","type":"group","x":2280,"y":-540,"width":820,"height":1700,"color":"4","label":"Player-facing"},
+		{"id":"1b22c9839475ace1","type":"group","x":-420,"y":-580,"width":720,"height":1800,"color":"5","label":"Engine"},
+		{"id":"4891b73d6ca0842c","type":"file","file":"docs/Systems/Uninstall.md","x":-380,"y":-540,"width":640,"height":360},
+		{"id":"1191304b76e97333","type":"file","file":"docs/Systems/Load and Tick.md","x":-380,"y":-120,"width":620,"height":340},
+		{"id":"f415d2ca0d2f05ee","type":"file","file":"docs/Systems/Advancement Triggers.md","x":-380,"y":280,"width":620,"height":300},
+		{"id":"bb729613895284e4","type":"file","file":"docs/Systems/Hit Detection.md","x":-380,"y":700,"width":620,"height":340},
+		{"id":"0b73942c3a3883cb","type":"file","file":"docs/Systems/Hidden Sin Unlocks.md","x":792,"y":1320,"width":465,"height":225},
+		{"id":"36211e311901986d","type":"file","file":"docs/Systems/Sin Core.md","x":792,"y":1000,"width":465,"height":225},
+		{"id":"0e8db432dd2edcf4","type":"file","file":"docs/Systems/Teams.md","x":792,"y":700,"width":465,"height":225},
+		{"id":"e532d09cca9ed094","type":"file","file":"docs/Systems/Quarrel and Atonement.md","x":1543,"y":630,"width":465,"height":225},
+		{"id":"39e7b8fc1ffccfdc","type":"file","file":"docs/Systems/Tiers and Deeds.md","x":1543,"y":345,"width":465,"height":225},
+		{"id":"947643384425f87e","type":"text","text":"**Per-item folders**\n41 weapons and charms, each with its own `tick`, `setup`, `give`, `uninstall`.\n[[Weapons.base]] · [[Charms.base]]","x":1507,"y":-540,"width":537,"height":263,"color":"4"},
+		{"id":"1c14099b19758ced","type":"file","file":"docs/Systems/Virtue Core.md","x":792,"y":390,"width":465,"height":225},
+		{"id":"757a34699ac84ab0","type":"file","file":"docs/Systems/Item Detection.md","x":792,"y":90,"width":465,"height":225},
+		{"id":"b797cbeb52df7621","type":"file","file":"docs/Systems/Crafting and Cores.md","x":2320,"y":936,"width":520,"height":128},
+		{"id":"845d43f97aa30ca2","type":"file","file":"docs/Systems/Menu and Give Commands.md","x":2320,"y":-200,"width":520,"height":120},
+		{"id":"88441623ceeb9eea","type":"file","file":"docs/Systems/HUD Boss Bars.md","x":2320,"y":12,"width":520,"height":190}
 	],
-	"edges": [
-		{
-			"id": "b82c180027fb843c",
-			"fromNode": "1191304b76e97333",
-			"toNode": "757a34699ac84ab0",
-			"toEnd": "arrow",
-			"label": "runs every tick",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "41adce709b170a64",
-			"fromNode": "1191304b76e97333",
-			"toNode": "1c14099b19758ced",
-			"toEnd": "arrow",
-			"label": "virtue/holders before sins",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "32ebec32f62460df",
-			"fromNode": "1c14099b19758ced",
-			"toNode": "e532d09cca9ed094",
-			"toEnd": "arrow",
-			"label": "virtue charm tags",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "d785597c4b3f0fb7",
-			"fromNode": "1191304b76e97333",
-			"toNode": "36211e311901986d",
-			"toEnd": "arrow",
-			"label": "sin/tick",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "f88658e574c3140e",
-			"fromNode": "1191304b76e97333",
-			"toNode": "0e8db432dd2edcf4",
-			"toEnd": "arrow",
-			"label": "team/tick",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "3df7cc0761e585fb",
-			"fromNode": "1191304b76e97333",
-			"toNode": "88441623ceeb9eea",
-			"toEnd": "arrow",
-			"label": "hud/tick (last)",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "a60dc9a0279df847",
-			"fromNode": "1191304b76e97333",
-			"toNode": "947643384425f87e",
-			"toEnd": "arrow",
-			"label": "each item's tick",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "d8701920ac768601",
-			"fromNode": "757a34699ac84ab0",
-			"toNode": "947643384425f87e",
-			"toEnd": "arrow",
-			"label": "kandy.main/inv/charm tags",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "e930d22571ffb7a1",
-			"fromNode": "36211e311901986d",
-			"toNode": "39e7b8fc1ffccfdc",
-			"toEnd": "arrow",
-			"label": "sin/tier, sin/deed",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "cf3dbcd426437137",
-			"fromNode": "36211e311901986d",
-			"toNode": "e532d09cca9ed094",
-			"toEnd": "arrow",
-			"label": "sin/holders",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "4baaa4cab9ba7513",
-			"fromNode": "f415d2ca0d2f05ee",
-			"toNode": "bb729613895284e4",
-			"toEnd": "arrow",
-			"label": "hit rewards call",
-			"fromSide": "bottom",
-			"toSide": "top"
-		},
-		{
-			"id": "7cd03c3528c99a36",
-			"fromNode": "f415d2ca0d2f05ee",
-			"toNode": "0b73942c3a3883cb",
-			"toEnd": "arrow",
-			"label": "jukebox / kill",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "236d8e73773ad90c",
-			"fromNode": "f415d2ca0d2f05ee",
-			"toNode": "36211e311901986d",
-			"toEnd": "arrow",
-			"label": "hit/hurt/kill rewards",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "46cac12cab97c709",
-			"fromNode": "0b73942c3a3883cb",
-			"toNode": "b797cbeb52df7621",
-			"toEnd": "arrow",
-			"label": "recipe give",
-			"fromSide": "right",
-			"toSide": "left"
-		},
-		{
-			"id": "a2b6bb821a90e309",
-			"fromNode": "0e8db432dd2edcf4",
-			"toNode": "947643384425f87e",
-			"toEnd": "arrow",
-			"label": "kandy.ally for support items",
-			"fromSide": "top",
-			"toSide": "bottom"
-		},
-		{
-			"id": "e04c6e20e959b1a7",
-			"fromNode": "845d43f97aa30ca2",
-			"toNode": "947643384425f87e",
-			"toEnd": "arrow",
-			"label": "calls give / give_core",
-			"fromSide": "top",
-			"toSide": "bottom"
-		},
-		{
-			"id": "2af16d37a7c0a8d6",
-			"fromNode": "4891b73d6ca0842c",
-			"toNode": "947643384425f87e",
-			"toEnd": "arrow",
-			"label": "calls every uninstall",
-			"fromSide": "right",
-			"toSide": "left"
-		}
+	"edges":[
+		{"id":"b82c180027fb843c","fromNode":"1191304b76e97333","fromSide":"right","toNode":"757a34699ac84ab0","toSide":"left","label":"runs every tick"},
+		{"id":"41adce709b170a64","fromNode":"1191304b76e97333","fromSide":"right","toNode":"1c14099b19758ced","toSide":"left","label":"virtue/holders before sins"},
+		{"id":"32ebec32f62460df","fromNode":"1c14099b19758ced","fromSide":"right","toNode":"e532d09cca9ed094","toSide":"left","label":"virtue charm tags"},
+		{"id":"d785597c4b3f0fb7","fromNode":"1191304b76e97333","fromSide":"right","toNode":"36211e311901986d","toSide":"left","label":"sin/tick"},
+		{"id":"f88658e574c3140e","fromNode":"1191304b76e97333","fromSide":"right","toNode":"0e8db432dd2edcf4","toSide":"left","label":"team/tick"},
+		{"id":"3df7cc0761e585fb","fromNode":"1191304b76e97333","fromSide":"right","toNode":"88441623ceeb9eea","toSide":"left","label":"hud/tick (last)"},
+		{"id":"a60dc9a0279df847","fromNode":"1191304b76e97333","fromSide":"right","toNode":"947643384425f87e","toSide":"left","label":"each item's tick"},
+		{"id":"d8701920ac768601","fromNode":"757a34699ac84ab0","fromSide":"right","toNode":"947643384425f87e","toSide":"left","label":"kandy.main/inv/charm tags"},
+		{"id":"e930d22571ffb7a1","fromNode":"36211e311901986d","fromSide":"right","toNode":"39e7b8fc1ffccfdc","toSide":"left","label":"sin/tier, sin/deed"},
+		{"id":"cf3dbcd426437137","fromNode":"36211e311901986d","fromSide":"right","toNode":"e532d09cca9ed094","toSide":"left","label":"sin/holders"},
+		{"id":"4baaa4cab9ba7513","fromNode":"f415d2ca0d2f05ee","fromSide":"bottom","toNode":"bb729613895284e4","toSide":"top","label":"hit rewards call"},
+		{"id":"7cd03c3528c99a36","fromNode":"f415d2ca0d2f05ee","fromSide":"right","toNode":"0b73942c3a3883cb","toSide":"left","label":"jukebox / kill"},
+		{"id":"236d8e73773ad90c","fromNode":"f415d2ca0d2f05ee","fromSide":"right","toNode":"36211e311901986d","toSide":"left","label":"hit/hurt/kill rewards"},
+		{"id":"46cac12cab97c709","fromNode":"0b73942c3a3883cb","fromSide":"right","toNode":"b797cbeb52df7621","toSide":"left","label":"recipe give"},
+		{"id":"a2b6bb821a90e309","fromNode":"0e8db432dd2edcf4","fromSide":"top","toNode":"947643384425f87e","toSide":"bottom","label":"kandy.ally for support items"},
+		{"id":"e04c6e20e959b1a7","fromNode":"845d43f97aa30ca2","fromSide":"top","toNode":"947643384425f87e","toSide":"bottom","label":"calls give / give_core"},
+		{"id":"2af16d37a7c0a8d6","fromNode":"4891b73d6ca0842c","fromSide":"right","toNode":"947643384425f87e","toSide":"left","label":"calls every uninstall"}
 	]
 }

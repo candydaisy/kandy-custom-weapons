@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "weapon"'
+    - type == "weapon"
 properties:
   note.category:
     displayName: Category
@@ -10,7 +10,7 @@ views:
   - type: table
     name: All weapons
     groupBy:
-      property: note.category
+      property: category
       direction: ASC
     order:
       - file.name

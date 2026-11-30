@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "charm"'
+    - type == "charm"
 properties:
   note.category:
     displayName: Category
@@ -8,7 +8,7 @@ views:
   - type: table
     name: All charms
     groupBy:
-      property: note.category
+      property: category
       direction: ASC
     order:
       - file.name
@@ -24,7 +24,7 @@ views:
     name: Virtue candidates
     filters:
       and:
-        - 'virtue_planned != ""'
+        - virtue_planned != ""
     order:
       - file.name
       - virtue_planned

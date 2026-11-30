@@ -1,6 +1,6 @@
 filters:
   and:
-    - 'type == "system"'
+    - type == "system"
 views:
   - type: table
     name: Systems
