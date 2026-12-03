@@ -5,7 +5,7 @@ hidden: false
 weapon: "[[Chainwarden Arbalest]]"
 charm: "[[Plunderer's Coin]]"
 source_path: data/kandy/function/sin/greed
-lines: 365
+lines: 397
 tags:
   - kandy
   - sin
@@ -13,7 +13,7 @@ tags:
 
 # Sin of Greed
 
-`data/kandy/function/sin/greed/` · weapon 26 functions / 246 lines · charm 17 functions / 132 lines
+`data/kandy/function/sin/greed/` · weapon 28 functions / 259 lines · charm 17 functions / 138 lines
 
 Weapon: [[Chainwarden Arbalest]] · Charm: [[Plunderer's Coin]]
 

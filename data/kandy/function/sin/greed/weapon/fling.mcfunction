@@ -4,6 +4,9 @@ scoreboard players set @s cw_fling 1
 execute if entity @e[tag=kandy.cw_aim,distance=8..] run scoreboard players set @s cw_fling 2
 execute if entity @e[tag=kandy.cw_aim,distance=16..] run scoreboard players set @s cw_fling 3
 execute if entity @e[tag=kandy.cw_aim,distance=24..] run scoreboard players set @s cw_fling 4
+# Remember where you were looking: fling_restore turns you back right after the impulse, same tick
+execute store result score @s cw_yaw run data get entity @s Rotation[0] 100
+execute store result score @s cw_pitch run data get entity @s Rotation[1] 100
 # Aim above the target so the arc lands on it: farther needs more lift
 execute if score @s cw_fling matches 1 at @e[tag=kandy.cw_aim,sort=nearest,limit=1] run rotate @s facing ~ ~1 ~
 execute if score @s cw_fling matches 2 at @e[tag=kandy.cw_aim,sort=nearest,limit=1] run rotate @s facing ~ ~2 ~

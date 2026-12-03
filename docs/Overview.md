@@ -29,7 +29,7 @@ See [[Main Flow.canvas]].
 | Charms | 27: 9 sin charms, 7 virtue charms, 11 trinkets ([[Charms.base]]) |
 | Sins | 9: 7 + 2 hidden ([[Sins.base]]) |
 | Tiers per sin weapon | 3 |
-| Functions | 754 `.mcfunction` files; `sin/` is 299+ files / 3,337+ lines, `virtue/` is 217 files / 2,275 lines |
+| Functions | 756 `.mcfunction` files; `sin/` is 299+ files / 3,337+ lines, `virtue/` is 217 files / 2,275 lines |
 | Recipes | 82 (Cores + forges), 37 recipe-unlock advancements |
 | `give_all` | 37 items (hidden sins excluded) |
 | Item checks per tick | 100 `if items` lines in `*holders_player`, run only for players carrying a pack item (`kandy:1b`) |

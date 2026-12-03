@@ -11,6 +11,9 @@ scoreboard objectives remove cw_tt
 scoreboard objectives remove cw_reel
 scoreboard objectives remove cw_grp
 scoreboard objectives remove cw_fling
+scoreboard objectives remove cw_yaw
+scoreboard objectives remove cw_pitch
+data remove storage kandy:chainwarden rot
 scoreboard objectives remove cw_by
 scoreboard objectives remove cw_fall
 scoreboard objectives remove cw_snk

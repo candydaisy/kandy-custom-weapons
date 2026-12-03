@@ -6,14 +6,14 @@ virtue: ""
 base_item: "crossbow"
 command: "kandy:sin/greed/weapon/give"
 source_path: "data/kandy/function/sin/greed/weapon"
-files: 26
-lines: 246
+files: 28
+lines: 259
 tags: [kandy, weapon, sin]
 ---
 
 # Chainwarden Arbalest
 
-`data/kandy/function/sin/greed/weapon/` · **26 functions, 246 lines** · give: `/function kandy:sin/greed/weapon/give`
+`data/kandy/function/sin/greed/weapon/` · **28 functions, 259 lines** · give: `/function kandy:sin/greed/weapon/give`
 
 **Sin item** of [[Sin of Greed]]. Base item: crossbow.
 
