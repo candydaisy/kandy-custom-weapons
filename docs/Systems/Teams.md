@@ -11,7 +11,7 @@ tags: [kandy, system]
 
 `data/kandy/function/team/` · **7 functions, 33 lines**
 
-Virtue abilities that help or spare others ([[Lifebloom Staff]], [[Oathbound Warhorn]], [[Merchant's Sigil]]'s Tithe, Event Horizon, the Repelling Singularity, Gale Surge) only help or spare your team. No operator needed.
+Virtue abilities that help or spare others ([[Lifebloom Staff]], [[Oathbound Warhorn]], [[Merchant's Sigil]]'s Tithe, Event Horizon, the Collapsing Singularity, Gale Surge) only help or spare your team. No operator needed.
 
 - `/trigger kandy_team set <number>` joins team `<number>` (stored in `kt_id`). Same number, same team.
 - `/trigger kandy_team set -1` leaves (`kt_id` = 0).

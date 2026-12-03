@@ -21,7 +21,7 @@ Design doc: [[Eclipse Longbow (design)]]
 
 ## What it does
 
-Arrows +15%, pierce 3. Pure Light: full-draw hits give Glowing + Weakness I 4s and strip a buff from players. Untouchable Sanctum: foes sprinting within 5 blocks are thrown back and slowed. Full draw off cooldown: Repelling Singularity, a 5s ward that pushes foes out, hurts them, and seals their sin and virtue actives (14s). Sneak while an arrow flies: Shadow Warp (10s, 2 HP).
+Arrows +15%, pierce 3. Pure Light: full-draw hits give Glowing + Weakness I 4s and strip a buff from players. Untouchable Sanctum: foes sprinting within 5 blocks are thrown back and slowed. Full draw off cooldown: Collapsing Singularity, a 5s ward (7-block radius) that pulls foes in, hurts them, and seals their sin and virtue actives (14s). Sneak while an arrow flies: Shadow Warp (10s, 2 HP).
 
 ## Tiers
 

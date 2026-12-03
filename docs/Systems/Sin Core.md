@@ -34,7 +34,7 @@ Then it runs the quarrel and atonement: see [[Quarrel and Atonement]].
 Calls `sin/holders`, every sin's weapon and charm tick, then counts every cooldown down by 1.
 
 ## Active (`sin/active {sin:"wrath"}`)
-Every sin weapon's active ability goes through here: it fails if the player is `kandy.sealed` (inside a Repelling Singularity, [[Eclipse Longbow]]) or `kandy.cd.<sin>` is above 0, else runs `sin/<sin>/weapon/active`, which sets the cooldown. Separate cooldowns mean one sin never blocks another.
+Every sin weapon's active ability goes through here: it fails if the player is `kandy.sealed` (inside a Collapsing Singularity, [[Eclipse Longbow]]) or `kandy.cd.<sin>` is above 0, else runs `sin/<sin>/weapon/active`, which sets the cooldown. Separate cooldowns mean one sin never blocks another.
 
 Tiers and deed progress: [[Tiers and Deeds]]. Hidden sins: [[Hidden Sin Unlocks]].
 

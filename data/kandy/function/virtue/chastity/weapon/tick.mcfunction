@@ -3,7 +3,7 @@ scoreboard players add @a ecl_warp 0
 execute as @a[scores={kandy.cd.chastity=1},tag=kandy.chastity.wi] at @s run playsound minecraft:block.respawn_anchor.charge player @s ~ ~ ~ 0.5 1.6
 scoreboard players remove @a[scores={ecl_warp=1..}] ecl_warp 1
 
-# Sealed: inside a Repelling Singularity (refreshed by the ward each tick), or silenced after one at tier 3. sin/active refuses them
+# Sealed: inside a Collapsing Singularity (refreshed by the ward each tick), or silenced after one at tier 3. sin/active refuses them
 tag @a remove kandy.sealed
 tag @a[scores={ecl_sil=1..}] add kandy.sealed
 scoreboard players remove @a[scores={ecl_sil=1..}] ecl_sil 1
