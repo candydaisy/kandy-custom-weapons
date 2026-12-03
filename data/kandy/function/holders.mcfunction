@@ -12,21 +12,13 @@ tag @a remove kandy.charm.slayers_tally
 tag @a remove kandy.charm.wardlight_lantern
 tag @a remove kandy.immune
 
+# Pack items made before the shared kandy:1b key (or before the sins/virtues revamp) are migrated first, once
+execute as @a if items entity @s container.* *[custom_data~{sin:"wrath"}|custom_data~{sin:"pride"}|custom_data~{sin:"greed"}|custom_data~{sin:"lust"}|custom_data~{sin:"envy"}|custom_data~{sin:"gluttony"}|custom_data~{sin:"sloth"}|custom_data~{sin:"melancholy"}|custom_data~{sin:"vanity"}|custom_data~{virtue:"humility"}|custom_data~{virtue:"charity"}|custom_data~{virtue:"chastity"}|custom_data~{virtue:"kindness"}|custom_data~{virtue:"temperance"}|custom_data~{virtue:"patience"}|custom_data~{virtue:"diligence"}|custom_data~{charm:"Zephyr"}|custom_data~{charm:"AbyssalPearl"}|custom_data~{charm:"MoltenCore"}|custom_data~{charm:"VoidTalisman"}|custom_data~{charm:"DeepdelverLamp"}|custom_data~{charm:"WayfarersCompass"}|custom_data~{charm:"Enderbrace"}|custom_data~{charm:"AnglersLure"}|custom_data~{charm:"HarvestersSheaf"}|custom_data~{charm:"SlayersTally"}|custom_data~{charm:"WardlightLantern"}|custom_data~{ability:"Pyroclast"}|custom_data~{ability:"Dragoon"}|custom_data~{ability:"Chainwarden"}|custom_data~{ability:"BloodPact"}|custom_data~{ability:"Falconer"}|custom_data~{ability:"Echo"}|custom_data~{ability:"Abyssal"}|custom_data~{ability:"Frostveil"}|custom_data~{ability:"Chronos"}|custom_data~{ability:"Gravity"}|custom_data~{ability:"Warhorn"}|custom_data~{ability:"Eclipse"}|custom_data~{ability:"Lifebloom"}|custom_data~{ability:"Tempest"}|custom_data~{charm:"Berserker"}|custom_data~{charm:"PhoenixPlume"}|custom_data~{charm:"PlunderersCoin"}|custom_data~{charm:"HaresFoot"}|custom_data~{charm:"WatchersLens"}|custom_data~{charm:"Hearthstone"}|custom_data~{charm:"VerdantSprig"}|custom_data~{charm:"MoonlitPendant"}|custom_data~{charm:"PrismMirror"}|custom_data~{charm:"PredatorsFang"}|custom_data~{charm:"MerchantSigil"}|custom_data~{charm:"AlchemistCatalyst"}|custom_data~{charm:"BeastmastersWhistle"}|custom_data~{charm:"ReapersKnuckle"}|custom_data~{charm:"StormcallerCoil"}|custom_data~{charm:"TinkersWhetstone"},!custom_data~{kandy:1b}] run function kandy:migrate/player
+execute as @a if items entity @s weapon.offhand *[custom_data~{sin:"wrath"}|custom_data~{sin:"pride"}|custom_data~{sin:"greed"}|custom_data~{sin:"lust"}|custom_data~{sin:"envy"}|custom_data~{sin:"gluttony"}|custom_data~{sin:"sloth"}|custom_data~{sin:"melancholy"}|custom_data~{sin:"vanity"}|custom_data~{virtue:"humility"}|custom_data~{virtue:"charity"}|custom_data~{virtue:"chastity"}|custom_data~{virtue:"kindness"}|custom_data~{virtue:"temperance"}|custom_data~{virtue:"patience"}|custom_data~{virtue:"diligence"}|custom_data~{charm:"Zephyr"}|custom_data~{charm:"AbyssalPearl"}|custom_data~{charm:"MoltenCore"}|custom_data~{charm:"VoidTalisman"}|custom_data~{charm:"DeepdelverLamp"}|custom_data~{charm:"WayfarersCompass"}|custom_data~{charm:"Enderbrace"}|custom_data~{charm:"AnglersLure"}|custom_data~{charm:"HarvestersSheaf"}|custom_data~{charm:"SlayersTally"}|custom_data~{charm:"WardlightLantern"}|custom_data~{ability:"Pyroclast"}|custom_data~{ability:"Dragoon"}|custom_data~{ability:"Chainwarden"}|custom_data~{ability:"BloodPact"}|custom_data~{ability:"Falconer"}|custom_data~{ability:"Echo"}|custom_data~{ability:"Abyssal"}|custom_data~{ability:"Frostveil"}|custom_data~{ability:"Chronos"}|custom_data~{ability:"Gravity"}|custom_data~{ability:"Warhorn"}|custom_data~{ability:"Eclipse"}|custom_data~{ability:"Lifebloom"}|custom_data~{ability:"Tempest"}|custom_data~{charm:"Berserker"}|custom_data~{charm:"PhoenixPlume"}|custom_data~{charm:"PlunderersCoin"}|custom_data~{charm:"HaresFoot"}|custom_data~{charm:"WatchersLens"}|custom_data~{charm:"Hearthstone"}|custom_data~{charm:"VerdantSprig"}|custom_data~{charm:"MoonlitPendant"}|custom_data~{charm:"PrismMirror"}|custom_data~{charm:"PredatorsFang"}|custom_data~{charm:"MerchantSigil"}|custom_data~{charm:"AlchemistCatalyst"}|custom_data~{charm:"BeastmastersWhistle"}|custom_data~{charm:"ReapersKnuckle"}|custom_data~{charm:"StormcallerCoil"}|custom_data~{charm:"TinkersWhetstone"},!custom_data~{kandy:1b}] run function kandy:migrate/player
 
-
-
-
-
-
-
-
-
-
-
-
-# Players with no custom item at all skip every check
-execute as @a if items entity @s container.* *[custom_data] run function kandy:holders_player
-execute as @a unless items entity @s container.* *[custom_data] if items entity @s weapon.offhand *[custom_data] run function kandy:holders_player
+# Players carrying no pack item (shared kandy:1b key) skip every check
+execute as @a if items entity @s container.* *[custom_data~{kandy:1b}] run function kandy:holders_player
+execute as @a unless items entity @s container.* *[custom_data~{kandy:1b}] if items entity @s weapon.offhand *[custom_data~{kandy:1b}] run function kandy:holders_player
 
 # Creative/spectator players can't be pulled
 tag @a[gamemode=creative] add kandy.immune

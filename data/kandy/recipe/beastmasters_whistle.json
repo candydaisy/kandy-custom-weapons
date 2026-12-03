@@ -145,7 +145,7 @@
           "italic": false
         }
       ],
-      "minecraft:custom_data": "{virtue:\"kindness\",realm:\"virtue\",type:\"charm\",tier:1}"
+      "minecraft:custom_data": "{kandy:1b,virtue:\"kindness\",realm:\"virtue\",type:\"charm\",tier:1}"
     }
   }
 }

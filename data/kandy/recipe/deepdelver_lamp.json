@@ -106,6 +106,7 @@
         }
       ],
       "minecraft:custom_data": {
+        "kandy": true,
         "charm": "DeepdelverLamp",
         "type": "talisman"
       }

@@ -90,7 +90,7 @@
       "minecraft:rarity": "uncommon",
       "minecraft:enchantment_glint_override": true,
       "minecraft:max_stack_size": 1,
-      "minecraft:custom_data": "{sin:\"lust\",type:\"charm\",tier:1}"
+      "minecraft:custom_data": "{kandy:1b,sin:\"lust\",type:\"charm\",tier:1}"
     }
   }
 }

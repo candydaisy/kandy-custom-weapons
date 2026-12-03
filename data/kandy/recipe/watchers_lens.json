@@ -110,6 +110,7 @@
       "minecraft:enchantment_glint_override": true,
       "minecraft:max_stack_size": 1,
       "minecraft:custom_data": {
+        "kandy": true,
         "sin": "envy",
         "type": "charm",
         "tier": 1

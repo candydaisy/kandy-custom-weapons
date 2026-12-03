@@ -1,6 +1,3 @@
-# Pre-revamp blades get the new item data (and with it, right-click) the first time they're held
-execute as @a[tag=kandy.lust.w] if items entity @s weapon.mainhand *[custom_data~{ability:"BloodPact"}] unless items entity @s weapon.mainhand *[custom_data~{sin:"lust"}] run function kandy:sin/lust/weapon/migrate
-
 function kandy:sin/lust/weapon/desire
 function kandy:sin/lust/weapon/effect
 function kandy:sin/lust/weapon/price

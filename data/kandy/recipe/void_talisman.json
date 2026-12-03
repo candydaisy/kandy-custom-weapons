@@ -102,6 +102,7 @@
       "minecraft:max_stack_size": 1,
       "minecraft:repair_cost": 1000,
       "minecraft:custom_data": {
+        "kandy": true,
         "charm": "VoidTalisman",
         "type": "talisman"
       }

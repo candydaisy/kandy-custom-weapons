@@ -101,6 +101,7 @@
         }
       ],
       "minecraft:custom_data": {
+        "kandy": true,
         "charm": "AnglersLure",
         "type": "talisman"
       }

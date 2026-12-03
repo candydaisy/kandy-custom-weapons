@@ -166,7 +166,7 @@
           "slot": "mainhand"
         }
       ],
-      "minecraft:custom_data": "{sin:\"pride\",type:\"weapon\",tier:1}"
+      "minecraft:custom_data": "{kandy:1b,sin:\"pride\",type:\"weapon\",tier:1}"
     }
   }
 }

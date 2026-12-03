@@ -8,7 +8,7 @@ tags: [kandy, improvements]
 
 ## Top priorities
 1. [[Finish the Virtues]]: the next big feature; atonement tags exist but nothing reads them.
-2. [[Per-tick item detection cost]]: checks now run once per player and only for players with a custom item; legacy-key lines still to drop.
+2. [[Per-tick item detection cost]]: checks run once per player, only for players carrying a pack item (`kandy:1b`); legacy-key lines dropped, old items migrated once. Still to measure.
 
 ## Smaller
 - [[README item count is off by one]]

@@ -121,6 +121,7 @@
       "minecraft:unbreakable": {},
       "minecraft:repair_cost": 1000,
       "minecraft:custom_data": {
+        "kandy": true,
         "sin": "sloth",
         "type": "weapon",
         "tier": 1

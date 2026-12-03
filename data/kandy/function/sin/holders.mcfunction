@@ -1,5 +1,4 @@
 # Once per tick: who holds (.w, main hand), carries (.wi, anywhere) each sin weapon, carries (.c) its charm, and has both (.set)
-# Items forged before the sins revamp still count through their old ability/charm keys (as tier 1)
 tag @a remove kandy.atonement.pride
 tag @a remove kandy.atonement.vanity
 tag @a remove kandy.atonement.greed
@@ -48,9 +47,9 @@ tag @a remove kandy.vanity.wi
 tag @a remove kandy.vanity.c
 tag @a remove kandy.vanity.set
 
-# Players with no custom item at all skip every check
-execute as @a if items entity @s container.* *[custom_data] run function kandy:sin/holders_player
-execute as @a unless items entity @s container.* *[custom_data] if items entity @s weapon.offhand *[custom_data] run function kandy:sin/holders_player
+# Players carrying no pack item (shared kandy:1b key) skip every check
+execute as @a if items entity @s container.* *[custom_data~{kandy:1b}] run function kandy:sin/holders_player
+execute as @a unless items entity @s container.* *[custom_data~{kandy:1b}] if items entity @s weapon.offhand *[custom_data~{kandy:1b}] run function kandy:sin/holders_player
 
 # The sins quarrel: carrying charms of two different sins turns every sin charm off
 scoreboard players set @a kandy.n 0
@@ -97,4 +96,3 @@ tag @a[tag=kandy.melancholy.w,tag=kandy.melancholy.c] add kandy.melancholy.set
 tag @a[tag=kandy.vanity.w,tag=kandy.vanity.c] add kandy.vanity.set
 # Crossbows are often held in the offhand, so Greed's set counts either hand
 execute as @a[tag=kandy.greed.c] if items entity @s weapon.* *[custom_data~{sin:"greed",type:"weapon"}] run tag @s add kandy.greed.set
-execute as @a[tag=kandy.greed.c] if items entity @s weapon.* *[custom_data~{ability:"Chainwarden"}] run tag @s add kandy.greed.set

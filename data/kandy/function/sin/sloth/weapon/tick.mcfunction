@@ -1,6 +1,3 @@
-# Pre-revamp shields get the Sloth item data the first time they're held (either hand)
-execute as @a[tag=kandy.sloth.w] if items entity @s weapon.mainhand *[custom_data~{ability:"Abyssal"}] unless items entity @s weapon.mainhand *[custom_data~{sin:"sloth"}] run item modify entity @s weapon.mainhand {type:"minecraft:set_custom_data",tag:'{sin:"sloth",type:"weapon",tier:1,deeds:0}'}
-execute as @a[tag=kandy.sloth.w] if items entity @s weapon.offhand *[custom_data~{ability:"Abyssal"}] unless items entity @s weapon.offhand *[custom_data~{sin:"sloth"}] run item modify entity @s weapon.offhand {type:"minecraft:set_custom_data",tag:'{sin:"sloth",type:"weapon",tier:1,deeds:0}'}
 # The held shield's tier (bulw_t), and Heavy deepening to -15% at tier 3
 execute as @a[tag=kandy.sloth.w] run function kandy:sin/sloth/weapon/tier
 execute as @a[tag=kandy.sloth.w,scores={bulw_t=3},tag=!kandy.bulw_heavy,tag=!kandy.atonement.sloth] run function kandy:sin/sloth/weapon/heavy

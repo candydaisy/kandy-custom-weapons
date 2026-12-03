@@ -1,6 +1,3 @@
-# Pre-virtue staves pick up the Kindness item data the first time they're held
-execute as @a[tag=kandy.kindness.w] if items entity @s weapon.mainhand *[custom_data~{ability:"Lifebloom"}] unless items entity @s weapon.mainhand *[custom_data~{virtue:"kindness"}] run function kandy:virtue/kindness/weapon/stamp {tier:1,slot:"weapon.mainhand"}
-
 scoreboard players add @a[tag=kandy.kindness.wi] lb_scd 0
 # Mending Pulse ready again (kandy.cd.kindness counts down in virtue/tick, right after this)
 execute as @a[scores={kandy.cd.kindness=1},tag=kandy.kindness.wi] at @s run playsound minecraft:block.azalea_leaves.place player @s ~ ~ ~ 1 1.4

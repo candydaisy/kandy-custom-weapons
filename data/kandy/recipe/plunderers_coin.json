@@ -115,7 +115,7 @@
           "italic": false
         }
       ],
-      "minecraft:custom_data": "{sin:\"greed\",type:\"charm\",tier:1}"
+      "minecraft:custom_data": "{kandy:1b,sin:\"greed\",type:\"charm\",tier:1}"
     }
   }
 }

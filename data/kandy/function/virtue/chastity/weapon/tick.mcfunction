@@ -1,6 +1,3 @@
-# Pre-virtue bows pick up the Chastity item data the first time they're held
-execute as @a[tag=kandy.chastity.w] if items entity @s weapon.mainhand *[custom_data~{ability:"Eclipse"}] unless items entity @s weapon.mainhand *[custom_data~{virtue:"chastity"}] run function kandy:virtue/chastity/weapon/stamp {tier:1,slot:"weapon.mainhand"}
-
 scoreboard players add @a ecl_warp 0
 # Singularity ready again (kandy.cd.chastity counts down in virtue/tick, right after this)
 execute as @a[scores={kandy.cd.chastity=1},tag=kandy.chastity.wi] at @s run playsound minecraft:block.respawn_anchor.charge player @s ~ ~ ~ 0.5 1.6

@@ -24,9 +24,9 @@ Per sin, tags `kandy.<sin>.w` (main hand), `.wi` (carried), `.c` (charm carried)
 - **Greed**: the set bonus counts the arbalest in either hand (crossbows are often offhand).
 - `.t3` tags for Greed and Melancholy: carrying a tier 3 weapon deepens the charm's curse.
 
-Each check is done twice: the new `sin:"<sin>",type:"weapon"` key and the pre-revamp `ability:"..."` key, so old items keep working as tier 1.
+Each check uses the `sin:"<sin>",type:"weapon"` (or `"charm"`) key. Pre-revamp items with only an `ability:"..."`/`charm:"..."` key are migrated to it once, as tier 1, by `migrate/slot` (see [[Item Detection]]).
 
-The checks live in `sin/holders_player`, run once per player who carries any item with `custom_data`.
+The checks live in `sin/holders_player`, run once per player who carries a pack item (`custom_data~{kandy:1b}`).
 
 Then it runs the quarrel and atonement: see [[Quarrel and Atonement]].
 

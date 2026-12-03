@@ -1,6 +1,3 @@
-# Pre-virtue maces pick up the Humility item data the first time they're held
-execute as @a[tag=kandy.humility.w] if items entity @s weapon.mainhand *[custom_data~{ability:"Gravity"}] unless items entity @s weapon.mainhand *[custom_data~{virtue:"humility"}] run function kandy:virtue/humility/weapon/stamp {tier:1,slot:"weapon.mainhand"}
-
 # Slams queued by hits land
 execute as @e[tag=kandy.grav_slam] at @s run function kandy:virtue/humility/weapon/slam
 

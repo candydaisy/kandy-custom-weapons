@@ -21,7 +21,7 @@ The two entry points. Everything else runs because one of these calls it.
 5. Removes attribute modifiers left by older pack versions (`blood_dmg`, `momentum`, Predator's Fang's `fang_gaunt`, Reaper's Knuckle's `reapers_soul`).
 
 **Tick** (every game tick, 20/s), in this order:
-1. `kandy:holders`: [[Item Detection]] for trinkets.
+1. `kandy:holders`: [[Item Detection]] for trinkets. It first migrates any carried pack item that lacks the shared `kandy:1b` key (`migrate/player`), so the sin and virtue holders that run later see migrated items in the same tick.
 2. `util/assign_pid`: every player gets a stable id (`ecl_pid`) that vortexes, tethers and marks use.
 3. `team/tick`: [[Teams]] trigger handling.
 4. `virtue/holders` **before** `sin/tick`, so the sins can see virtue charms for atonement ([[Quarrel and Atonement]]).

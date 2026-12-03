@@ -90,7 +90,7 @@
           "italic": false
         }
       ],
-      "minecraft:custom_data": "{virtue:\"humility\",realm:\"virtue\",type:\"charm\",tier:1}"
+      "minecraft:custom_data": "{kandy:1b,virtue:\"humility\",realm:\"virtue\",type:\"charm\",tier:1}"
     }
   }
 }

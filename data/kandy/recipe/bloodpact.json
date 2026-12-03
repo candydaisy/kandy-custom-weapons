@@ -135,7 +135,7 @@
       "minecraft:enchantment_glint_override": true,
       "minecraft:unbreakable": {},
       "minecraft:repair_cost": 1000,
-      "minecraft:custom_data": "{sin:\"lust\",type:\"weapon\",tier:1}",
+      "minecraft:custom_data": "{kandy:1b,sin:\"lust\",type:\"weapon\",tier:1}",
       "minecraft:attribute_modifiers": [
         {
           "type": "minecraft:attack_damage",

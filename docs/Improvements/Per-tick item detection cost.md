@@ -24,9 +24,12 @@ At 20 ticks/s that's ~4,100 inventory scans per player per second, before any it
 Measure before and after with `/tick query` or `/perf`.
 
 ## Done so far (2026-12-03)
-Fixes 1 and 2. `holders`, `sin/holders` and `virtue/holders` each run `execute as @a ... run function <file>_player` once, and the 174 item checks live in `holders_player`, `sin/holders_player` and `virtue/holders_player` as plain `execute if items entity @s ...` lines. The call only happens if the player has *any* item with `custom_data` in `container.*` or the offhand, so a player carrying only vanilla items costs two cheap checks per file instead of every scan.
+Fixes 1 to 4. `holders`, `sin/holders` and `virtue/holders` each run `execute as @a ... run function <file>_player` once, and the item checks live in `holders_player`, `sin/holders_player` and `virtue/holders_player` as plain `execute if items entity @s ...` lines.
 
-Still to do: fix 3 (drop the legacy `ability:`/`charm:` lines once old items have been migrated), fix 4 (a pack-only pre-check key), and measure with `/tick query` or `/perf`.
+- **Fix 4:** every give function, recipe result and `set_custom_data` modifier (retier, stamp, deeds) adds `kandy:1b`. The `_player` call only happens if the player carries `*[custom_data~{kandy:1b}]` in `container.*` or the offhand, so other data packs' items no longer trigger the scan.
+- **Fix 3:** the 74 legacy `ability:`/`charm:` lines are gone (174 → 100 checks), along with the per-weapon "first time held" migrations in the weapon `tick` files. Instead, `holders` runs two gate checks per player for pack items without `kandy:1b`. A player who has one runs `migrate/player` → `migrate/slot` on all 37 slots, which converts old keys to sin/virtue data as tier 1 and adds `kandy:1b`. After that the gate never matches again for that item.
+
+Still to do: measure with `/tick query` or `/perf`. Old items in chests are migrated only when someone picks them up, so the gate lines (`holders`, lines 16 and 17) should stay. Legacy `ability:` checks in advancements and in the Greed, Envy, Chastity and Diligence hit/arrow functions still match migrated items, which keep their old key. They are harmless and can be dropped later.
 
 Related: [[Sin Core]] · [[Virtue Core]] · [[Load and Tick]]
 

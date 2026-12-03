@@ -32,12 +32,12 @@ See [[Main Flow.canvas]].
 | Functions | 754 `.mcfunction` files; `sin/` is 299+ files / 3,337+ lines, `virtue/` is 217 files / 2,275 lines |
 | Recipes | 82 (Cores + forges), 37 recipe-unlock advancements |
 | `give_all` | 37 items (hidden sins excluded) |
-| Item checks per tick | 174 `if items` lines in `*holders_player`, run only for players carrying a custom item |
+| Item checks per tick | 100 `if items` lines in `*holders_player`, run only for players carrying a pack item (`kandy:1b`) |
 
 ## What works well
 - **One shared sin core.** Cooldowns, tiers, deeds and actives all go through `sin/active`, `sin/tier`, `sin/deed`; each sin only writes its own mechanics. The virtues copy the same shape.
 - **Progress lives on the item**, so a tier 3 weapon can be traded or stored.
-- **Backwards compatible.** Pre-revamp items still work through their old `ability:`/`charm:` keys and pick up new data when held.
+- **Backwards compatible.** Pre-revamp items (old `ability:`/`charm:` keys) and items made before the shared `kandy:1b` key are migrated once, the first tick a player carries them (`migrate/player`).
 - **26.3-aware.** Works around `SelectedItem` no longer being saved ([[Hit Detection]]), revokes stuck advancements and clears stale storage on load.
 - **Careful docs in code:** almost every function opens with a comment saying when it runs and why.
 

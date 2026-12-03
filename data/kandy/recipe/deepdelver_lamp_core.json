@@ -33,6 +33,7 @@
       "minecraft:enchantment_glint_override": true,
       "minecraft:max_stack_size": 1,
       "minecraft:custom_data": {
+        "kandy": true,
         "kandy_core": "DeepdelverLamp"
       }
     }

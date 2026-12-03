@@ -14,7 +14,7 @@ tags: [kandy, system]
 Sin weapons grow stronger by indulging their sin. Progress is stored **on the item** (`custom_data.tier`, `custom_data.deeds`), so it travels with the weapon, not the player.
 
 ## `sin/tier`
-Sets `kandy.wt` to the tier of the sin weapon in the main hand, else the offhand. Pre-revamp items count as tier 1. Virtue weapons (`realm:"virtue"`) are skipped.
+Sets `kandy.wt` to the tier of the sin weapon in the main hand, else the offhand. Pre-revamp items are migrated to tier 1 the first tick they are carried ([[Item Detection]]). Virtue weapons (`realm:"virtue"`) are skipped.
 
 ## `sin/deed {sin, need, what, name, color}`
 1. Picks the slot: main hand, or offhand when that's where this sin's weapon is (shields, crossbows).

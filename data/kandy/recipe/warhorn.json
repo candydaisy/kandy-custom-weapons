@@ -140,7 +140,7 @@
         "seconds": 2.0,
         "cooldown_group": "kandy:warhorn"
       },
-      "minecraft:custom_data": "{virtue:\"charity\",realm:\"virtue\",type:\"weapon\",tier:1,deeds:0}"
+      "minecraft:custom_data": "{kandy:1b,virtue:\"charity\",realm:\"virtue\",type:\"weapon\",tier:1,deeds:0}"
     }
   }
 }

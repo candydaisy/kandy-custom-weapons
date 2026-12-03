@@ -14,11 +14,11 @@ tags: [kandy, system]
 The Seven Heavenly Virtues mirror the sins: power with a **discipline** instead of a drawback. The core is a copy of the [[Sin Core]] shape, and each virtue keeps its mechanics in `virtue/<virtue>/weapon/` and `virtue/<virtue>/charm/`.
 
 - **setup:** `kandy.cd.<virtue>`, `kandy.cdmax.<virtue>`, `kandy.ccd.<virtue>`, `kandy.ccdmax.<virtue>` for all seven, `kandy.vt` (tier), `kandy.vdeed` (deeds), `kandy.vgift` (ticks left on a buff a virtue gave), then each virtue's own setup.
-- **holders:** tags `kandy.<virtue>.w / .wi / .c / .set`. The checks live in `virtue/holders_player`, run only for players carrying a custom item. Runs *before* `sin/tick` so [[Quarrel and Atonement]] can read `.c`. Virtues don't quarrel.
+- **holders:** tags `kandy.<virtue>.w / .wi / .c / .set`. The checks live in `virtue/holders_player`, run only for players carrying a pack item (`kandy:1b`). Runs *before* `sin/tick` so [[Quarrel and Atonement]] can read `.c`. Virtues don't quarrel.
 - **tick:** counts cooldowns and `kandy.vgift` down and runs every virtue's weapon and charm tick.
 - **tier / deed / active:** same as the sin versions, keyed on `realm:"virtue"`. `deed` reuses `sin/set_deeds` and calls `virtue/<v>/weapon/retier`, which calls the generated `stamp` (item data + lore). `active` refuses players tagged `kandy.sealed` (inside a Repelling Singularity); `sin/active` does too.
 - **Disciplines never block a virtue's gift:** abilities that grant Strength, Speed or Absorption set `kandy.vgift`, and the Humble Stone, Catalyst and Rosary let those through.
-- **Migration:** old items keep their `ability`/`charm` keys and count as tier 1; weapons get `stamp {tier:1}` the first time they're held.
+- **Migration:** old items with only `ability`/`charm` keys are migrated once by `migrate/slot` when a player carries them: weapons get `stamp {tier:1}`, charms get their virtue data as tier 1 (see [[Item Detection]]).
 
 ## The seven
 

@@ -152,7 +152,7 @@
         "can_sprint": false,
         "speed_multiplier": 0.2
       },
-      "minecraft:custom_data": "{virtue:\"kindness\",realm:\"virtue\",type:\"weapon\",tier:1,deeds:0}"
+      "minecraft:custom_data": "{kandy:1b,virtue:\"kindness\",realm:\"virtue\",type:\"weapon\",tier:1,deeds:0}"
     }
   }
 }

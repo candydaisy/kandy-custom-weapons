@@ -116,6 +116,7 @@
         }
       ],
       "minecraft:custom_data": {
+        "kandy": true,
         "sin": "melancholy",
         "type": "charm",
         "tier": 1

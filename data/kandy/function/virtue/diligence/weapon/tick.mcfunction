@@ -1,6 +1,3 @@
-# Pre-virtue pikes pick up the Diligence item data the first time they're held
-execute as @a[tag=kandy.diligence.w] if items entity @s weapon.mainhand *[custom_data~{ability:"Tempest"}] unless items entity @s weapon.mainhand *[custom_data~{virtue:"diligence"}] run function kandy:virtue/diligence/weapon/stamp {tier:1,slot:"weapon.mainhand"}
-
 scoreboard players add @a[tag=kandy.diligence.w] tem_scd 0
 # In a fight: 5s after your last hit (for Gale Surge deeds)
 scoreboard players remove @a[scores={tem_cmb=1..}] tem_cmb 1

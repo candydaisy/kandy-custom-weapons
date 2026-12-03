@@ -1,5 +1,4 @@
 # Once per tick, before sin/tick: who holds (.w, main hand), carries (.wi, anywhere) each virtue weapon, carries (.c) its charm, and has both (.set)
-# Items forged before the virtues still count through their old ability/charm keys (as tier 1)
 tag @a remove kandy.humility.w
 tag @a remove kandy.humility.wi
 tag @a remove kandy.humility.c
@@ -29,9 +28,9 @@ tag @a remove kandy.diligence.wi
 tag @a remove kandy.diligence.c
 tag @a remove kandy.diligence.set
 
-# Players with no custom item at all skip every check
-execute as @a if items entity @s container.* *[custom_data] run function kandy:virtue/holders_player
-execute as @a unless items entity @s container.* *[custom_data] if items entity @s weapon.offhand *[custom_data] run function kandy:virtue/holders_player
+# Players carrying no pack item (shared kandy:1b key) skip every check
+execute as @a if items entity @s container.* *[custom_data~{kandy:1b}] run function kandy:virtue/holders_player
+execute as @a unless items entity @s container.* *[custom_data~{kandy:1b}] if items entity @s weapon.offhand *[custom_data~{kandy:1b}] run function kandy:virtue/holders_player
 
 # Virtues live in harmony: any number of virtue charms work together
 tag @a[tag=kandy.humility.w,tag=kandy.humility.c] add kandy.humility.set

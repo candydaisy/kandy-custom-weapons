@@ -96,6 +96,7 @@
         }
       ],
       "minecraft:custom_data": {
+        "kandy": true,
         "sin": "vanity",
         "type": "charm",
         "tier": 1

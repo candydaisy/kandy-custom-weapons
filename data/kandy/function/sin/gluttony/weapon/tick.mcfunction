@@ -1,5 +1,3 @@
-# Pre-revamp daggers get the new item data (and with it, right-click) the first time they're held
-execute as @a[tag=kandy.gluttony.w] if items entity @s weapon.mainhand *[custom_data~{ability:"Echo"}] unless items entity @s weapon.mainhand *[custom_data~{sin:"gluttony"}] run function kandy:sin/gluttony/weapon/migrate
 # Devour ready again (kandy.cd.gluttony counts down in sin/tick, right after this)
 execute as @a[scores={kandy.cd.gluttony=1},tag=kandy.gluttony.wi] at @s run playsound minecraft:entity.generic.eat player @s ~ ~ ~ 0.6 1.4
 
