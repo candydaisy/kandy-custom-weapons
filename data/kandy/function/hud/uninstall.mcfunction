@@ -8,3 +8,4 @@ scoreboard objectives remove hud_made
 scoreboard objectives remove hud_v
 data remove storage kandy:hud id
 data remove storage kandy:hud rid
+data remove storage kandy:hud bar

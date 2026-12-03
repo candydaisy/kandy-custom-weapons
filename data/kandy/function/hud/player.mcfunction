@@ -1,34 +1,34 @@
 execute store result storage kandy:hud id int 1 run scoreboard players get @s hud_id
-function kandy:hud/w/desire with storage kandy:hud
-function kandy:hud/w/lingering_soul with storage kandy:hud
-function kandy:hud/w/bloodpact with storage kandy:hud
-function kandy:hud/w/worldbreaker with storage kandy:hud
-function kandy:hud/w/pyroclast with storage kandy:hud
-function kandy:hud/w/tempest with storage kandy:hud
-function kandy:hud/w/frostveil with storage kandy:hud
-function kandy:hud/w/eclipse with storage kandy:hud
-function kandy:hud/w/chronos with storage kandy:hud
-function kandy:hud/w/abyssal with storage kandy:hud
-function kandy:hud/w/zephyr with storage kandy:hud
-function kandy:hud/w/berserker with storage kandy:hud
-function kandy:hud/w/abyssal_pearl with storage kandy:hud
-function kandy:hud/w/void_talisman with storage kandy:hud
-function kandy:hud/w/alchemist with storage kandy:hud
-function kandy:hud/w/deepdelver_lamp with storage kandy:hud
-function kandy:hud/w/enderbrace with storage kandy:hud
-function kandy:hud/w/hares_foot with storage kandy:hud
-function kandy:hud/w/merchant_sigil with storage kandy:hud
-function kandy:hud/w/phoenix_plume with storage kandy:hud
-function kandy:hud/w/prism_mirror with storage kandy:hud
-function kandy:hud/w/reapers_knuckle with storage kandy:hud
-function kandy:hud/w/stormcaller_coil with storage kandy:hud
-function kandy:hud/w/tinkers_whetstone with storage kandy:hud
-function kandy:hud/w/watchers_lens with storage kandy:hud
-function kandy:hud/w/wayfarers_compass with storage kandy:hud
-function kandy:hud/w/beastmasters_whistle with storage kandy:hud
-function kandy:hud/w/slayers_tally with storage kandy:hud
-function kandy:hud/w/chainwarden with storage kandy:hud
-function kandy:hud/w/falconer with storage kandy:hud
-function kandy:hud/w/lifebloom with storage kandy:hud
-function kandy:hud/w/warhorn with storage kandy:hud
-function kandy:hud/w/dragoon with storage kandy:hud
+function kandy:hud/w/desire
+function kandy:hud/w/lingering_soul
+function kandy:hud/w/bloodpact
+function kandy:hud/w/worldbreaker
+function kandy:hud/w/pyroclast
+function kandy:hud/w/tempest
+function kandy:hud/w/frostveil
+function kandy:hud/w/eclipse
+function kandy:hud/w/chronos
+function kandy:hud/w/abyssal
+function kandy:hud/w/zephyr
+function kandy:hud/w/berserker
+function kandy:hud/w/abyssal_pearl
+function kandy:hud/w/void_talisman
+function kandy:hud/w/alchemist
+function kandy:hud/w/deepdelver_lamp
+function kandy:hud/w/enderbrace
+function kandy:hud/w/hares_foot
+function kandy:hud/w/merchant_sigil
+function kandy:hud/w/phoenix_plume
+function kandy:hud/w/prism_mirror
+function kandy:hud/w/reapers_knuckle
+function kandy:hud/w/stormcaller_coil
+function kandy:hud/w/tinkers_whetstone
+function kandy:hud/w/watchers_lens
+function kandy:hud/w/wayfarers_compass
+function kandy:hud/w/beastmasters_whistle
+function kandy:hud/w/slayers_tally
+function kandy:hud/w/chainwarden
+function kandy:hud/w/falconer
+function kandy:hud/w/lifebloom
+function kandy:hud/w/warhorn
+function kandy:hud/w/dragoon

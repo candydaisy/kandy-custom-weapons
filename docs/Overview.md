@@ -42,7 +42,7 @@ See [[Main Flow.canvas]].
 - **Careful docs in code:** almost every function opens with a comment saying when it runs and why.
 
 ## Where it falls short
-- Per-tick cost grows with every item: [[Per-tick item detection cost]], [[HUD hides bars every tick]].
+- Per-tick cost grows with every item: [[Per-tick item detection cost]] ([[HUD hides bars every tick]] is fixed).
 - The virtues are built but untested in-game; several mechanics are vanilla-limited approximations ([[Virtue Core]]).
 - Full list: [[Improvements]].
 
