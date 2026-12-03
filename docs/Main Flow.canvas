@@ -1,152 +1,23 @@
 {
-	"nodes": [
-		{
-			"id": "b5bd1d50f9d1c957",
-			"type": "text",
-			"text": "**5. Carry or hold it**\n[[Item Detection]] tags you every tick; the item's tick runs its passives. [[HUD Boss Bars]] show cooldowns.",
-			"x": 380,
-			"y": 240,
-			"width": 340,
-			"height": 140
-		},
-		{
-			"id": "f8431d40b9bb8a85",
-			"type": "text",
-			"text": "**1. Install**\nDrop the pack in `datapacks/`, `/reload`. [[Load and Tick]] sets up every scoreboard and prints the menu link.",
-			"x": -170,
-			"y": -80,
-			"width": 340,
-			"height": 160
-		},
-		{
-			"id": "ffaba2e1485d67da",
-			"type": "text",
-			"text": "**3. Craft the Core**\nCrafting table: 1 center + 4 sides + 4 corners.",
-			"x": 840,
-			"y": -40,
-			"width": 340,
-			"height": 160
-		},
-		{
-			"id": "cd5dd82443845cab",
-			"type": "text",
-			"text": "**6. Pick a sin**\nSin weapon in hand + its charm carried = set bonus. Two sins' charms quarrel. [[Quarrel and Atonement]]",
-			"x": 1010,
-			"y": 240,
-			"width": 340,
-			"height": 160
-		},
-		{
-			"id": "158b3b63b294fa0c",
-			"type": "text",
-			"text": "**4. Forge at a smithing table**\nCore (template) + plain weapon (base) + extra item. Enchant first: forged items can't use an anvil.",
-			"x": -200,
-			"y": 160,
-			"width": 340,
-			"height": 160
-		},
-		{
-			"id": "2aa9b10c822dccc3",
-			"type": "text",
-			"text": "**2. Find a key material**\nPicking up e.g. an Echo Shard grants a recipe advancement that unlocks a Core recipe. [[Crafting and Cores]]",
-			"x": 340,
-			"y": -140,
-			"width": 340,
-			"height": 160
-		},
-		{
-			"id": "14cd67346594a9c4",
-			"type": "text",
-			"text": "**9. Virtues**\nPair a virtue weapon and charm, or carry a virtue charm beside its sin to atone that sin's drawback. [[Virtue Core]]",
-			"x": 980,
-			"y": 560,
-			"width": 340,
-			"height": 160,
-			"color": "6"
-		},
-		{
-			"id": "fb42471a9833666a",
-			"type": "text",
-			"text": "**8. Hidden sins**\nMelancholy (song 11 in the snow) and Vanity (10 kills untouched) unlock two more. [[Hidden Sin Unlocks]]",
-			"x": 480,
-			"y": 600,
-			"width": 340,
-			"height": 160
-		},
-		{
-			"id": "f70177c75c44e3f1",
-			"type": "text",
-			"text": "**7. Indulge it**\nDeeds (Overdrives, Reels, Parries...) raise the weapon to tier 2, then 3: stronger, with a harsher drawback. [[Tiers and Deeds]]",
-			"x": -60,
-			"y": 480,
-			"width": 340,
-			"height": 160
-		}
+	"nodes":[
+		{"id":"b5bd1d50f9d1c957","type":"text","text":"**5. Carry or hold it**\n[[Item Detection]] tags you every tick; the item's tick runs its passives. [[HUD Boss Bars]] show cooldowns.","x":380,"y":240,"width":340,"height":140},
+		{"id":"f8431d40b9bb8a85","type":"text","text":"**1. Install**\nDrop the pack in `datapacks/`, `/reload`. [[Load and Tick]] sets up every scoreboard and prints the menu link.","x":-170,"y":-80,"width":340,"height":160},
+		{"id":"ffaba2e1485d67da","type":"text","text":"**3. Craft the Core**\nCrafting table: 1 center + 4 sides + 4 corners.","x":840,"y":-40,"width":340,"height":160},
+		{"id":"cd5dd82443845cab","type":"text","text":"**6. Pick a sin**\nSin weapon in hand + its charm carried = set bonus. Two sins' charms quarrel. [[Quarrel and Atonement]]","x":1010,"y":240,"width":340,"height":160},
+		{"id":"158b3b63b294fa0c","type":"text","text":"**4. Forge at a smithing table**\nCore (template) + plain weapon (base) + extra item. Enchant first: forged items can't use an anvil.","x":-200,"y":160,"width":340,"height":160},
+		{"id":"2aa9b10c822dccc3","type":"text","text":"**2. Find a key material**\nPicking up e.g. an Echo Shard grants a recipe advancement that unlocks a Core recipe. [[Crafting and Cores]]","x":340,"y":-140,"width":340,"height":160},
+		{"id":"14cd67346594a9c4","type":"text","text":"**9. Virtues**\nPair a virtue weapon and charm, or carry a virtue charm beside its sin to atone that sin's drawback. [[Virtue Core]]","x":980,"y":560,"width":340,"height":160,"color":"6"},
+		{"id":"fb42471a9833666a","type":"text","text":"**8. Hidden sins**\nMelancholy (song 11 in the snow) and Vanity (10 kills untouched) unlock two more. [[Hidden Sin Unlocks]]","x":480,"y":600,"width":340,"height":160},
+		{"id":"f70177c75c44e3f1","type":"text","text":"**7. Indulge it**\nDeeds (Overdrives, Reels, Parries...) raise the weapon to tier 2, then 3: stronger, with a harsher drawback. [[Tiers and Deeds]]","x":-60,"y":480,"width":340,"height":160}
 	],
-	"edges": [
-		{
-			"id": "95826cb77cc44fbf",
-			"fromNode": "f8431d40b9bb8a85",
-			"fromSide": "right",
-			"toNode": "2aa9b10c822dccc3",
-			"toSide": "left",
-			"label": "then"
-		},
-		{
-			"id": "25520b50aa34928f",
-			"fromNode": "2aa9b10c822dccc3",
-			"fromSide": "right",
-			"toNode": "ffaba2e1485d67da",
-			"toSide": "left",
-			"label": "then"
-		},
-		{
-			"id": "d9ebc5796b38143b",
-			"fromNode": "ffaba2e1485d67da",
-			"fromSide": "left",
-			"toNode": "158b3b63b294fa0c",
-			"toSide": "right",
-			"label": "then"
-		},
-		{
-			"id": "76a05c237f5f0240",
-			"fromNode": "158b3b63b294fa0c",
-			"fromSide": "right",
-			"toNode": "b5bd1d50f9d1c957",
-			"toSide": "left",
-			"label": "then"
-		},
-		{
-			"id": "1a358469875a5602",
-			"fromNode": "b5bd1d50f9d1c957",
-			"fromSide": "right",
-			"toNode": "cd5dd82443845cab",
-			"toSide": "left",
-			"label": "then"
-		},
-		{
-			"id": "f38ba5729e971d6a",
-			"fromNode": "cd5dd82443845cab",
-			"fromSide": "left",
-			"toNode": "f70177c75c44e3f1",
-			"toSide": "right",
-			"label": "then"
-		},
-		{
-			"id": "9253cf1039711af1",
-			"fromNode": "f70177c75c44e3f1",
-			"fromSide": "right",
-			"toNode": "fb42471a9833666a",
-			"toSide": "left",
-			"label": "then"
-		},
-		{
-			"id": "95188e3eb45d420a",
-			"fromNode": "fb42471a9833666a",
-			"fromSide": "right",
-			"toNode": "14cd67346594a9c4",
-			"toSide": "left",
-			"label": "then"
-		}
+	"edges":[
+		{"id":"95826cb77cc44fbf","fromNode":"f8431d40b9bb8a85","fromSide":"right","toNode":"2aa9b10c822dccc3","toSide":"left","label":"then"},
+		{"id":"25520b50aa34928f","fromNode":"2aa9b10c822dccc3","fromSide":"right","toNode":"ffaba2e1485d67da","toSide":"left","label":"then"},
+		{"id":"d9ebc5796b38143b","fromNode":"ffaba2e1485d67da","fromSide":"left","toNode":"158b3b63b294fa0c","toSide":"right","label":"then"},
+		{"id":"76a05c237f5f0240","fromNode":"158b3b63b294fa0c","fromSide":"right","toNode":"b5bd1d50f9d1c957","toSide":"left","label":"then"},
+		{"id":"1a358469875a5602","fromNode":"b5bd1d50f9d1c957","fromSide":"right","toNode":"cd5dd82443845cab","toSide":"left","label":"then"},
+		{"id":"f38ba5729e971d6a","fromNode":"cd5dd82443845cab","fromSide":"left","toNode":"f70177c75c44e3f1","toSide":"right","label":"then"},
+		{"id":"9253cf1039711af1","fromNode":"f70177c75c44e3f1","fromSide":"right","toNode":"fb42471a9833666a","toSide":"left","label":"then"},
+		{"id":"95188e3eb45d420a","fromNode":"fb42471a9833666a","fromSide":"right","toNode":"14cd67346594a9c4","toSide":"left","label":"then"}
 	]
 }

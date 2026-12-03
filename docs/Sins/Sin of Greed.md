@@ -4,9 +4,11 @@ sin: Greed
 hidden: false
 weapon: "[[Chainwarden Arbalest]]"
 charm: "[[Plunderer's Coin]]"
-source_path: "data/kandy/function/sin/greed"
+source_path: data/kandy/function/sin/greed
 lines: 365
-tags: [kandy, sin]
+tags:
+  - kandy
+  - sin
 ---
 
 # Sin of Greed

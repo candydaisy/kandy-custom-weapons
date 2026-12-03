@@ -1,11 +1,11 @@
 filters:
   and:
-    - 'type == "design"'
+    - type == "design"
 views:
   - type: table
     name: Designs
     groupBy:
-      property: note.status
+      property: status
       direction: ASC
     order:
       - file.name
@@ -18,7 +18,7 @@ views:
     name: Virtue candidates
     filters:
       and:
-        - 'virtue_planned != ""'
+        - virtue_planned != ""
     order:
       - file.name
       - item
