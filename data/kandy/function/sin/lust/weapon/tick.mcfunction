@@ -1,3 +1,6 @@
+# Embrace knockback fires once, on the player update after it was set
+scoreboard players set @a[scores={lust_kb=1..}] lust_kb 0
+
 function kandy:sin/lust/weapon/desire
 function kandy:sin/lust/weapon/effect
 function kandy:sin/lust/weapon/price

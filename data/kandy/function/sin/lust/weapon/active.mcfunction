@@ -13,6 +13,10 @@ execute unless entity @e[tag=kandy.lust_target] run return run function kandy:si
 # Fever (Hare's Foot carried): an Embrace made at full Desire starts no cooldown
 execute unless entity @s[tag=kandy.lust.set,scores={sprint=1000..}] run scoreboard players set @s kandy.cd.lust 240
 execute unless entity @s[tag=kandy.lust.set,scores={sprint=1000..}] run scoreboard players set @s kandy.cdmax.lust 240
+# Knockback strength from the Desire you had: 1 / 2 / 3 at 500 / 750 / 1000
+scoreboard players set #kb lust_tmp 1
+execute if score @s sprint matches 750.. run scoreboard players set #kb lust_tmp 2
+execute if score @s sprint matches 1000.. run scoreboard players set #kb lust_tmp 3
 scoreboard players remove @s sprint 500
 
 playsound minecraft:entity.player.breath player @a[distance=..16] ~ ~ ~ 1 1.4

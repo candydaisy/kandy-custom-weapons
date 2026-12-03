@@ -7,3 +7,7 @@ scoreboard objectives add lust_use dummy
 scoreboard objectives add lust_held dummy
 scoreboard objectives add lust_tmp dummy
 scoreboard objectives add lust_prev dummy
+# Running is judged by speed: centimetres walked this tick count too when you're fast enough
+scoreboard objectives add lust_walk minecraft.custom:minecraft.walk_one_cm
+scoreboard objectives add lust_grace dummy
+scoreboard objectives add lust_kb dummy

@@ -5,20 +5,20 @@ hidden: false
 weapon: "[[Blood Pact Blade]]"
 charm: "[[Hare's Foot]]"
 source_path: "data/kandy/function/sin/lust"
-lines: 195
+lines: 239
 tags: [kandy, sin]
 ---
 
 # Sin of Lust
 
-`data/kandy/function/sin/lust/` · weapon 23 functions / 147 lines · charm 10 functions / 48 lines
+`data/kandy/function/sin/lust/` · weapon 25 functions / 191 lines · charm 10 functions / 48 lines
 
 Weapon: [[Blood Pact Blade]] · Charm: [[Hare's Foot]]
 
 ## Mechanics
 
-- **Desire** (Swiftwind's old Momentum): sprinting builds it, 0–1000. With the blade in hand: +1 reach at 500, Speed I at 1000. Taking a hit cools it by 250.
-- **Embrace** (right-click the blade): lunge at the creature you're looking at, up to 6 blocks, for 500 Desire; landing it deals 4 damage. 12s cooldown.
+- **Desire** (Swiftwind's old Momentum): running builds it, 0–1000, and it drains 11 a tick. "Running" is your speed, not the sprint flag: while the blade is carried, walked distance counts too when you move 25+ cm a tick (a sprint is ~28, a walk ~21.6). For 0.5s after a charged hit Desire doesn't drain and any movement counts, so a sprint-hit no longer breaks the chase. With the blade in hand: +1 reach at 500, Speed I at 1000. Taking a hit cools it by 250.
+- **Embrace** (right-click the blade): lunge at the creature you're looking at, up to 6 blocks, for 500 Desire; landing it deals 4 damage and throws everything within a few blocks of you (players too) with the hidden `kandy:lust_embrace` enchantment's explosion: no damage, no blocks touched, you aren't pushed. Strength steps up with the Desire you had: knockback ×2 / ×3 / ×4 at 500 / 750 / 1000. 12s cooldown.
 - **Obsession:** the bleed at 2 hearts or less, with charged hits healing 2 hearts only while you bleed.
 - **Bared** (Hare's Foot): its -2 armor.
 - **Fever** (set bonus): Hare's Foot's sprint-jump burst also gives 250 Desire, and an Embrace made at full Desire starts no cooldown.

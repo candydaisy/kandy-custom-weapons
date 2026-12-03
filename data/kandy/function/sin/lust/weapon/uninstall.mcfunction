@@ -7,3 +7,6 @@ scoreboard objectives remove lust_use
 scoreboard objectives remove lust_held
 scoreboard objectives remove lust_tmp
 scoreboard objectives remove lust_prev
+scoreboard objectives remove lust_walk
+scoreboard objectives remove lust_grace
+scoreboard objectives remove lust_kb
