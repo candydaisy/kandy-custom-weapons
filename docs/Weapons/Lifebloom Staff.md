@@ -34,6 +34,7 @@ T2 after 100 hearts healed: 10-block Pulse, more healing. T3 after 10 lives shie
 - Detected each tick by [[Virtue Core]] (`virtue/holders.mcfunction`); the set, atonement and tempering tax are listed there and in [[Quarrel and Atonement]].
 - Recharging skills show on the [[HUD Boss Bars]].
 - Crafted through [[Crafting and Cores]].
+- Right-click is caught by the `virtue/kindness/using` advancement, which needs the staff's `consumable` component (a golden hoe has no use action of its own). Healer's Oath needs a charged hit of 3.4+, from the +3 attack modifier. `recipe/lifebloom.json` and `give_tier` must both carry these, or the staff goes dead.
 
 ---
 Back to [[Home]] · [[Weapons.base]] · [[Virtue Core]]
