@@ -9,5 +9,4 @@ execute at @e[tag=kandy.cw_new] run playsound minecraft:block.chain.place player
 tag @e[tag=kandy.cw_new] remove kandy.cw_new
 scoreboard players set @s cw_tt 80
 execute if score @s kandy.wt matches 2.. run scoreboard players set @s cw_tt 120
-scoreboard players set @s cw_reel 0
 attribute @s minecraft:movement_speed modifier add kandy:chainwarden_drag -0.15 add_multiplied_total

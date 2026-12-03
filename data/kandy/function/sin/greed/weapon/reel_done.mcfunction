@@ -1,4 +1,4 @@
-effect give @e[tag=kandy.cw_mine,type=!#kandy:heavy] minecraft:slowness 1 1
+effect give @e[tag=kandy.cw_yanked] minecraft:slowness 1 1
 # Compound Interest (Plunderer's Coin carried): a reeled player pays one more level
 tag @s add kandy.cw_thief
 execute if entity @s[tag=kandy.greed.set] as @e[tag=kandy.cw_mine,type=player] run function kandy:sin/greed/weapon/pilfer

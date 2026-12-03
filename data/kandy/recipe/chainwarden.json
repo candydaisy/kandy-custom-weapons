@@ -126,12 +126,12 @@
           "italic": false
         },
         {
-          "text": "Sneak while Tethered: Reel. Light targets fly to you; heavy ones pull you in.",
+          "text": "Sneak while Tethered: Reel. Weaker creatures are yanked to you; otherwise you fly at them.",
           "color": "gold",
           "italic": false
         },
         {
-          "text": "Sneak within 3s of a bolt sticking in a block: Grapple to it (8s cooldown).",
+          "text": "Sneak within 3s of a bolt sticking in a block: Grapple, flinging you at it (8s cooldown).",
           "color": "gold",
           "italic": false
         },

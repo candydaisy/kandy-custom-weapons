@@ -14,8 +14,7 @@ tag @s add kandy.cw_holder
 execute as @e[tag=kandy.cw_mine] run function kandy:sin/greed/weapon/draw_to
 tag @s remove kandy.cw_holder
 
-execute if score @s cw_reel matches 1.. run function kandy:sin/greed/weapon/reel_step
-# Last tick of the Tether (a finished reel has already released it)
+# Last tick of the Tether
 execute if score @s cw_tt matches 1 run function kandy:sin/greed/weapon/release
 scoreboard players remove @s[scores={cw_tt=1..}] cw_tt 1
 tag @e[tag=kandy.cw_mine] remove kandy.cw_mine

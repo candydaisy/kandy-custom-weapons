@@ -9,7 +9,7 @@ tags: [kandy, overview]
 ## The main idea
 **Kandy Custom Weapons** is a Minecraft Java data pack (26.1–26.3, pack format 101–121) that adds 14 forged weapons and 27 charms, built around the **Seven Deadly Sins**. Each sin pairs a powerful weapon with a charm; together they give a set bonus, and every sin item carries a real drawback. Sin weapons grow through three tiers by *indulging* their sin. Two more sins (Melancholy, Vanity) are hidden behind rituals. Beside them stand the **Seven Heavenly Virtues**: weapons and charms with a discipline instead of a drawback, which never quarrel and can cancel ("atone") a sin's drawback for a tax.
 
-It is pure vanilla commands: `.mcfunction`, advancements as event hooks, predicates, recipes and damage types. No mods, no resource pack required.
+It is pure vanilla commands: `.mcfunction`, advancements as event hooks, predicates, recipes, damage types and one hidden enchantment (`kandy:chain_momentum`, for player momentum). No mods, no resource pack required.
 
 ## Main flow
 See [[Main Flow.canvas]].

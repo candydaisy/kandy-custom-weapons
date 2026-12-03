@@ -13,6 +13,7 @@ tags: [kandy, improvements]
 ## Smaller
 - [[README item count is off by one]]
 - [[Uninstall leaves unlock tags]]
+- [[Change Arbelest skill from Teleport to Momentum]]: Grapple and Reel now fling with real momentum; untested in game.
 
 ## Done
 - [[HUD hides bars every tick]]

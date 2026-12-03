@@ -13,13 +13,14 @@ tags:
 
 # Sin of Greed
 
-`data/kandy/function/sin/greed/` · weapon 28 functions / 233 lines · charm 17 functions / 132 lines
+`data/kandy/function/sin/greed/` · weapon 26 functions / 246 lines · charm 17 functions / 132 lines
 
 Weapon: [[Chainwarden Arbalest]] · Charm: [[Plunderer's Coin]]
 
 ## Mechanics
 
 - **Pilfer:** bolt hits steal a level from players (you get it); mobs drop an extra XP orb.
+- **Momentum:** Grapple and Reel launch you with real momentum through the hidden `kandy:chain_momentum` enchantment (vanilla `apply_impulse`), because commands can't set a player's motion. A Reeled creature with less health than you is thrown at you instead.
 - **Can't Let Go:** putting the arbalest away (out of both hands) while Tethered snaps the chain and doubles the cooldown.
 - **Gilded Weight** (Plunderer's Coin, replaces its hunger cost): -5% speed for every 64 gold, emeralds, diamonds or netherite you carry (blocks count 9, nuggets 1/9), up to -25%.
 - **Compound Interest** (set bonus, arbalest in either hand): creatures you Tethered always drop their loot twice when you kill them, and a reeled player pays one more level.
