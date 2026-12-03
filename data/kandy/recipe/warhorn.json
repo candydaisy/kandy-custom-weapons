@@ -96,7 +96,7 @@
       ],
       "minecraft:lore": [
         {
-          "text": "Blow: Gift of Might. You and your team within 16 blocks get Strength II and Speed II for 12s.",
+          "text": "Blow: Gift of Might. You and your team within 16 blocks get Strength III and Speed III for 12s.",
           "color": "gray",
           "italic": false
         },

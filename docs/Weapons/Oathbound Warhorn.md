@@ -21,7 +21,7 @@ Design doc: [[Oathbound Warhorn (design)]]
 
 ## What it does
 
-Either hand. Blow: Gift of Might, Strength II + Speed II for 12s to you and teammates within 16. Sneak + blow: Gift of Shelter, cleanse + Resistance II + Regeneration II for 10s. 60s shared cooldown. Benefactor: experience within 16 blocks is worth 50% more and flies to your teammates.
+Either hand. Blow: Gift of Might, Strength III + Speed III for 12s to you and teammates within 16. Sneak + blow: Gift of Shelter, cleanse + Resistance II + Regeneration II for 10s. 60s shared cooldown. Benefactor: experience within 16 blocks is worth 50% more and flies to your teammates.
 
 ## Tiers
 
