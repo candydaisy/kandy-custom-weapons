@@ -3,7 +3,7 @@ type: improvement
 area: Performance
 priority: Medium
 effort: Medium
-status: Todo
+status: In progress
 system: "[[Item Detection]]"
 tags: [kandy, improvement]
 ---
@@ -21,6 +21,11 @@ At 20 ticks/s that's ~4,100 inventory scans per player per second, before any it
 3. Migrate old items once (the retier functions already add the new keys) and drop the legacy-key lines after a release or two.
 
 Measure before and after with `/tick query` or `/perf`.
+
+## Done so far (2026-12-03)
+Fixes 1 and 2. `holders`, `sin/holders` and `virtue/holders` each run `execute as @a ... run function <file>_player` once, and the 174 item checks live in `holders_player`, `sin/holders_player` and `virtue/holders_player` as plain `execute if items entity @s ...` lines. The call only happens if the player has *any* item with `custom_data` in `container.*` or the offhand, so a player carrying only vanilla items costs two cheap checks per file instead of every scan.
+
+Still to do: fix 3 (drop the legacy `ability:`/`charm:` lines once old items have been migrated), and measure with `/tick query` or `/perf`.
 
 Related: [[Sin Core]] · [[Virtue Core]] · [[Load and Tick]]
 

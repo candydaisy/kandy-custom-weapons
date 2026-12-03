@@ -8,7 +8,7 @@ tags: [kandy, improvements]
 
 ## Top priorities
 1. [[Finish the Virtues]]: the next big feature; atonement tags exist but nothing reads them.
-2. [[Per-tick item detection cost]]: 205 inventory checks per tick; will get worse as virtues land.
+2. [[Per-tick item detection cost]]: checks now run once per player and only for players with a custom item; legacy-key lines still to drop.
 
 ## Smaller
 - [[README item count is off by one]]

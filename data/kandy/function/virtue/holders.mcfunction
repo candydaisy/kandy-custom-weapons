@@ -29,80 +29,9 @@ tag @a remove kandy.diligence.wi
 tag @a remove kandy.diligence.c
 tag @a remove kandy.diligence.set
 
-# Humility: World Breaker + Humble Stone
-execute as @a if items entity @s weapon.mainhand *[custom_data~{virtue:"humility",type:"weapon"}] run tag @s add kandy.humility.w
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Gravity"}] run tag @s add kandy.humility.w
-execute as @a if items entity @s container.* *[custom_data~{virtue:"humility",type:"weapon"}] run tag @s add kandy.humility.wi
-execute as @a if items entity @s container.* *[custom_data~{ability:"Gravity"}] run tag @s add kandy.humility.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"humility",type:"weapon"}] run tag @s add kandy.humility.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Gravity"}] run tag @s add kandy.humility.wi
-execute as @a if items entity @s container.* *[custom_data~{virtue:"humility",type:"charm"}] run tag @s add kandy.humility.c
-execute as @a if items entity @s container.* *[custom_data~{charm:"PredatorsFang"}] run tag @s add kandy.humility.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"humility",type:"charm"}] run tag @s add kandy.humility.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"PredatorsFang"}] run tag @s add kandy.humility.c
-
-# Charity: Oathbound Warhorn + Merchant's Sigil
-execute as @a if items entity @s weapon.mainhand *[custom_data~{virtue:"charity",type:"weapon"}] run tag @s add kandy.charity.w
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.charity.w
-# The Warhorn is blown from either hand
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"charity",type:"weapon"}] run tag @s add kandy.charity.w
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.charity.w
-execute as @a if items entity @s container.* *[custom_data~{virtue:"charity",type:"weapon"}] run tag @s add kandy.charity.wi
-execute as @a if items entity @s container.* *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.charity.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"charity",type:"weapon"}] run tag @s add kandy.charity.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Warhorn"}] run tag @s add kandy.charity.wi
-execute as @a if items entity @s container.* *[custom_data~{virtue:"charity",type:"charm"}] run tag @s add kandy.charity.c
-execute as @a if items entity @s container.* *[custom_data~{charm:"MerchantSigil"}] run tag @s add kandy.charity.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"charity",type:"charm"}] run tag @s add kandy.charity.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"MerchantSigil"}] run tag @s add kandy.charity.c
-
-# Chastity: Eclipse Longbow + Alchemist Catalyst
-execute as @a if items entity @s weapon.mainhand *[custom_data~{virtue:"chastity",type:"weapon"}] run tag @s add kandy.chastity.w
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Eclipse"}] run tag @s add kandy.chastity.w
-execute as @a if items entity @s container.* *[custom_data~{virtue:"chastity",type:"weapon"}] run tag @s add kandy.chastity.wi
-execute as @a if items entity @s container.* *[custom_data~{ability:"Eclipse"}] run tag @s add kandy.chastity.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"chastity",type:"weapon"}] run tag @s add kandy.chastity.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Eclipse"}] run tag @s add kandy.chastity.wi
-execute as @a if items entity @s container.* *[custom_data~{virtue:"chastity",type:"charm"}] run tag @s add kandy.chastity.c
-execute as @a if items entity @s container.* *[custom_data~{charm:"AlchemistCatalyst"}] run tag @s add kandy.chastity.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"chastity",type:"charm"}] run tag @s add kandy.chastity.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"AlchemistCatalyst"}] run tag @s add kandy.chastity.c
-
-# Kindness: Lifebloom Staff + Beastmaster's Whistle
-execute as @a if items entity @s weapon.mainhand *[custom_data~{virtue:"kindness",type:"weapon"}] run tag @s add kandy.kindness.w
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.kindness.w
-execute as @a if items entity @s container.* *[custom_data~{virtue:"kindness",type:"weapon"}] run tag @s add kandy.kindness.wi
-execute as @a if items entity @s container.* *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.kindness.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"kindness",type:"weapon"}] run tag @s add kandy.kindness.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Lifebloom"}] run tag @s add kandy.kindness.wi
-execute as @a if items entity @s container.* *[custom_data~{virtue:"kindness",type:"charm"}] run tag @s add kandy.kindness.c
-execute as @a if items entity @s container.* *[custom_data~{charm:"BeastmastersWhistle"}] run tag @s add kandy.kindness.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"kindness",type:"charm"}] run tag @s add kandy.kindness.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"BeastmastersWhistle"}] run tag @s add kandy.kindness.c
-
-# Temperance: Ascetic's Rosary (charm-only monastic virtue)
-execute as @a if items entity @s container.* *[custom_data~{virtue:"temperance",type:"charm"}] run tag @s add kandy.temperance.c
-execute as @a if items entity @s container.* *[custom_data~{charm:"ReapersKnuckle"}] run tag @s add kandy.temperance.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"temperance",type:"charm"}] run tag @s add kandy.temperance.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"ReapersKnuckle"}] run tag @s add kandy.temperance.c
-
-# Patience: Stormcaller Coil (charm-only monastic virtue)
-execute as @a if items entity @s container.* *[custom_data~{virtue:"patience",type:"charm"}] run tag @s add kandy.patience.c
-execute as @a if items entity @s container.* *[custom_data~{charm:"StormcallerCoil"}] run tag @s add kandy.patience.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"patience",type:"charm"}] run tag @s add kandy.patience.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"StormcallerCoil"}] run tag @s add kandy.patience.c
-
-# Diligence: Tempest Pike + Tinker's Whetstone
-execute as @a if items entity @s weapon.mainhand *[custom_data~{virtue:"diligence",type:"weapon"}] run tag @s add kandy.diligence.w
-execute as @a if items entity @s weapon.mainhand *[custom_data~{ability:"Tempest"}] run tag @s add kandy.diligence.w
-execute as @a if items entity @s container.* *[custom_data~{virtue:"diligence",type:"weapon"}] run tag @s add kandy.diligence.wi
-execute as @a if items entity @s container.* *[custom_data~{ability:"Tempest"}] run tag @s add kandy.diligence.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"diligence",type:"weapon"}] run tag @s add kandy.diligence.wi
-execute as @a if items entity @s weapon.offhand *[custom_data~{ability:"Tempest"}] run tag @s add kandy.diligence.wi
-execute as @a if items entity @s container.* *[custom_data~{virtue:"diligence",type:"charm"}] run tag @s add kandy.diligence.c
-execute as @a if items entity @s container.* *[custom_data~{charm:"TinkersWhetstone"}] run tag @s add kandy.diligence.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{virtue:"diligence",type:"charm"}] run tag @s add kandy.diligence.c
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"TinkersWhetstone"}] run tag @s add kandy.diligence.c
+# Players with no custom item at all skip every check
+execute as @a if items entity @s container.* *[custom_data] run function kandy:virtue/holders_player
+execute as @a unless items entity @s container.* *[custom_data] if items entity @s weapon.offhand *[custom_data] run function kandy:virtue/holders_player
 
 # Virtues live in harmony: any number of virtue charms work together
 tag @a[tag=kandy.humility.w,tag=kandy.humility.c] add kandy.humility.set

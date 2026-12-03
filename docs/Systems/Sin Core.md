@@ -26,6 +26,8 @@ Per sin, tags `kandy.<sin>.w` (main hand), `.wi` (carried), `.c` (charm carried)
 
 Each check is done twice: the new `sin:"<sin>",type:"weapon"` key and the pre-revamp `ability:"..."` key, so old items keep working as tier 1.
 
+The checks live in `sin/holders_player`, run once per player who carries any item with `custom_data`.
+
 Then it runs the quarrel and atonement: see [[Quarrel and Atonement]].
 
 ## Tick (`sin/tick`)

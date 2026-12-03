@@ -24,30 +24,9 @@ tag @a remove kandy.immune
 
 
 
-# Charms work from anywhere in the inventory, offhand included
-execute as @a if items entity @s container.* *[custom_data~{charm:"Zephyr"}] run tag @s add kandy.charm.zephyr
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"Zephyr"}] run tag @s add kandy.charm.zephyr
-execute as @a if items entity @s container.* *[custom_data~{charm:"AbyssalPearl"}] run tag @s add kandy.charm.abyssal_pearl
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"AbyssalPearl"}] run tag @s add kandy.charm.abyssal_pearl
-execute as @a if items entity @s container.* *[custom_data~{charm:"MoltenCore"}] run tag @s add kandy.charm.molten_core
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"MoltenCore"}] run tag @s add kandy.charm.molten_core
-execute as @a if items entity @s container.* *[custom_data~{charm:"VoidTalisman"}] run tag @s add kandy.charm.void_talisman
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"VoidTalisman"}] run tag @s add kandy.charm.void_talisman
-
-execute as @a if items entity @s container.* *[custom_data~{charm:"DeepdelverLamp"}] run tag @s add kandy.charm.deepdelver_lamp
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"DeepdelverLamp"}] run tag @s add kandy.charm.deepdelver_lamp
-execute as @a if items entity @s container.* *[custom_data~{charm:"WayfarersCompass"}] run tag @s add kandy.charm.wayfarers_compass
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"WayfarersCompass"}] run tag @s add kandy.charm.wayfarers_compass
-execute as @a if items entity @s container.* *[custom_data~{charm:"Enderbrace"}] run tag @s add kandy.charm.enderbrace
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"Enderbrace"}] run tag @s add kandy.charm.enderbrace
-execute as @a if items entity @s container.* *[custom_data~{charm:"AnglersLure"}] run tag @s add kandy.charm.anglers_lure
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"AnglersLure"}] run tag @s add kandy.charm.anglers_lure
-execute as @a if items entity @s container.* *[custom_data~{charm:"HarvestersSheaf"}] run tag @s add kandy.charm.harvesters_sheaf
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"HarvestersSheaf"}] run tag @s add kandy.charm.harvesters_sheaf
-execute as @a if items entity @s container.* *[custom_data~{charm:"SlayersTally"}] run tag @s add kandy.charm.slayers_tally
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"SlayersTally"}] run tag @s add kandy.charm.slayers_tally
-execute as @a if items entity @s container.* *[custom_data~{charm:"WardlightLantern"}] run tag @s add kandy.charm.wardlight_lantern
-execute as @a if items entity @s weapon.offhand *[custom_data~{charm:"WardlightLantern"}] run tag @s add kandy.charm.wardlight_lantern
+# Players with no custom item at all skip every check
+execute as @a if items entity @s container.* *[custom_data] run function kandy:holders_player
+execute as @a unless items entity @s container.* *[custom_data] if items entity @s weapon.offhand *[custom_data] run function kandy:holders_player
 
 # Creative/spectator players can't be pulled
 tag @a[gamemode=creative] add kandy.immune
