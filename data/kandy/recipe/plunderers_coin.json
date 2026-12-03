@@ -4,9 +4,10 @@
   "base": "minecraft:gold_nugget",
   "addition": "minecraft:rabbit_foot",
   "result": {
-    "id": "minecraft:gold_nugget",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:gold_nugget",
       "minecraft:custom_name": [
         {
           "text": "P",

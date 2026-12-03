@@ -4,9 +4,10 @@
   "base": "minecraft:ghast_tear",
   "addition": "minecraft:enchanted_golden_apple",
   "result": {
-    "id": "minecraft:ghast_tear",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:ghast_tear",
       "minecraft:custom_name": [
         {
           "text": "B",

@@ -221,7 +221,7 @@ Charms outside the sins and virtues. They don't count toward the one-sin-charm r
 | **Slayer's Tally** | Book and Quill / Bones / Iron Ingots | Kill a hostile mob | Paper + Ink Sac | Each hostile kill notches its kind (zombies, skeletons, spiders, creepers, endermen, blazes, piglins, illagers, slimes, other): +2% damage against that kind, up to +30%. Never against players. **Downside:** dying wipes the tally. |
 | **Wardlight Lantern** | Soul Lantern / Candles / Gold Ingots | Kill or cure a Zombie Villager | Soul Lantern + Golden Apple | Hostile mobs can't spawn naturally within 16 blocks of you (spawners, raids and named mobs still work). Undead within 6 blocks take 1 damage every 2s and glow. **Downside:** Night Vision has no effect on you. |
 
-Charms are still their base item underneath, so don't put one in a crafting grid or brewing stand: it would be used up like a normal feather, ghast tear, etc.
+Newly forged charms are a recovery compass underneath (re-skinned to look like their base item), so a crafting grid or brewing stand can't use them up. Charms forged before this change are still their old base item: keep those out of crafting grids and brewing stands.
 
 ## Uninstalling
 

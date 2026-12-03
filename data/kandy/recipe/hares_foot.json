@@ -4,9 +4,10 @@
   "base": "minecraft:rabbit_foot",
   "addition": "minecraft:sugar",
   "result": {
-    "id": "minecraft:rabbit_foot",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:rabbit_foot",
       "minecraft:custom_name": [
         {
           "text": "H",

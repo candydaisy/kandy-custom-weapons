@@ -4,9 +4,10 @@
   "base": "minecraft:popped_chorus_fruit",
   "addition": "minecraft:shulker_shell",
   "result": {
-    "id": "minecraft:popped_chorus_fruit",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:popped_chorus_fruit",
       "minecraft:custom_name": [
         {
           "text": "E",

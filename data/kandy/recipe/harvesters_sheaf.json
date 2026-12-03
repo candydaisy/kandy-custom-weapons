@@ -4,9 +4,10 @@
   "base": "minecraft:wheat",
   "addition": "minecraft:golden_carrot",
   "result": {
-    "id": "minecraft:wheat",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:wheat",
       "minecraft:custom_name": [
         {
           "text": "H",

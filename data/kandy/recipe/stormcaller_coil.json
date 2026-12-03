@@ -4,9 +4,10 @@
   "base": "minecraft:copper_ingot",
   "addition": "minecraft:glowstone_dust",
   "result": {
-    "id": "minecraft:copper_ingot",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:copper_ingot",
       "minecraft:custom_name": [
         {
           "text": "S",

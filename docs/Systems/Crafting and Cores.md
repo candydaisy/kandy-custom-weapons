@@ -17,7 +17,7 @@ Every item is made in two steps:
 
 The forged item keeps its enchantments but can't go in an anvil, so **enchant first, then forge**.
 
-Charms are still their base item underneath (a feather, a ghast tear...). Putting one in a crafting grid or brewing stand uses it up like the plain item: [[Charms can be crafted away]].
+A forged charm is a `minecraft:recovery_compass` re-skinned with `item_model` to look like its base item, so no crafting or brewing recipe can use it up. Watcher's Lens stays a spyglass, because zooming is part of how it works. Charms forged before this change keep their old base item: [[Charms can be crafted away]].
 
 Hidden sin recipes are only granted by [[Hidden Sin Unlocks]].
 

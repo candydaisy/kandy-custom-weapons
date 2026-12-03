@@ -4,9 +4,10 @@
   "base": "minecraft:brick",
   "addition": "minecraft:grindstone",
   "result": {
-    "id": "minecraft:brick",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:brick",
       "minecraft:custom_name": [
         {
           "text": "T",

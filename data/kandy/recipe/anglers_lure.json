@@ -4,9 +4,10 @@
   "base": "minecraft:lily_pad",
   "addition": "minecraft:tropical_fish",
   "result": {
-    "id": "minecraft:lily_pad",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:lily_pad",
       "minecraft:custom_name": [
         {
           "text": "A",

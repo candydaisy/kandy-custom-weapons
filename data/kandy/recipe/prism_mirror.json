@@ -4,9 +4,10 @@
   "base": "minecraft:quartz",
   "addition": "minecraft:glass_pane",
   "result": {
-    "id": "minecraft:quartz",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:quartz",
       "minecraft:custom_name": [
         {
           "text": "P",

@@ -4,9 +4,10 @@
   "base": "minecraft:heart_of_the_sea",
   "addition": "minecraft:pufferfish_bucket",
   "result": {
-    "id": "minecraft:heart_of_the_sea",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:heart_of_the_sea",
       "minecraft:custom_name": [
         {
           "text": "A",

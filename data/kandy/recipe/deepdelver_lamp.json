@@ -4,9 +4,10 @@
   "base": "minecraft:glowstone_dust",
   "addition": "minecraft:amethyst_shard",
   "result": {
-    "id": "minecraft:glowstone_dust",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:glowstone_dust",
       "minecraft:custom_name": [
         {
           "text": "D",

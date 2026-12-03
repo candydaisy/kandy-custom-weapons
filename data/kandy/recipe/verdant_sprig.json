@@ -4,9 +4,10 @@
   "base": "minecraft:stick",
   "addition": "minecraft:glow_berries",
   "result": {
-    "id": "minecraft:stick",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:stick",
       "minecraft:custom_name": [
         {
           "text": "V",

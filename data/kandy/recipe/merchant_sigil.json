@@ -4,9 +4,10 @@
   "base": "minecraft:emerald",
   "addition": "minecraft:bell",
   "result": {
-    "id": "minecraft:emerald",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:emerald",
       "minecraft:custom_name": [
         {
           "text": "M",

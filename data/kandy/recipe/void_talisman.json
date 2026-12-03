@@ -4,9 +4,10 @@
   "base": "minecraft:echo_shard",
   "addition": "minecraft:chorus_fruit",
   "result": {
-    "id": "minecraft:echo_shard",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:echo_shard",
       "minecraft:custom_name": [
         {
           "text": "V",

@@ -4,9 +4,10 @@
   "base": "minecraft:bone",
   "addition": "minecraft:string",
   "result": {
-    "id": "minecraft:bone",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:bone",
       "minecraft:custom_name": [
         {
           "text": "A",

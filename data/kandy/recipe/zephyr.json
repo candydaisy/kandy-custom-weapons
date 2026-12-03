@@ -4,9 +4,10 @@
   "base": "minecraft:feather",
   "addition": "minecraft:wind_charge",
   "result": {
-    "id": "minecraft:feather",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:feather",
       "minecraft:custom_name": [
         {
           "text": "Z",

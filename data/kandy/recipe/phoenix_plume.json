@@ -4,9 +4,10 @@
   "base": "minecraft:blaze_powder",
   "addition": "minecraft:golden_apple",
   "result": {
-    "id": "minecraft:blaze_powder",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:blaze_powder",
       "minecraft:custom_name": [
         {
           "text": "P",

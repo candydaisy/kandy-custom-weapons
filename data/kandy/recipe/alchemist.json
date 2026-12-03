@@ -4,9 +4,10 @@
   "base": "minecraft:amethyst_shard",
   "addition": "minecraft:honey_bottle",
   "result": {
-    "id": "minecraft:amethyst_shard",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:amethyst_shard",
       "minecraft:custom_name": [
         {
           "text": "A",

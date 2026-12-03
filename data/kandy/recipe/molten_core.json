@@ -4,9 +4,10 @@
   "base": "minecraft:magma_cream",
   "addition": "minecraft:lava_bucket",
   "result": {
-    "id": "minecraft:magma_cream",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:magma_cream",
       "minecraft:custom_name": [
         {
           "text": "M",

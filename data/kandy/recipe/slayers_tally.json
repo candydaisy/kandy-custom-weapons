@@ -4,9 +4,10 @@
   "base": "minecraft:paper",
   "addition": "minecraft:ink_sac",
   "result": {
-    "id": "minecraft:paper",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:paper",
       "minecraft:custom_name": [
         {
           "text": "S",

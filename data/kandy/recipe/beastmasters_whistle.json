@@ -4,9 +4,10 @@
   "base": "minecraft:lead",
   "addition": "minecraft:name_tag",
   "result": {
-    "id": "minecraft:lead",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:lead",
       "minecraft:custom_name": [
         {
           "text": "B",

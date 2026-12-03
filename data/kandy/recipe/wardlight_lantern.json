@@ -4,9 +4,10 @@
   "base": "minecraft:soul_lantern",
   "addition": "minecraft:golden_apple",
   "result": {
-    "id": "minecraft:soul_lantern",
+    "id": "minecraft:recovery_compass",
     "count": 1,
     "components": {
+      "minecraft:item_model": "minecraft:soul_lantern",
       "minecraft:custom_name": [
         {
           "text": "W",
